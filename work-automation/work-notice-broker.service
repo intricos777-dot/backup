@@ -1,0 +1,17 @@
+[Unit]
+Description=AI Work Notice Broker — receives client email, dispatches to AI agents
+After=network.target
+
+[Service]
+Type=simple
+User=livings
+WorkingDirectory=/home/livings/Projects/work-automation
+ExecStart=/home/livings/Projects/work-automation/venv/bin/python /home/livings/work-automation/work-notice-broker.py
+Restart=always
+RestartSec=10
+Environment=POLL_INTERVAL=30
+StandardOutput=append:/home/livings/work-automation/logs/broker-stdout.log
+StandardError=append:/home/livings/work-automation/logs/broker-stderr.log
+
+[Install]
+WantedBy=multi-user.target

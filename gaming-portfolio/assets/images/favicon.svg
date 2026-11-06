@@ -1,0 +1,12 @@
+<!-- Watermark: Living_Sin (intricos777-dot) + AI agents (Hermes, Lia, opencode) - collaborative work -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs>
+    <linearGradient id="blood" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#C8102E"/>
+      <stop offset="100%" style="stop-color:#FF3D00"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="12" fill="#050507"/>
+  <text x="32" y="44" font-family="Arial, sans-serif" font-size="36" font-weight="900" text-anchor="middle" fill="url(#blood)">⚔</text>
+  <circle cx="32" cy="32" r="28" fill="none" stroke="#39FF14" stroke-width="2" opacity="0.3"/>
+</svg>

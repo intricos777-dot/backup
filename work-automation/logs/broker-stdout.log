@@ -1,0 +1,208 @@
+2026-10-20 17:44:56,677 [INFO] Work Notice Broker starting up
+2026-10-20 17:44:56,678 [INFO] Validating configuration...
+2026-10-20 17:44:56,678 [ERROR] Config error: Agent Python not found: /home/livings/work-automation/venv/bin/python
+2026-10-20 17:44:56,678 [ERROR] Config error: Agent script not found: /home/livings/work-automation/agents/process_notice.py
+2026-10-20 17:44:56,678 [ERROR] Configuration validation failed, exiting
+2026-10-20 17:45:06,883 [INFO] Work Notice Broker starting up
+2026-10-20 17:45:06,883 [INFO] Validating configuration...
+2026-10-20 17:45:06,883 [ERROR] Config error: Agent Python not found: /home/livings/work-automation/venv/bin/python
+2026-10-20 17:45:06,883 [ERROR] Config error: Agent script not found: /home/livings/work-automation/agents/process_notice.py
+2026-10-20 17:45:06,883 [ERROR] Configuration validation failed, exiting
+2026-10-20 17:45:17,154 [INFO] Work Notice Broker starting up
+2026-10-20 17:45:17,154 [INFO] Validating configuration...
+2026-10-20 17:45:17,154 [ERROR] Config error: Agent Python not found: /home/livings/work-automation/venv/bin/python
+2026-10-20 17:45:17,154 [ERROR] Config error: Agent script not found: /home/livings/work-automation/agents/process_notice.py
+2026-10-20 17:45:17,154 [ERROR] Configuration validation failed, exiting
+2026-10-20 17:45:27,430 [INFO] Work Notice Broker starting up
+2026-10-20 17:45:27,430 [INFO] Validating configuration...
+2026-10-20 17:45:27,430 [ERROR] Config error: Agent Python not found: /home/livings/work-automation/venv/bin/python
+2026-10-20 17:45:27,430 [ERROR] Config error: Agent script not found: /home/livings/work-automation/agents/process_notice.py
+2026-10-20 17:45:27,430 [ERROR] Configuration validation failed, exiting
+2026-10-20 17:45:37,609 [INFO] Work Notice Broker starting up
+2026-10-20 17:45:37,609 [INFO] Validating configuration...
+2026-10-20 17:45:37,609 [ERROR] Config error: Agent Python not found: /home/livings/work-automation/venv/bin/python
+2026-10-20 17:45:37,609 [ERROR] Config error: Agent script not found: /home/livings/work-automation/agents/process_notice.py
+2026-10-20 17:45:37,609 [ERROR] Configuration validation failed, exiting
+2026-10-20 17:45:47,870 [INFO] Work Notice Broker starting up
+2026-10-20 17:45:47,870 [INFO] Validating configuration...
+2026-10-20 17:45:47,871 [ERROR] Config error: Agent Python not found: /home/livings/work-automation/venv/bin/python
+2026-10-20 17:45:47,871 [ERROR] Config error: Agent script not found: /home/livings/work-automation/agents/process_notice.py
+2026-10-20 17:45:47,871 [ERROR] Configuration validation failed, exiting
+2026-10-20 17:45:58,184 [INFO] Work Notice Broker starting up
+2026-10-20 17:45:58,184 [INFO] Validating configuration...
+2026-10-20 17:45:58,184 [ERROR] Config error: Agent Python not found: /home/livings/work-automation/venv/bin/python
+2026-10-20 17:45:58,184 [ERROR] Config error: Agent script not found: /home/livings/work-automation/agents/process_notice.py
+2026-10-20 17:45:58,184 [ERROR] Configuration validation failed, exiting
+2026-10-20 17:46:08,397 [INFO] Work Notice Broker starting up
+2026-10-20 17:46:08,397 [INFO] Validating configuration...
+2026-10-20 17:46:08,397 [ERROR] Config error: Agent Python not found: /home/livings/work-automation/venv/bin/python
+2026-10-20 17:46:08,397 [ERROR] Config error: Agent script not found: /home/livings/work-automation/agents/process_notice.py
+2026-10-20 17:46:08,397 [ERROR] Configuration validation failed, exiting
+2026-10-20 17:46:18,606 [INFO] Work Notice Broker starting up
+2026-10-20 17:46:18,607 [INFO] Validating configuration...
+2026-10-20 17:46:18,607 [ERROR] Config error: Agent Python not found: /home/livings/work-automation/venv/bin/python
+2026-10-20 17:46:18,607 [ERROR] Config error: Agent script not found: /home/livings/work-automation/agents/process_notice.py
+2026-10-20 17:46:18,607 [ERROR] Configuration validation failed, exiting
+2026-10-20 17:46:28,890 [INFO] Work Notice Broker starting up
+2026-10-20 17:46:28,891 [INFO] Validating configuration...
+2026-10-20 17:46:28,891 [ERROR] Config error: Agent Python not found: /home/livings/work-automation/venv/bin/python
+2026-10-20 17:46:28,891 [ERROR] Config error: Agent script not found: /home/livings/work-automation/agents/process_notice.py
+2026-10-20 17:46:28,891 [ERROR] Configuration validation failed, exiting
+2026-10-20 17:46:39,167 [INFO] Work Notice Broker starting up
+2026-10-20 17:46:39,167 [INFO] Validating configuration...
+2026-10-20 17:46:39,167 [ERROR] Config error: Agent Python not found: /home/livings/work-automation/venv/bin/python
+2026-10-20 17:46:39,168 [ERROR] Config error: Agent script not found: /home/livings/work-automation/agents/process_notice.py
+2026-10-20 17:46:39,168 [ERROR] Configuration validation failed, exiting
+2026-10-20 17:46:49,444 [INFO] Work Notice Broker starting up
+2026-10-20 17:46:49,444 [INFO] Validating configuration...
+2026-10-20 17:46:49,444 [ERROR] Config error: Agent Python not found: /home/livings/work-automation/venv/bin/python
+2026-10-20 17:46:49,444 [ERROR] Config error: Agent script not found: /home/livings/work-automation/agents/process_notice.py
+2026-10-20 17:46:49,444 [ERROR] Configuration validation failed, exiting
+2026-10-20 17:46:59,651 [INFO] Work Notice Broker starting up
+2026-10-20 17:46:59,651 [INFO] Validating configuration...
+2026-10-20 17:46:59,651 [ERROR] Config error: Agent Python not found: /home/livings/work-automation/venv/bin/python
+2026-10-20 17:46:59,651 [ERROR] Config error: Agent script not found: /home/livings/work-automation/agents/process_notice.py
+2026-10-20 17:46:59,651 [ERROR] Configuration validation failed, exiting
+2026-10-20 17:47:09,981 [INFO] Work Notice Broker starting up
+2026-10-20 17:47:09,981 [INFO] Validating configuration...
+2026-10-20 17:47:09,981 [ERROR] Config error: Agent Python not found: /home/livings/work-automation/venv/bin/python
+2026-10-20 17:47:09,981 [ERROR] Config error: Agent script not found: /home/livings/work-automation/agents/process_notice.py
+2026-10-20 17:47:09,981 [ERROR] Configuration validation failed, exiting
+2026-10-20 17:47:20,150 [INFO] Work Notice Broker starting up
+2026-10-20 17:47:20,151 [INFO] Validating configuration...
+2026-10-20 17:47:20,151 [ERROR] Config error: Agent Python not found: /home/livings/work-automation/venv/bin/python
+2026-10-20 17:47:20,151 [ERROR] Config error: Agent script not found: /home/livings/work-automation/agents/process_notice.py
+2026-10-20 17:47:20,151 [ERROR] Configuration validation failed, exiting
+2026-10-20 17:47:30,541 [INFO] Work Notice Broker starting up
+2026-10-20 17:47:30,541 [INFO] Validating configuration...
+2026-10-20 17:47:30,541 [ERROR] Config error: Agent Python not found: /home/livings/work-automation/venv/bin/python
+2026-10-20 17:47:30,541 [ERROR] Config error: Agent script not found: /home/livings/work-automation/agents/process_notice.py
+2026-10-20 17:47:30,541 [ERROR] Configuration validation failed, exiting
+2026-10-20 17:47:40,852 [INFO] Work Notice Broker starting up
+2026-10-20 17:47:40,852 [INFO] Validating configuration...
+2026-10-20 17:47:40,853 [ERROR] Config error: Agent Python not found: /home/livings/work-automation/venv/bin/python
+2026-10-20 17:47:40,853 [ERROR] Config error: Agent script not found: /home/livings/work-automation/agents/process_notice.py
+2026-10-20 17:47:40,853 [ERROR] Configuration validation failed, exiting
+2026-10-20 17:47:51,130 [INFO] Work Notice Broker starting up
+2026-10-20 17:47:51,130 [INFO] Validating configuration...
+2026-10-20 17:47:51,130 [ERROR] Config error: Agent Python not found: /home/livings/work-automation/venv/bin/python
+2026-10-20 17:47:51,130 [ERROR] Config error: Agent script not found: /home/livings/work-automation/agents/process_notice.py
+2026-10-20 17:47:51,130 [ERROR] Configuration validation failed, exiting
+2026-10-20 17:48:01,402 [INFO] Work Notice Broker starting up
+2026-10-20 17:48:01,402 [INFO] Validating configuration...
+2026-10-20 17:48:01,402 [ERROR] Config error: Agent Python not found: /home/livings/work-automation/venv/bin/python
+2026-10-20 17:48:01,402 [ERROR] Config error: Agent script not found: /home/livings/work-automation/agents/process_notice.py
+2026-10-20 17:48:01,402 [ERROR] Configuration validation failed, exiting
+2026-10-20 17:48:11,683 [INFO] Work Notice Broker starting up
+2026-10-20 17:48:11,683 [INFO] Validating configuration...
+2026-10-20 17:48:11,683 [ERROR] Config error: Agent Python not found: /home/livings/work-automation/venv/bin/python
+2026-10-20 17:48:11,683 [ERROR] Config error: Agent script not found: /home/livings/work-automation/agents/process_notice.py
+2026-10-20 17:48:11,683 [ERROR] Configuration validation failed, exiting
+2026-10-20 17:48:21,888 [INFO] Work Notice Broker starting up
+2026-10-20 17:48:21,888 [INFO] Validating configuration...
+2026-10-20 17:48:21,888 [ERROR] Config error: Agent Python not found: /home/livings/work-automation/venv/bin/python
+2026-10-20 17:48:21,888 [ERROR] Config error: Agent script not found: /home/livings/work-automation/agents/process_notice.py
+2026-10-20 17:48:21,889 [ERROR] Configuration validation failed, exiting
+2026-10-20 17:48:28,735 [INFO] Work Notice Broker starting up
+2026-10-20 17:48:28,735 [INFO] Validating configuration...
+2026-10-20 17:48:28,735 [ERROR] Config error: Agent Python not found: /home/livings/work-automation/venv/bin/python
+2026-10-20 17:48:28,735 [ERROR] Config error: Agent script not found: /home/livings/work-automation/agents/process_notice.py
+2026-10-20 17:48:28,735 [ERROR] Configuration validation failed, exiting
+2026-10-20 17:48:38,898 [INFO] Work Notice Broker starting up
+2026-10-20 17:48:38,898 [INFO] Validating configuration...
+2026-10-20 17:48:38,898 [ERROR] Config error: Agent Python not found: /home/livings/work-automation/venv/bin/python
+2026-10-20 17:48:38,898 [ERROR] Config error: Agent script not found: /home/livings/work-automation/agents/process_notice.py
+2026-10-20 17:48:38,898 [ERROR] Configuration validation failed, exiting
+2026-10-20 17:48:49,168 [INFO] Work Notice Broker starting up
+2026-10-20 17:48:49,169 [INFO] Validating configuration...
+2026-10-20 17:48:49,169 [ERROR] Config error: Agent Python not found: /home/livings/work-automation/venv/bin/python
+2026-10-20 17:48:49,169 [ERROR] Config error: Agent script not found: /home/livings/work-automation/agents/process_notice.py
+2026-10-20 17:48:49,169 [ERROR] Configuration validation failed, exiting
+2026-10-20 17:48:59,420 [INFO] Work Notice Broker starting up
+2026-10-20 17:48:59,420 [INFO] Validating configuration...
+2026-10-20 17:48:59,420 [INFO] Configuration validated OK
+2026-10-20 17:48:59,421 [INFO] Database initialized: /home/livings/Projects/work-automation/db/work_notices.db
+2026-10-20 17:48:59,424 [WARNING] Initial health check: DEGRADED
+2026-10-20 17:48:59,424 [INFO] Polling for new notices...
+2026-10-20 17:48:59,425 [ERROR] fetch_unread_notices exception: [Errno 2] No such file or directory: 'himalaya'
+2026-10-20 17:48:59,425 [INFO] Found 0 new notices
+2026-10-20 17:48:59,425 [INFO] Cycle complete. Sleeping 30s
+2026-10-20 17:49:11,334 [INFO] Received SIGTERM, initiating graceful shutdown...
+2026-10-20 17:49:11,426 [INFO] Work Notice Broker shut down gracefully
+2026-10-20 17:49:11,583 [INFO] Work Notice Broker starting up
+2026-10-20 17:49:11,584 [INFO] Validating configuration...
+2026-10-20 17:49:11,584 [INFO] Configuration validated OK
+2026-10-20 17:49:11,584 [INFO] Database initialized: /home/livings/Projects/work-automation/db/work_notices.db
+2026-10-20 17:49:11,585 [WARNING] Initial health check: DEGRADED
+2026-10-20 17:49:11,585 [INFO] Polling for new notices...
+2026-10-20 17:49:11,586 [ERROR] fetch_unread_notices exception: [Errno 2] No such file or directory: 'himalaya'
+2026-10-20 17:49:11,586 [INFO] Found 0 new notices
+2026-10-20 17:49:11,586 [INFO] Cycle complete. Sleeping 30s
+2026-10-20 17:49:41,591 [INFO] Polling for new notices...
+2026-10-20 17:49:41,593 [ERROR] fetch_unread_notices exception: [Errno 2] No such file or directory: 'himalaya'
+2026-10-20 17:49:41,593 [INFO] Found 0 new notices
+2026-10-20 17:49:41,593 [INFO] Cycle complete. Sleeping 30s
+2026-10-20 17:50:11,595 [INFO] Polling for new notices...
+2026-10-20 17:50:11,596 [ERROR] fetch_unread_notices exception: [Errno 2] No such file or directory: 'himalaya'
+2026-10-20 17:50:11,596 [INFO] Found 0 new notices
+2026-10-20 17:50:11,596 [INFO] Cycle complete. Sleeping 30s
+2026-10-20 17:50:41,600 [INFO] Polling for new notices...
+2026-10-20 17:50:41,601 [ERROR] fetch_unread_notices exception: [Errno 2] No such file or directory: 'himalaya'
+2026-10-20 17:50:41,601 [INFO] Found 0 new notices
+2026-10-20 17:50:41,601 [INFO] Cycle complete. Sleeping 30s
+2026-10-20 17:51:11,605 [INFO] Polling for new notices...
+2026-10-20 17:51:11,605 [ERROR] fetch_unread_notices exception: [Errno 2] No such file or directory: 'himalaya'
+2026-10-20 17:51:11,606 [INFO] Found 0 new notices
+2026-10-20 17:51:11,606 [INFO] Cycle complete. Sleeping 30s
+2026-10-20 17:51:41,608 [INFO] Polling for new notices...
+2026-10-20 17:51:41,612 [ERROR] fetch_unread_notices exception: [Errno 2] No such file or directory: 'himalaya'
+2026-10-20 17:51:41,612 [INFO] Found 0 new notices
+2026-10-20 17:51:41,612 [INFO] Cycle complete. Sleeping 30s
+2026-10-20 17:52:11,616 [INFO] Polling for new notices...
+2026-10-20 17:52:11,883 [ERROR] fetch_unread_notices exception: [Errno 2] No such file or directory: 'himalaya'
+2026-10-20 17:52:11,883 [INFO] Found 0 new notices
+2026-10-20 17:52:11,883 [INFO] Cycle complete. Sleeping 30s
+2026-10-20 17:52:41,886 [INFO] Polling for new notices...
+2026-10-20 17:52:41,886 [ERROR] fetch_unread_notices exception: [Errno 2] No such file or directory: 'himalaya'
+2026-10-20 17:52:41,886 [INFO] Found 0 new notices
+2026-10-20 17:52:41,886 [INFO] Cycle complete. Sleeping 30s
+2026-10-20 17:53:11,888 [INFO] Polling for new notices...
+2026-10-20 17:53:11,889 [ERROR] fetch_unread_notices exception: [Errno 2] No such file or directory: 'himalaya'
+2026-10-20 17:53:11,889 [INFO] Found 0 new notices
+2026-10-20 17:53:11,889 [INFO] Cycle complete. Sleeping 30s
+2026-10-20 17:53:41,892 [INFO] Polling for new notices...
+2026-10-20 17:53:41,892 [ERROR] fetch_unread_notices exception: [Errno 2] No such file or directory: 'himalaya'
+2026-10-20 17:53:41,892 [INFO] Found 0 new notices
+2026-10-20 17:53:41,892 [INFO] Cycle complete. Sleeping 30s
+2026-10-20 17:54:11,895 [INFO] Polling for new notices...
+2026-10-20 17:54:11,976 [ERROR] fetch_unread_notices exception: [Errno 2] No such file or directory: 'himalaya'
+2026-10-20 17:54:11,976 [INFO] Found 0 new notices
+2026-10-20 17:54:11,976 [INFO] Cycle complete. Sleeping 30s
+2026-10-20 17:54:41,979 [INFO] Polling for new notices...
+2026-10-20 17:54:41,979 [ERROR] fetch_unread_notices exception: [Errno 2] No such file or directory: 'himalaya'
+2026-10-20 17:54:41,979 [INFO] Found 0 new notices
+2026-10-20 17:54:41,979 [INFO] Cycle complete. Sleeping 30s
+2026-10-20 17:55:11,982 [INFO] Polling for new notices...
+2026-10-20 17:55:11,982 [ERROR] fetch_unread_notices exception: [Errno 2] No such file or directory: 'himalaya'
+2026-10-20 17:55:11,982 [INFO] Found 0 new notices
+2026-10-20 17:55:11,982 [INFO] Cycle complete. Sleeping 30s
+2026-10-20 17:55:41,987 [INFO] Polling for new notices...
+2026-10-20 17:55:41,988 [ERROR] fetch_unread_notices exception: [Errno 2] No such file or directory: 'himalaya'
+2026-10-20 17:55:41,988 [INFO] Found 0 new notices
+2026-10-20 17:55:41,988 [INFO] Cycle complete. Sleeping 30s
+2026-10-20 17:56:11,992 [INFO] Polling for new notices...
+2026-10-20 17:56:11,993 [ERROR] fetch_unread_notices exception: [Errno 2] No such file or directory: 'himalaya'
+2026-10-20 17:56:11,993 [INFO] Found 0 new notices
+2026-10-20 17:56:11,993 [INFO] Cycle complete. Sleeping 30s
+2026-10-20 17:56:41,997 [INFO] Polling for new notices...
+2026-10-20 17:56:41,998 [ERROR] fetch_unread_notices exception: [Errno 2] No such file or directory: 'himalaya'
+2026-10-20 17:56:41,999 [INFO] Found 0 new notices
+2026-10-20 17:56:41,999 [INFO] Cycle complete. Sleeping 30s
+2026-10-20 17:57:12,005 [INFO] Polling for new notices...
+2026-10-20 17:57:12,008 [ERROR] fetch_unread_notices exception: [Errno 2] No such file or directory: 'himalaya'
+2026-10-20 17:57:12,008 [INFO] Found 0 new notices
+2026-10-20 17:57:12,008 [INFO] Cycle complete. Sleeping 30s
+2026-10-20 17:57:42,025 [INFO] Polling for new notices...
+2026-10-20 17:57:42,063 [ERROR] fetch_unread_notices exception: [Errno 2] No such file or directory: 'himalaya'
+2026-10-20 17:57:42,063 [INFO] Found 0 new notices
+2026-10-20 17:57:42,063 [INFO] Cycle complete. Sleeping 30s

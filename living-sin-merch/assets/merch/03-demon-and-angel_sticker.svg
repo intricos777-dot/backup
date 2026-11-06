@@ -1,0 +1,12 @@
+<!-- Watermark: Living_Sin (intricos777-dot) + AI agents (Hermes, Lia, opencode) - collaborative work -->
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="600" viewBox="0 0 600 600">
+        <rect width="600" height="600" rx="40" fill="#0A0A0C"/>
+        <rect x="14" y="14" width="572" height="572" rx="30" fill="none" stroke="#B026FF" stroke-width="4"/>
+        
+        <path d="M300,80 C140,180 140,360 300,500 C460,360 460,180 300,80 Z" fill="none" stroke="#B026FF" stroke-width="6"/>
+        <path d="M300,80 C460,180 460,260 300,340" fill="none" stroke="#FF7A00" stroke-width="10"/>
+        <path d="M300,80 C140,180 140,260 300,340" fill="none" stroke="#B026FF" stroke-width="10"/>
+        <line x1="300" y1="40" x2="300" y2="560" stroke="#FF7A00" stroke-width="4" opacity="0.8"/>
+        <circle cx="300" cy="60" r="6" fill="#B026FF"/><circle cx="300" cy="100" r="6" fill="#B026FF"/><circle cx="300" cy="140" r="6" fill="#B026FF"/><circle cx="300" cy="180" r="6" fill="#B026FF"/><circle cx="300" cy="220" r="6" fill="#B026FF"/><circle cx="300" cy="260" r="6" fill="#B026FF"/><circle cx="300" cy="300" r="6" fill="#B026FF"/><circle cx="300" cy="340" r="6" fill="#B026FF"/><circle cx="300" cy="380" r="6" fill="#B026FF"/><circle cx="300" cy="420" r="6" fill="#B026FF"/><circle cx="300" cy="460" r="6" fill="#B026FF"/><circle cx="300" cy="500" r="6" fill="#B026FF"/><circle cx="300" cy="540" r="6" fill="#B026FF"/>
+        <text x="300" y="570" fill="#B026FF" font-family="Oswald, sans-serif" font-size="26" font-weight="700" letter-spacing="4" text-anchor="middle">DEMON / ANGEL</text>
+        </svg>

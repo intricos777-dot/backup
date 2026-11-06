@@ -1,0 +1,11 @@
+{
+  "timestamp_utc": "2026-08-11T16:00:56Z",
+  "scan_type": "hourly_bde_deep_scan",
+  "status": "clean",
+  "paste_sites_checked": ["pastebin.com", "ghostbin.com", "hastebin.com", "0x0.st"],
+  "github_searches": ["site:github.com intricos777-dot", "site:github.com void-bridge", "site:github.com lin-antimalware-tools"],
+  "tor_available": false,
+  "matches_found": 0,
+  "takedown_required": false,
+  "notes": "No unauthorized mirrors, forks, or leaked code found during this scan cycle."
+}

@@ -1,0 +1,41 @@
+# Maintainer: Living Sin <intricos777@gmail.com>
+pkgname=bde-security-biometrics
+pkgver=1.0.0
+pkgrel=1
+pkgdesc="BDE bioelectrical biometrics PAM module + daemon + browser bridge"
+arch=('any')
+url="https://github.com/intricos777-dot/bde-security-biometrics"
+license=('MIT')
+# numpy and sounddevice are what the Python daemon actually imports.
+# python-requests was previously listed but nothing in the tree imports it.
+# python-sounddevice comes from chaotic-aur; portaudio is its runtime library.
+depends=('python>=3.11' 'python-numpy' 'python-sounddevice' 'portaudio' 'nodejs' 'npm')
+source=("pam/daemon/bde-daemon.py"
+        "pam/daemon/bde-sensor.py"
+        "pam/daemon/bde-daemon.service"
+        "pam/modules/bde-auth"
+        "pam/modules/bde-enroll"
+        "pam/modules/bde-verify"
+        "pam/modules/bde-auth.pam"
+        "tampermonkey/bde-bridge.user.js"
+        "void-browser/extension.js"
+        "void-browser/package.json"
+        "requirements.txt")
+sha256sums=('SKIP' 'SKIP' 'SKIP' 'SKIP' 'SKIP' 'SKIP' 'SKIP' 'SKIP' 'SKIP' 'SKIP' 'SKIP')
+
+package() {
+  install -Dm755 "$srcdir/pam/daemon/bde-daemon.py"  "$pkgdir/opt/bde/daemon/bde-daemon.py"
+  install -Dm755 "$srcdir/pam/daemon/bde-sensor.py"   "$pkgdir/opt/bde/daemon/bde-sensor.py"
+  install -Dm755 "$srcdir/pam/daemon/bde-touchpad.py" "$pkgdir/opt/bde/daemon/bde-touchpad.py"
+  install -Dm755 "$srcdir/pam/modules/bde-auth"      "$pkgdir/usr/local/bin/bde-auth"
+  install -Dm755 "$srcdir/pam/modules/bde-enroll"    "$pkgdir/usr/local/bin/bde-enroll"
+  install -Dm755 "$srcdir/pam/modules/bde-verify"    "$pkgdir/usr/local/bin/bde-verify"
+  install -Dm644 "$srcdir/pam/daemon/bde-daemon.service" "$pkgdir/etc/systemd/system/bde-daemon.service"
+  install -Dm644 "$srcdir/pam/modules/bde-auth.pam"  "$pkgdir/etc/pam.d/bde-auth"
+  install -Dm644 "$srcdir/tampermonkey/bde-bridge.user.js" "$pkgdir/usr/share/bde/tampermonkey/bde-bridge.user.js"
+  install -Dm644 "$srcdir/void-browser/extension.js" "$pkgdir/usr/share/bde/void-browser/extension.js"
+  install -Dm644 "$srcdir/void-browser/package.json" "$pkgdir/usr/share/bde/void-browser/package.json"
+  install -Dm644 "$srcdir/requirements.txt"           "$pkgdir/usr/share/bde/requirements.txt"
+  install -Dm755 "$srcdir/scripts/install-bde.sh"    "$pkgdir/usr/bin/install-bde"
+  install -Dm755 "$srcdir/scripts/bootstrap-venv.sh" "$pkgdir/usr/bin/bootstrap-bde-venv"
+}

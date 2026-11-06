@@ -1,0 +1,123 @@
+# Kali Zen Suite — Red Hat / Black Hat / White Hat Toolset
+# Reconnaissance
+nmap
+masscan
+naabu
+rustscan
+zmap
+unicornscan
+amass
+sublist3r
+subfinder
+assetfinder
+theHarvester
+recon-ng
+spiderfoot
+maltego
+shodan-cli
+censys-search
+
+# Web Application
+burpsuite
+zaproxy
+ffuf
+feroxbuster
+gobuster
+dirb
+dirbuster
+dirsearch
+katana
+nikto
+nuclei
+wpscan
+whatweb
+wafw00f
+sqlmap
+nosqlmap
+xsser
+commix
+dalfox
+arjun
+paramspider
+
+# Exploitation
+metasploit-framework
+searchsploit
+exploitdb
+routersploit
+beef-xss
+impacket-tools
+responder
+evil-winrm
+crackmapexec
+
+# Password Attacks
+hydra
+john
+hashcat
+medusa
+ncrack
+cewl
+maskprocessor
+hashcat-utils
+hcxtools
+hcxkeys
+rainbowcrack
+ophcrack
+
+# Wireless
+aircrack-ng
+wifite2
+kismet
+reaver
+pixiewps
+mdk4
+bettercap
+hcxdumptool
+
+# Post-Exploitation
+proxychains-ng
+socat
+chisel
+ligolo-ng
+bloodhound
+
+# Social Engineering
+setoolkit
+king-phisher
+gophish
+
+# Forensics / Anti-Forensics
+autopsy
+sleuthkit
+binwalk
+foremost
+volatility3
+rekall
+bulk_extractor
+hashdeep
+chkrootkit
+rkhunter
+lynis
+
+# Reverse Engineering
+ghidra
+radare2
+cutter
+x64dbg
+apktool
+jadx
+pwntools
+ropper
+
+# Hardware / IoT
+hackrf
+rtl-sdr
+gqrx
+sdrangel
+gnuradio
+uhd
+
+# BDE Security Overlay
+bde-security-biometrics
+lin-antimalware

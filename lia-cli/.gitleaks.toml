@@ -1,0 +1,10 @@
+[allowlist]
+description = "test fixtures only"
+paths = [
+  '''test-inbox\.sh''',
+  '''test-bridge-contract\.sh''',
+  '''data/memory/lia-memory\.vault\.json''',
+]
+regexes = [
+  '''PLACEHOLDER_WRONG''',
+]

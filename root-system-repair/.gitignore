@@ -1,0 +1,16 @@
+.env
+.env.*
+secrets/
+*.key
+*.pem
+*.p12
+*.pfx
+*.kdbx
+*.sqlite
+*.db
+*.log
+__pycache__/
+*.pyc
+.DS_Store
+*~
+*.swp

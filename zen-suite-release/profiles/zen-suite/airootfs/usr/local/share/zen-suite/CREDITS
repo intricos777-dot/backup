@@ -1,0 +1,36 @@
+Zen Suite Release — Credits
+=============================
+
+Project Lead / Build Engineer
+-----------------------------
+- sin (intricos777-dot)
+
+Core Technologies
+-----------------
+- Arch Linux / archiso — base ISO tooling
+- Linux-zen kernel — tuned desktop/server kernel
+- Garuda Linux — daily driver, tooling inspiration
+- systemd — init/systemd-networkd
+- Fastfetch — system info
+- Neovim — editor
+
+AI / Automation Contributors
+----------------------------
+- Hermes Agent — workflow automation, packaging, integration
+- OpenCode / SuperCode wrappers — self-healing automation
+- Lia.CLI — memory + legal bridge tooling
+- Polsia.CLI — business automation framework
+- AI Autonomy Framework — Shamir commitment/crypto utilities
+
+Community / Inspiration
+-----------------------
+- Balena Etcher — USB flashing
+- GitHub Pages — hosting
+- Balena — etcher ecosystem
+
+Special Thanks
+--------------
+- Everyone who tested, debugged, or shipped feedback.
+- No corporations. No VC. Built by hands on keyboards.
+
+License: MIT / Open Source

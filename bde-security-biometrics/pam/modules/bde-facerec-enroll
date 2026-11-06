@@ -1,0 +1,128 @@
+#!/usr/bin/env python3
+# Watermark: Living_Sin (intricos777-dot) + AI agents (Hermes, Lia, opencode, kilo) - collaborative work
+# Copyright (c) 2026 Living Sin (intricos777-dot) + AI agents (Hermes, Lia, opencode, kilo) - collaborative work
+# Licensed under Living Sin Proprietary License (LSPL-1.0)
+# See LICENSE file for details.
+"""
+BDE Facial Recognition Enrollment Tool
+Captures face samples via camera and creates an enrollment profile.
+Usage: bde-facerec-enroll [username] [--samples N]
+"""
+import argparse
+import hashlib
+import json
+import os
+import struct
+import sys
+import time
+from pathlib import Path
+
+STATE_DIR = Path(os.environ.get("BDE_STATE_DIR", "/var/lib/bde-daemon"))
+
+# Load the face sensor directly (no daemon round-trip needed for enrollment).
+import importlib.util
+
+# Load the face sensor by file path (filename has a hyphen, not importable by name).
+_SENSOR_PATH = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", "daemon", "bde-facerec.py"))
+_spec = importlib.util.spec_from_file_location("bde_facerec", _SENSOR_PATH)
+_bde_facerec = importlib.util.module_from_spec(_spec)
+_spec.loader.exec_module(_bde_facerec)
+capture_signature = _bde_facerec.capture_signature
+
+
+def features_to_bytes(features: list) -> bytes:
+    return struct.pack(f"{len(features)}d", *features)
+
+
+def enroll(username: str, num_samples: int = 3):
+    print(f"=== BDE Facial Recognition Enrollment ===")
+    print(f"User: {username}")
+    print(f"Samples: {num_samples}")
+    print()
+
+    all_features = []
+    for i in range(num_samples):
+        print(f"[{i+1}/{num_samples}] Capture face... look at camera", end="", flush=True)
+        try:
+            sig = capture_signature()
+            if sig.get("status") == "liveness_failed":
+                print(f" FAILED (liveness: {sig.get('detail')})")
+                if i < num_samples - 1:
+                    time.sleep(1)
+                continue
+            if sig.get("status") == "error":
+                print(f" FAILED ({sig.get('reason')})")
+                if i < num_samples - 1:
+                    time.sleep(1)
+                continue
+            if not sig:
+                print(" FAILED (no face detected)")
+                if i < num_samples - 1:
+                    time.sleep(1)
+                continue
+            features = sig.get("features", [])
+            if not features:
+                print(" FAILED (no features)")
+                if i < num_samples - 1:
+                    time.sleep(1)
+                continue
+            all_features.append(features)
+            print(f" OK ({len(features)} dims, hash={sig.get('hash', '?')[:16]}...)")
+        except Exception as e:
+            print(f" ERROR: {e}")
+            if i < num_samples - 1:
+                time.sleep(1)
+
+    if len(all_features) < 1:
+        print("\nERROR: No valid face samples captured")
+        sys.exit(1)
+
+    # Average features across samples
+    n = len(all_features[0])
+    avg = [0.0] * n
+    for features in all_features:
+        for i in range(n):
+            avg[i] += features[i]
+    avg = [v / len(all_features) for v in avg]
+
+    profile_bytes = features_to_bytes(avg)
+    profile_hash = hashlib.sha256(profile_bytes).hexdigest()
+
+    STATE_DIR.mkdir(parents=True, exist_ok=True)
+    profile_path = STATE_DIR / f"{username}.profile"
+    profile_path.write_bytes(profile_bytes)
+    profile_path.chmod(0o600)
+
+    meta = {
+        "username": username,
+        "modality": "facerec",
+        "samples": len(all_features),
+        "hash": profile_hash,
+        "num_features": len(avg),
+        "created": time.strftime("%Y-%m-%dT%H:%M:%S"),
+    }
+    meta_path = STATE_DIR / f"{username}.meta.json"
+    meta_path.write_text(json.dumps(meta, indent=2))
+    meta_path.chmod(0o600)
+
+    print(f"\n=== Enrollment Complete ===")
+    print(f"  Profile: {profile_path}")
+    print(f"  Hash:    {profile_hash}")
+    print(f"  Features: {len(avg)} dims")
+    print(f"  Samples averaged: {len(all_features)}")
+    print()
+    print("Next: Add to PAM stack:")
+    print("  auth sufficient /usr/local/bin/bde-auth")
+    print("  (bde-auth routes through the daemon which loads bde-facerec)")
+
+
+def main():
+    parser = argparse.ArgumentParser(description="BDE Facial Recognition Enrollment")
+    parser.add_argument("username", nargs="?", default=os.environ.get("USER", "user"))
+    parser.add_argument("--samples", type=int, default=3)
+    args = parser.parse_args()
+    enroll(args.username, args.samples)
+
+
+if __name__ == "__main__":
+    main()

@@ -1,0 +1,24 @@
+[Unit]
+Description=Crypto Bot API Server (Lia Bridge)
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=livings
+WorkingDirectory=/home/livings/Projects/crypto-bot
+ExecStart=/usr/bin/env npx tsx src/server/api.ts
+Restart=always
+RestartSec=30
+StandardOutput=journal
+StandardError=journal
+SyslogIdentifier=crypto-bot-api
+EnvironmentFile=/home/livings/Projects/crypto-bot/.env
+Environment=NODE_ENV=production
+Environment=PORT=4123
+
+# Resource limits
+LimitNOFILE=65536
+
+[Install]
+WantedBy=multi-user.target

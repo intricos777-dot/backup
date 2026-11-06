@@ -1,0 +1,4150 @@
+{
+  "generated_at": "2026-08-09T00:24:39.756064+00:00",
+  "owner": "intricos777-dot",
+  "scope": "core algorithm repositories",
+  "repos": {
+    "beverage-company": {
+      "path": "/home/sin/Projects/beverage-company",
+      "remote": "origin\thttps://github.com/intricos777-dot/beverage-company.git (fetch)",
+      "branch": "master",
+      "head_commit": "6118da4e3d27e3ee71902596fd094df665661293",
+      "head_commit_date": "2026-08-08T19:59:38-04:00",
+      "files": [
+        {
+          "path": "COPYRIGHT.txt",
+          "sha256": "7a2b2b524bcdb1fc0c1d914abfd2d8737e9fe290e0ff948c9cd9c025b7d29faa",
+          "bytes": 192,
+          "symbols": []
+        },
+        {
+          "path": "README.md",
+          "sha256": "3cf30e8433114e815de9dc7b3855a399b704ff7ea26e8c94e656659338e76a5e",
+          "bytes": 856,
+          "symbols": []
+        },
+        {
+          "path": "configs/bde-policy.json",
+          "sha256": "52aaa8bde72b47925c6c048744d352ec38360272bdda2c04fbdb8c165af1a378",
+          "bytes": 199,
+          "symbols": []
+        },
+        {
+          "path": "data/products.json",
+          "sha256": "b7837d9d6e8c0d97d32061254eccc820af24649cbfb7132f03da0aba220c7fc5",
+          "bytes": 1508,
+          "symbols": []
+        },
+        {
+          "path": "logs/debug-latest.log",
+          "sha256": "fe971efec957499436a48effa610084835c02fe2e6f3b443aa6303eb49ddd824",
+          "bytes": 250,
+          "symbols": []
+        },
+        {
+          "path": "logs/self-heal.log",
+          "sha256": "0547ffb260cf148cbd4f907246f7e537e53d82d80b2a3d39bcc2c208c5aa915f",
+          "bytes": 589,
+          "symbols": []
+        },
+        {
+          "path": "scripts/self-debug.sh",
+          "sha256": "ca2f0c4189553e7f5b05dd1ce2868fd97dddbb8d9515e0ebd133cec134cf9d08",
+          "bytes": 254,
+          "symbols": []
+        },
+        {
+          "path": "scripts/self-heal.sh",
+          "sha256": "4287b6af12cf68a590c231d66773b7625f24ad64af3158a15c3c47bbf7296731",
+          "bytes": 403,
+          "symbols": []
+        },
+        {
+          "path": "security/bde/README.md",
+          "sha256": "1b356995a4f5f46719274049bd7f83e82f46e2e1a7f4f565e20cc270e4146ea3",
+          "bytes": 152,
+          "symbols": []
+        },
+        {
+          "path": "src/beverage_catalog.py",
+          "sha256": "af3dda17726ecf5375e1874e9b2e775c2f9c71955cd1925188010490bd41e477",
+          "bytes": 884,
+          "symbols": [
+            "load_catalog",
+            "list_products",
+            "product_by_id",
+            "products_by_category",
+            "regional_flavors"
+          ]
+        },
+        {
+          "path": "src/beverage_service.py",
+          "sha256": "4e392278cd5d096876f52922b01d99332c2646cb4746b067424d407a1fbc2619",
+          "bytes": 751,
+          "symbols": [
+            "Drink",
+            "health",
+            "list_drinks",
+            "add_drink"
+          ]
+        },
+        {
+          "path": "tests/__init__.py",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "bytes": 0,
+          "symbols": []
+        },
+        {
+          "path": "tests/test_catalog.py",
+          "sha256": "85f3489fed85b0e5e4546a065b58824ddd336bb68bb5e42bb1bf05805fc48d5e",
+          "bytes": 1426,
+          "symbols": [
+            "TestBeverageCatalog",
+            "test_catalog_loads",
+            "test_product_by_id",
+            "test_products_by_category",
+            "test_regional_flavors",
+            "test_self_heal_script_executable"
+          ]
+        },
+        {
+          "path": "tests/test_service.py",
+          "sha256": "dcf1a9f6768d15d18e40e7f64a5741d96a2e8e2d9b686c9d520a7480635e195b",
+          "bytes": 170,
+          "symbols": [
+            "test_import"
+          ]
+        },
+        {
+          "path": "tests/test_smoke.py",
+          "sha256": "a5b452b4fdd146a585b953a98f4a813ab1f09bdb870d3d4efd09b4d87feb0ae0",
+          "bytes": 125,
+          "symbols": []
+        },
+        {
+          "path": "vm/bootstrap.json",
+          "sha256": "eb5ebbe3e9566a56ea0d97883424b22f059daecde3a52820bad89f93a44616ea",
+          "bytes": 208,
+          "symbols": []
+        }
+      ]
+    },
+    "japanese-imports-llc": {
+      "path": "/home/sin/Projects/japanese-imports-llc",
+      "remote": "origin\thttps://github.com/intricos777-dot/japanese-imports-llc.git (fetch)",
+      "branch": "master",
+      "head_commit": "c7c5cdd8dbdd4e7e93e193146322accd04d5bfe3",
+      "head_commit_date": "2026-08-08T19:59:39-04:00",
+      "files": [
+        {
+          "path": ".gitignore",
+          "sha256": "c7cd0fc55d4b88bc4ed87b1cdc33670d9046174ab762188a0f2ce10290bb56e0",
+          "bytes": 20,
+          "symbols": []
+        },
+        {
+          "path": "COPYRIGHT.txt",
+          "sha256": "7a2b2b524bcdb1fc0c1d914abfd2d8737e9fe290e0ff948c9cd9c025b7d29faa",
+          "bytes": 192,
+          "symbols": []
+        },
+        {
+          "path": "README.md",
+          "sha256": "aa98a7280d6c5b4b22d4908a8cf7359e289085739dc6b0b8cf5d446da0c33411",
+          "bytes": 441,
+          "symbols": []
+        },
+        {
+          "path": "configs/bde-policy.json",
+          "sha256": "52aaa8bde72b47925c6c048744d352ec38360272bdda2c04fbdb8c165af1a378",
+          "bytes": 199,
+          "symbols": []
+        },
+        {
+          "path": "configs/minds.json",
+          "sha256": "7e777051b89b794f529572f1efa32a7c9e584462668074681e6b3c8dc374d0ba",
+          "bytes": 406,
+          "symbols": []
+        },
+        {
+          "path": "data/inventory.json",
+          "sha256": "8e92611804cc40f96b3ed41722666c3c67148d67ca42471eac69a51b09f336b6",
+          "bytes": 4606,
+          "symbols": []
+        },
+        {
+          "path": "data/shipments.json",
+          "sha256": "91f64e829bb666a9b631592964762775b2334b8595aa7ee265fddbe097beb01c",
+          "bytes": 2641,
+          "symbols": []
+        },
+        {
+          "path": "data/suppliers.json",
+          "sha256": "55737a0dd0bcc9ea86e2d414d7bae9ae064d0b5e49844958ca9fc761c0c19ee0",
+          "bytes": 4228,
+          "symbols": []
+        },
+        {
+          "path": "docs/COMPLIANCE.md",
+          "sha256": "c61f5ad32c7e96cf1d276d9fb3a770f0f438336e5b22347b316a58c5c17e3f8b",
+          "bytes": 516,
+          "symbols": []
+        },
+        {
+          "path": "docs/SOURCING.md",
+          "sha256": "dc1fe498fcaa4e4204e055a34b93cd110b6152136d621f2f9a480a11ed4e4771",
+          "bytes": 462,
+          "symbols": []
+        },
+        {
+          "path": "integrations/supplier_discovery.py",
+          "sha256": "b3859e6e9b68e0b2e93dc43b6b6a03c6d875194a149fe768c8f92a3ce1bcecdf",
+          "bytes": 3216,
+          "symbols": [
+            "_search_opencorporates",
+            "discover_suppliers",
+            "sync_suppliers"
+          ]
+        },
+        {
+          "path": "integrations/supplier_integration.py",
+          "sha256": "bcad222a602aa8f53193d63d23787cdce9705df4b175322345963c572992d51e",
+          "bytes": 3406,
+          "symbols": [
+            "_search_opencorporates",
+            "discover_suppliers",
+            "sync_suppliers"
+          ]
+        },
+        {
+          "path": "integrations/supplier_registry.py",
+          "sha256": "37531f2774c2c7627f2859f2aa57dce68650135f0013389c4d335034735dcd06",
+          "bytes": 1072,
+          "symbols": [
+            "load",
+            "save",
+            "add_supplier",
+            "list_suppliers"
+          ]
+        },
+        {
+          "path": "integrations/supplier_sync.py",
+          "sha256": "3952bb716a0497c377dca512d442afc4f52d3b34b77553a4c819c4849f152e47",
+          "bytes": 939,
+          "symbols": [
+            "_log",
+            "sync_suppliers"
+          ]
+        },
+        {
+          "path": "logs/debug-latest.log",
+          "sha256": "b9a1196f78851a28dab0ef8bbc591b77195652454e3e96b5051c6f164d3c2853",
+          "bytes": 622,
+          "symbols": []
+        },
+        {
+          "path": "logs/self-heal.log",
+          "sha256": "886b7d8957476fed02b08e94e2a61cacc8d9d6333cc531e17689cb58e803af90",
+          "bytes": 556,
+          "symbols": []
+        },
+        {
+          "path": "scripts/self-debug.sh",
+          "sha256": "ca2f0c4189553e7f5b05dd1ce2868fd97dddbb8d9515e0ebd133cec134cf9d08",
+          "bytes": 254,
+          "symbols": []
+        },
+        {
+          "path": "scripts/self-heal.sh",
+          "sha256": "4287b6af12cf68a590c231d66773b7625f24ad64af3158a15c3c47bbf7296731",
+          "bytes": 403,
+          "symbols": []
+        },
+        {
+          "path": "security/bde/README.md",
+          "sha256": "1b356995a4f5f46719274049bd7f83e82f46e2e1a7f4f565e20cc270e4146ea3",
+          "bytes": 152,
+          "symbols": []
+        },
+        {
+          "path": "src/imports_service.py",
+          "sha256": "7ee48e20ee7977d1320c57d0fa2deaafcec61bcc1a52c30d1c476080c9afdb81",
+          "bytes": 536,
+          "symbols": [
+            "health",
+            "shipments"
+          ]
+        },
+        {
+          "path": "src/inventory.py",
+          "sha256": "36bb06eb4820b4af253f9fe504ec958e47dc3fbb276468f103cf4084f1d6a996",
+          "bytes": 878,
+          "symbols": [
+            "load",
+            "save",
+            "add_item",
+            "list_items"
+          ]
+        },
+        {
+          "path": "src/shipments.py",
+          "sha256": "d863a84a026d12e4a4b670d7a3137e915749365ea1350ded06fa0704e9d0d664",
+          "bytes": 1097,
+          "symbols": [
+            "load",
+            "save",
+            "create_shipment",
+            "list_shipments"
+          ]
+        },
+        {
+          "path": "tests/test_inventory.py",
+          "sha256": "01280a990eaf863f7558caa1df77794531fab9dac3a0c177b4fd8f286d3fa436",
+          "bytes": 1394,
+          "symbols": [
+            "InventoryTests",
+            "test_add_item",
+            "test_list_items",
+            "SupplierTests",
+            "test_add_supplier",
+            "test_list_suppliers"
+          ]
+        },
+        {
+          "path": "tests/test_service.py",
+          "sha256": "e6cb19759491a046bb2555ed0177fbde33c9b7f776147322f08e3eb6920a481f",
+          "bytes": 169,
+          "symbols": [
+            "test_import"
+          ]
+        },
+        {
+          "path": "tests/test_shipments.py",
+          "sha256": "ca005117cb81d2d71c5dac7986fb094aad233b40baf1b57c46f809dc35309127",
+          "bytes": 579,
+          "symbols": [
+            "ShipmentTests",
+            "test_create_shipment"
+          ]
+        },
+        {
+          "path": "tests/test_smoke.py",
+          "sha256": "a5b452b4fdd146a585b953a98f4a813ab1f09bdb870d3d4efd09b4d87feb0ae0",
+          "bytes": 125,
+          "symbols": []
+        },
+        {
+          "path": "vm/bootstrap.json",
+          "sha256": "eb5ebbe3e9566a56ea0d97883424b22f059daecde3a52820bad89f93a44616ea",
+          "bytes": 208,
+          "symbols": []
+        }
+      ]
+    },
+    "sen-isp-business": {
+      "path": "/home/sin/Projects/sen-isp-business",
+      "remote": "origin\thttps://github.com/intricos777-dot/sen-isp-business.git (fetch)",
+      "branch": "master",
+      "head_commit": "20e17ff874cfa1f6b889364cda27a17ef7350b16",
+      "head_commit_date": "2026-08-08T19:59:41-04:00",
+      "files": [
+        {
+          "path": ".env.example",
+          "sha256": "318912bae28be16505d526088625695314783473be0313c62f3ba8971b9fc242",
+          "bytes": 122,
+          "symbols": []
+        },
+        {
+          "path": ".gitignore",
+          "sha256": "136c15d5bb74aa60eb511e93885da807cc399ec72907fa4f3fabd4a1a7e30171",
+          "bytes": 30,
+          "symbols": []
+        },
+        {
+          "path": "COPYRIGHT.txt",
+          "sha256": "facf4b0ff191b77c48fdf9b26371a26db577dea4c1b2859ea7010f8fc05ea705",
+          "bytes": 146,
+          "symbols": []
+        },
+        {
+          "path": "README.md",
+          "sha256": "00ef315dd1017ca883e1b8049cf67cda432decda26d82fe4a73119f200837a18",
+          "bytes": 709,
+          "symbols": []
+        },
+        {
+          "path": "backend/app/main.py",
+          "sha256": "4b8090410a106c776240f4ce34463a012526c82a8b3586c33cde35ddd24f74b4",
+          "bytes": 169,
+          "symbols": [
+            "health"
+          ]
+        },
+        {
+          "path": "backend/app/models/incident.py",
+          "sha256": "1435fb4a267ce2d583fe45a6202599e31f5a78d44d8bb4e6299bac41f908f565",
+          "bytes": 380,
+          "symbols": [
+            "Incident"
+          ]
+        },
+        {
+          "path": "backend/app/routers/noc.py",
+          "sha256": "799749c5f2244b0745f298144145b1d776c79e29eb03c331ac00401fee92078d",
+          "bytes": 897,
+          "symbols": [
+            "Incident",
+            "async list_incidents",
+            "async create_incident",
+            "async resolve_incident"
+          ]
+        },
+        {
+          "path": "backend/app/routers/provisioning.py",
+          "sha256": "629a7d96b24d7e5445148284cea04392a4c9b92212f86d407940ecd0b503cb25",
+          "bytes": 810,
+          "symbols": [
+            "CreateAccount",
+            "get_service",
+            "async create_account",
+            "async provision"
+          ]
+        },
+        {
+          "path": "backend/app/services/provisioning.py",
+          "sha256": "a288bf6d64a9b34e9ede128f1959bab3d80d4bbf210ded41f8bb7ab83ede11a0",
+          "bytes": 1147,
+          "symbols": [
+            "CustomerAccount:",
+            "ProvisioningService:",
+            "__init__",
+            "create_account",
+            "provision"
+          ]
+        },
+        {
+          "path": "backend/app/services/reconciliation.py",
+          "sha256": "055d834519224fda0b540e437d43e544fa61aedf3f6ff43f8088528df8863a0f",
+          "bytes": 1069,
+          "symbols": [
+            "PayoutRecord:",
+            "ReconciliationLedger:",
+            "__init__",
+            "add",
+            "reconcile"
+          ]
+        },
+        {
+          "path": "backend/app/services/reporting.py",
+          "sha256": "954560c39294b888b991817b8bd2ed0ccc9b319349b824c8fdf3aa996a2807ce",
+          "bytes": 1172,
+          "symbols": [
+            "ReconciliationReporter:",
+            "__init__",
+            "generate_report"
+          ]
+        },
+        {
+          "path": "backend/tests/test_noc.py",
+          "sha256": "ff663631f6790d7e9d82620796d8af23d54a37f4391d248e3ac4efb85d880931",
+          "bytes": 525,
+          "symbols": [
+            "TestNoc",
+            "test_reconciliation"
+          ]
+        },
+        {
+          "path": "backend/tests/test_provisioning.py",
+          "sha256": "7c6f13057b46c3ac39536c29166ca9cb14448ed3fba8578532ed0a5eee093c13",
+          "bytes": 618,
+          "symbols": [
+            "TestProvisioning",
+            "test_create_and_provision"
+          ]
+        },
+        {
+          "path": "backend/tests/test_reconciliation_reports.py",
+          "sha256": "3c4514f5998b5eb0e2d63f27225593d3e706b20a50fcc781ca102afa5b467f52",
+          "bytes": 725,
+          "symbols": [
+            "TestReconciliationReports",
+            "test_generate_report"
+          ]
+        },
+        {
+          "path": "billing/__init__.py",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "bytes": 0,
+          "symbols": []
+        },
+        {
+          "path": "billing/factory.py",
+          "sha256": "e2f391b0daf4a3a514a2c20b6e1a28ddc78b7ee0b6a41f68af5da922c6559e12",
+          "bytes": 544,
+          "symbols": [
+            "get_billing_provider"
+          ]
+        },
+        {
+          "path": "billing/paypal_integration.py",
+          "sha256": "3f4f497322ee66006f47f7966530d60555db4af6565df5c16d266380d0f33e0a",
+          "bytes": 1594,
+          "symbols": [
+            "PayPalPlan:",
+            "SenPayPal:",
+            "__init__",
+            "create_subscription",
+            "cancel_subscription"
+          ]
+        },
+        {
+          "path": "billing/stripe_integration.py",
+          "sha256": "2feb8df9e143c6bdeda9db19e3285c1c57a353b5f852d1a253d4fd335d89d0e6",
+          "bytes": 1567,
+          "symbols": [
+            "Plan:",
+            "SenBilling:",
+            "__init__",
+            "create_checkout",
+            "cancel_subscription"
+          ]
+        },
+        {
+          "path": "config/README.md",
+          "sha256": "eb20b298c4f085c0be494d25b3c9ec81decf78f871da42b60a84ec50c8cf0c4b",
+          "bytes": 609,
+          "symbols": []
+        },
+        {
+          "path": "configs/bde-policy.json",
+          "sha256": "52aaa8bde72b47925c6c048744d352ec38360272bdda2c04fbdb8c165af1a378",
+          "bytes": 199,
+          "symbols": []
+        },
+        {
+          "path": "docs/compliance.md",
+          "sha256": "0c273c26ac90efbff3d4190bab67a48afcc5a65f9d8a179f8d98dc0b7f23fd41",
+          "bytes": 423,
+          "symbols": []
+        },
+        {
+          "path": "docs/legal/privacy-policy.md",
+          "sha256": "6bf0dfccf977e8c9946cd9735251b1d2ec091968ce909803ef6c1416ccc18ec5",
+          "bytes": 622,
+          "symbols": []
+        },
+        {
+          "path": "docs/legal/terms-of-service.md",
+          "sha256": "f0221623a646523b96ed1494b480209909781ef41c7737df31b84d1ac115699f",
+          "bytes": 595,
+          "symbols": []
+        },
+        {
+          "path": "docs/operations.md",
+          "sha256": "f3324c349ec491c22a02663bca252116e58a6c156f1d1dc8ff5ba212586b2340",
+          "bytes": 766,
+          "symbols": []
+        },
+        {
+          "path": "docs/partnerships.md",
+          "sha256": "7e5cd0061e2884efeb289c1fd0cebe045e567203153cc8702939a3d3b8541d38",
+          "bytes": 529,
+          "symbols": []
+        },
+        {
+          "path": "docs/pricing.md",
+          "sha256": "2adb3507ccce6ca083b295d08f01f07286cd4d8ddeda914a49a6c442e8662fe1",
+          "bytes": 516,
+          "symbols": []
+        },
+        {
+          "path": "logs/debug-latest.log",
+          "sha256": "d2b6d2860f29c04002f5442639f7ba22c50120f3f83ff2734a868e645df50744",
+          "bytes": 125,
+          "symbols": []
+        },
+        {
+          "path": "logs/self-heal.log",
+          "sha256": "6e62e85081510bb4826dca2e3b1bfc90bc2c0f81fa319d2ffb8dc602684bd163",
+          "bytes": 260,
+          "symbols": []
+        },
+        {
+          "path": "partners/__init__.py",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "bytes": 0,
+          "symbols": []
+        },
+        {
+          "path": "partners/agreement_template.md",
+          "sha256": "d4a1a333e8665000fd8c963922bda53c208bf67ec60daca46901810a15545352",
+          "bytes": 623,
+          "symbols": []
+        },
+        {
+          "path": "portal/app/api/checkout/route.ts",
+          "sha256": "c4b5db4611c2e66580cede743fd9f5b0f76f7e6d1db82d76bd928697dffbb939",
+          "bytes": 921,
+          "symbols": [
+            "const runtime = 'nodejs';",
+            "async POST"
+          ]
+        },
+        {
+          "path": "portal/app/layout.tsx",
+          "sha256": "fd920466960fd6ec74dac8d87f4d58c6e5c9d0eaf25263c994d3e09b40ec3da0",
+          "bytes": 183,
+          "symbols": []
+        },
+        {
+          "path": "portal/app/page.tsx",
+          "sha256": "0eb816bfb12f3b18e38fe7ea4a2a57d8845aa1a6ac1cfdcb4d1d939d2fc8908d",
+          "bytes": 2663,
+          "symbols": []
+        },
+        {
+          "path": "portal/package.json",
+          "sha256": "521822711c9463db66750495e937fffed32b379daf1534457c00552d00453139",
+          "bytes": 283,
+          "symbols": []
+        },
+        {
+          "path": "regulatory/fcc_licensing_path.md",
+          "sha256": "a2ec9c06b25de0ed0870f3751d60aa5290b86e11cd9f5c9b23f85f66dcb675b9",
+          "bytes": 469,
+          "symbols": []
+        },
+        {
+          "path": "scripts/self-debug.sh",
+          "sha256": "ca2f0c4189553e7f5b05dd1ce2868fd97dddbb8d9515e0ebd133cec134cf9d08",
+          "bytes": 254,
+          "symbols": []
+        },
+        {
+          "path": "scripts/self-heal.sh",
+          "sha256": "4287b6af12cf68a590c231d66773b7625f24ad64af3158a15c3c47bbf7296731",
+          "bytes": 403,
+          "symbols": []
+        },
+        {
+          "path": "security/bde/README.md",
+          "sha256": "1b356995a4f5f46719274049bd7f83e82f46e2e1a7f4f565e20cc270e4146ea3",
+          "bytes": 152,
+          "symbols": []
+        },
+        {
+          "path": "tests/test_smoke.py",
+          "sha256": "a5b452b4fdd146a585b953a98f4a813ab1f09bdb870d3d4efd09b4d87feb0ae0",
+          "bytes": 125,
+          "symbols": []
+        },
+        {
+          "path": "vm/bootstrap.json",
+          "sha256": "eb5ebbe3e9566a56ea0d97883424b22f059daecde3a52820bad89f93a44616ea",
+          "bytes": 208,
+          "symbols": []
+        }
+      ]
+    },
+    "local-emergency-patrol": {
+      "path": "/home/sin/Projects/local-emergency-patrol",
+      "remote": "origin\thttps://github.com/intricos777-dot/local-emergency-patrol.git (fetch)",
+      "branch": "master",
+      "head_commit": "e28139a92fa5719582ead38949cb5c5ed219d660",
+      "head_commit_date": "2026-08-08T19:59:42-04:00",
+      "files": [
+        {
+          "path": ".gitignore",
+          "sha256": "aa19c69fdc0e0576df3642ae6ecb36d93370071fa3c5d0b370cead665ac30c59",
+          "bytes": 68,
+          "symbols": []
+        },
+        {
+          "path": "COPYRIGHT.txt",
+          "sha256": "facf4b0ff191b77c48fdf9b26371a26db577dea4c1b2859ea7010f8fc05ea705",
+          "bytes": 146,
+          "symbols": []
+        },
+        {
+          "path": "README.md",
+          "sha256": "2244602cb067edbcf1b7f9004599b9208a4245d457fe1ddf103610eed7c74cb5",
+          "bytes": 736,
+          "symbols": []
+        },
+        {
+          "path": "backend/Dockerfile",
+          "sha256": "09202a3a170b5310aa3e9bd8d562dd44e65db494e201826e412a89f657f7688d",
+          "bytes": 180,
+          "symbols": []
+        },
+        {
+          "path": "backend/app/__init__.py",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "bytes": 0,
+          "symbols": []
+        },
+        {
+          "path": "backend/app/main.py",
+          "sha256": "099c5eec3b9bcda4afb44ce119018776f3f82a26e0326d3cacbe0ac30c60d4cf",
+          "bytes": 190,
+          "symbols": [
+            "health"
+          ]
+        },
+        {
+          "path": "backend/app/models/__init__.py",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "bytes": 0,
+          "symbols": []
+        },
+        {
+          "path": "backend/app/models/schemas.py",
+          "sha256": "27e7a3380f0902d766fb4003d4e0ad9e7268d372c7b31850020299845d29bb60",
+          "bytes": 562,
+          "symbols": [
+            "Responder",
+            "PatrolShift",
+            "Incident"
+          ]
+        },
+        {
+          "path": "backend/app/routers/__init__.py",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "bytes": 0,
+          "symbols": []
+        },
+        {
+          "path": "backend/app/routers/health.py",
+          "sha256": "68aa38dfc8c861af6371d15b39fd0cf6be02cccb670d421cd35ffd2081acd610",
+          "bytes": 218,
+          "symbols": [
+            "Health",
+            "async health_check"
+          ]
+        },
+        {
+          "path": "backend/app/routers/incidents.py",
+          "sha256": "6d1d8a3b171493e8dd65cb2d64cb24aa59a15b11138fd3dee9114c43f650c9f1",
+          "bytes": 597,
+          "symbols": [
+            "Incident",
+            "async list_incidences",
+            "async create_incident"
+          ]
+        },
+        {
+          "path": "backend/app/routers/patrols.py",
+          "sha256": "c421665ffeb18bf2b47927f1f848d89ca1d26d1d80fddfc3f103990d8a7937b0",
+          "bytes": 732,
+          "symbols": [
+            "PatrolShift",
+            "async list_patrols",
+            "async create_patrol"
+          ]
+        },
+        {
+          "path": "backend/app/routers/responders.py",
+          "sha256": "042ebe895d085c3e5f62f2f8a45d3e9c360404e525ec0756d6aacb9c7a702aed",
+          "bytes": 541,
+          "symbols": [
+            "Responder",
+            "async list_responders",
+            "async create_responder"
+          ]
+        },
+        {
+          "path": "backend/app/services/__init__.py",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "bytes": 0,
+          "symbols": []
+        },
+        {
+          "path": "backend/app/services/dispatch.py",
+          "sha256": "1dc4cd68c49348d31bb91e4c778ddcc29c89277207cd59ddee3fa2c985b10066",
+          "bytes": 879,
+          "symbols": [
+            "_haversine_m",
+            "find_nearest"
+          ]
+        },
+        {
+          "path": "backend/pyproject.toml",
+          "sha256": "7508aba216a144ecb2b14e71b642fe59ed2eb7aab23b17e112ce1b841795306d",
+          "bytes": 464,
+          "symbols": []
+        },
+        {
+          "path": "backend/tests/__init__.py",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "bytes": 0,
+          "symbols": []
+        },
+        {
+          "path": "backend/tests/test_dispatch.py",
+          "sha256": "fc6de62fe318ff6f18e31754b6c6179c49bab8078fa0fb43f38a07a9c735caac",
+          "bytes": 846,
+          "symbols": [
+            "test_nearest_active_patrol"
+          ]
+        },
+        {
+          "path": "configs/bde-policy.json",
+          "sha256": "52aaa8bde72b47925c6c048744d352ec38360272bdda2c04fbdb8c165af1a378",
+          "bytes": 199,
+          "symbols": []
+        },
+        {
+          "path": "deploy/docker-compose.yml",
+          "sha256": "b0a00773d86cfcd1d37fdb3d284ff8a6577f0d1d3bc8bd0a0294c80b8cdca4e1",
+          "bytes": 250,
+          "symbols": []
+        },
+        {
+          "path": "logs/debug-latest.log",
+          "sha256": "e18745200fdd183a218b673b6af38bb59d6ea262802048ea32300526fe38a057",
+          "bytes": 133,
+          "symbols": []
+        },
+        {
+          "path": "logs/self-heal.log",
+          "sha256": "6e62e85081510bb4826dca2e3b1bfc90bc2c0f81fa319d2ffb8dc602684bd163",
+          "bytes": 260,
+          "symbols": []
+        },
+        {
+          "path": "scripts/self-debug.sh",
+          "sha256": "ca2f0c4189553e7f5b05dd1ce2868fd97dddbb8d9515e0ebd133cec134cf9d08",
+          "bytes": 254,
+          "symbols": []
+        },
+        {
+          "path": "scripts/self-heal.sh",
+          "sha256": "4287b6af12cf68a590c231d66773b7625f24ad64af3158a15c3c47bbf7296731",
+          "bytes": 403,
+          "symbols": []
+        },
+        {
+          "path": "security/bde/README.md",
+          "sha256": "1b356995a4f5f46719274049bd7f83e82f46e2e1a7f4f565e20cc270e4146ea3",
+          "bytes": 152,
+          "symbols": []
+        },
+        {
+          "path": "tests/smoke.txt",
+          "sha256": "5618eadecf51752db8007bedd4c7a79cb67d018ed98814f3868b96b9aa087611",
+          "bytes": 9,
+          "symbols": []
+        },
+        {
+          "path": "vm/bootstrap.json",
+          "sha256": "eb5ebbe3e9566a56ea0d97883424b22f059daecde3a52820bad89f93a44616ea",
+          "bytes": 208,
+          "symbols": []
+        }
+      ]
+    },
+    "space-edge-network": {
+      "path": "/home/sin/Projects/space-edge-network",
+      "remote": "origin\thttps://github.com/intricos777-dot/space-edge-network.git (fetch)",
+      "branch": "master",
+      "head_commit": "5e1d6a1502d095dbd44b6e8195dd1cc53b375dd3",
+      "head_commit_date": "2026-08-08T19:59:43-04:00",
+      "files": [
+        {
+          "path": ".gitignore",
+          "sha256": "31b3f79a074fe86a29c9e7cd30e48af7098321c478f8f6e2d3082a0f651e544d",
+          "bytes": 30,
+          "symbols": []
+        },
+        {
+          "path": "BLOCKERS.md",
+          "sha256": "5bc14cb5217fb2fca3bc6ec21318a3bffe45ff5584a4bf18197fdff01ca4e61a",
+          "bytes": 747,
+          "symbols": []
+        },
+        {
+          "path": "COPYRIGHT.txt",
+          "sha256": "7a2b2b524bcdb1fc0c1d914abfd2d8737e9fe290e0ff948c9cd9c025b7d29faa",
+          "bytes": 192,
+          "symbols": []
+        },
+        {
+          "path": "README.md",
+          "sha256": "49ccea2c8b90a89cdf20578db8b69809dc5829c1fba3b6a766e488ae7821ba11",
+          "bytes": 714,
+          "symbols": []
+        },
+        {
+          "path": "backend/.pytest_cache/.gitignore",
+          "sha256": "3ed731b65d06150c138e2dadb0be0697550888a6b47eb8c45ecc9adba8b8e9bd",
+          "bytes": 37,
+          "symbols": []
+        },
+        {
+          "path": "backend/.pytest_cache/CACHEDIR.TAG",
+          "sha256": "37dc88ef9a0abeddbe81053a6dd8fdfb13afb613045ea1eb4a5c815a74a3bde4",
+          "bytes": 191,
+          "symbols": []
+        },
+        {
+          "path": "backend/.pytest_cache/README.md",
+          "sha256": "73fd6fccdd802c419a6b2d983d6c3173b7da97558ac4b589edec2dfe443db9ad",
+          "bytes": 302,
+          "symbols": []
+        },
+        {
+          "path": "backend/.pytest_cache/v/cache/lastfailed",
+          "sha256": "d8ef7989efce23c81d8277980df717198eaf3a22b93c2bed29d0ded09a598441",
+          "bytes": 82,
+          "symbols": []
+        },
+        {
+          "path": "backend/.pytest_cache/v/cache/nodeids",
+          "sha256": "6ef3e4affea4fccc52aadcdf2a6b97d5eb973e8eb8b4442f9cdd30ad95aaa8e7",
+          "bytes": 2902,
+          "symbols": []
+        },
+        {
+          "path": "backend/Dockerfile",
+          "sha256": "09202a3a170b5310aa3e9bd8d562dd44e65db494e201826e412a89f657f7688d",
+          "bytes": 180,
+          "symbols": []
+        },
+        {
+          "path": "backend/app/fastapi_app.py",
+          "sha256": "be5d4304d84b5e3c7b8e654c6e28440821023a942da8fb328a2dbe264b406c85",
+          "bytes": 1041,
+          "symbols": []
+        },
+        {
+          "path": "backend/app/main.py",
+          "sha256": "b5b63f7ccaafcc0dabace3c62976d36a34667db9f87ad1e97c160bb2bb6414ad",
+          "bytes": 1042,
+          "symbols": []
+        },
+        {
+          "path": "backend/app/routers/backups.py",
+          "sha256": "d054db141a9eafef318c72c3450ae73824881f8c2c4680b20b8a1eb6bf3cdc75",
+          "bytes": 515,
+          "symbols": [
+            "BackupMeta",
+            "async list_backups",
+            "async register_backup"
+          ]
+        },
+        {
+          "path": "backend/app/routers/cerebellum.py",
+          "sha256": "64111738f7cb764d7e2f357d4d57d381280c8476373d355f86b3a81c98029e91",
+          "bytes": 681,
+          "symbols": [
+            "CerebellumNode",
+            "async list_nodes",
+            "async register_node"
+          ]
+        },
+        {
+          "path": "backend/app/routers/dragoon.py",
+          "sha256": "06509df83eef5dd4e620bfb62b04f4e30735559a1f593ab64101acde5fef608e",
+          "bytes": 725,
+          "symbols": [
+            "DragoonRuntime",
+            "AssetChunk",
+            "async get_runtime",
+            "async set_runtime",
+            "async list_assets",
+            "async add_asset"
+          ]
+        },
+        {
+          "path": "backend/app/routers/drone_health.py",
+          "sha256": "b738218c16f114313255e0afeda515a5cc03884f99510a31a7ed318757e0a873",
+          "bytes": 1345,
+          "symbols": [
+            "ComponentIn",
+            "async get_drone_health",
+            "async check_drone"
+          ]
+        },
+        {
+          "path": "backend/app/routers/drone_missions.py",
+          "sha256": "bfe9a74a194ae7226e3b12f69d3a7b40563fc012cb6b01e511a590bd39e5f513",
+          "bytes": 1096,
+          "symbols": [
+            "WaypointIn",
+            "MissionIn",
+            "async run_mission"
+          ]
+        },
+        {
+          "path": "backend/app/routers/drones.py",
+          "sha256": "c1be77f3a05f66375b8abe9466324e84bb48ef8888fb3c9334a4382fcb4fb815",
+          "bytes": 740,
+          "symbols": [
+            "Drone",
+            "async list_drones",
+            "async create_drone"
+          ]
+        },
+        {
+          "path": "backend/app/routers/edge.py",
+          "sha256": "839eb34ef4b9ab8498d853f58660c7968dec1ea0f8a24d6d543ffccc2066e5af",
+          "bytes": 1172,
+          "symbols": [
+            "EdgeStatus",
+            "async edge_status",
+            "async edge_connect",
+            "async edge_disconnect"
+          ]
+        },
+        {
+          "path": "backend/app/routers/grid.py",
+          "sha256": "36cce6a5e27e05a7ef755244330d932aa139a8862e3e3683a6cb208fd4262089",
+          "bytes": 1668,
+          "symbols": [
+            "TelemetryIn",
+            "async grid_health",
+            "async register_satellite",
+            "async register_drone",
+            "async ingest_telemetry"
+          ]
+        },
+        {
+          "path": "backend/app/routers/ground.py",
+          "sha256": "ce1b869c4b85a9a591d0b4d809180d7d88b0b1fb8367a57339c1f264521db5a4",
+          "bytes": 507,
+          "symbols": [
+            "GroundStation",
+            "async list_ground_stations",
+            "async create_ground_station"
+          ]
+        },
+        {
+          "path": "backend/app/routers/health.py",
+          "sha256": "68aa38dfc8c861af6371d15b39fd0cf6be02cccb670d421cd35ffd2081acd610",
+          "bytes": 218,
+          "symbols": [
+            "Health",
+            "async health_check"
+          ]
+        },
+        {
+          "path": "backend/app/routers/mining.py",
+          "sha256": "8ad1c262da03a87b13f47f9558aadb06dca30cb6dd03706e070bc61b3ce63609",
+          "bytes": 617,
+          "symbols": [
+            "WalletEntry",
+            "MinerConfig",
+            "async list_miners",
+            "async set_wallets"
+          ]
+        },
+        {
+          "path": "backend/app/routers/missions.py",
+          "sha256": "18d4b1481d69c4aaba3388e484bc974541406925362e9ce4f76a54499edb0c8a",
+          "bytes": 784,
+          "symbols": [
+            "Mission",
+            "async list_missions",
+            "async create_mission"
+          ]
+        },
+        {
+          "path": "backend/app/routers/neuromorphic.py",
+          "sha256": "d873e916d220dd991dee3fdc51917524bf8540b3d652b30d91aec3024da547ff",
+          "bytes": 837,
+          "symbols": [
+            "NeuromorphicNode",
+            "async list_neuromorphic_nodes",
+            "async get_neuromorphic_node"
+          ]
+        },
+        {
+          "path": "backend/app/routers/patrols.py",
+          "sha256": "e1da9ee5abd1980119420a97035c7e89747eae06286a97756a4ca4a60ad71a3d",
+          "bytes": 877,
+          "symbols": [
+            "PatrolQuery",
+            "async run_patrol",
+            "async latest_patrols"
+          ]
+        },
+        {
+          "path": "backend/app/routers/quantum_loop.py",
+          "sha256": "6051871d46446943d4444fc57ec09d30153da6f2ed184562cb7e615068820408",
+          "bytes": 846,
+          "symbols": [
+            "QuantumNode",
+            "async list_nodes",
+            "async register_node",
+            "async attach_node",
+            "async detach_node"
+          ]
+        },
+        {
+          "path": "backend/app/routers/satellite_health.py",
+          "sha256": "96956ac86d273a659ed57893b336afd224a8138117e35fd7dae9d9ba0dff1674",
+          "bytes": 1428,
+          "symbols": [
+            "SubsystemIn",
+            "async get_satellite_health",
+            "async check_satellite"
+          ]
+        },
+        {
+          "path": "backend/app/routers/satellites.py",
+          "sha256": "31e28b1feed28c2e9bb5e3ce432301fe2d1903bb37b2191bb63fad62643131ee",
+          "bytes": 837,
+          "symbols": [
+            "Satellite",
+            "async list_satellites",
+            "async create_satellite"
+          ]
+        },
+        {
+          "path": "backend/app/routers/security.py",
+          "sha256": "e6eae9f6a648893e5c8da1511bd2a5f5c018c7bf44dd9cbbc84c1f66e12a6f8b",
+          "bytes": 930,
+          "symbols": [
+            "SecurityHealth",
+            "async security_health",
+            "async audit_event",
+            "async lin_scan"
+          ]
+        },
+        {
+          "path": "backend/app/services/cerebellum.py",
+          "sha256": "50709c64f602d05beac11d28de760ab90e995b1161751927e09b3b78d7ee8a19",
+          "bytes": 190,
+          "symbols": []
+        },
+        {
+          "path": "backend/app/services/edge.py",
+          "sha256": "09fb49aa923d410f54c60039a767c892414adbec3ca40e312406d3d61dafadf1",
+          "bytes": 164,
+          "symbols": [
+            "has_active_isp"
+          ]
+        },
+        {
+          "path": "backend/app/services/encryption.py",
+          "sha256": "39cf38ad86ffbab928e363ab2e441d724c212dbd699d6316e15df169ab0a5200",
+          "bytes": 1184,
+          "symbols": [
+            "_get_key",
+            "encrypt_text",
+            "decrypt_text"
+          ]
+        },
+        {
+          "path": "backend/app/services/isp.py",
+          "sha256": "911795968e6fd90d7060c6b1479197d4839019b3c4818d2c090ef6b153980ac4",
+          "bytes": 103,
+          "symbols": [
+            "pick_uplink"
+          ]
+        },
+        {
+          "path": "backend/app/services/neuromorphic_sync.py",
+          "sha256": "e4322a6f0ea52d268b1abc347b40b2562747418790657febe98b5b15b65413e6",
+          "bytes": 1336,
+          "symbols": [
+            "load_neuromorphic_nodes",
+            "map_node_to_cerebellum",
+            "sync_all",
+            "node_for_name"
+          ]
+        },
+        {
+          "path": "backend/app/services/security.py",
+          "sha256": "a7afc60431201c1ff39b03da5c2b9804981fb50be7df3e4dae966f9634d77889",
+          "bytes": 602,
+          "symbols": []
+        },
+        {
+          "path": "backend/app/services/telemetry.py",
+          "sha256": "8eebd25b69e75c52245d501dbb0fd75c8aacdfd09d02e78fbbb113d7a742d691",
+          "bytes": 88,
+          "symbols": [
+            "health_status"
+          ]
+        },
+        {
+          "path": "backend/app/standalone_health.py",
+          "sha256": "70973d68593e84340565fd1bd3db5e1857ca5465478749f9dd950c5a2919a1bf",
+          "bytes": 257,
+          "symbols": [
+            "health"
+          ]
+        },
+        {
+          "path": "backend/pyproject.toml",
+          "sha256": "f57c92920fcc0a5897522918a16d83c1266c3537de82443e725bebf05429ccc1",
+          "bytes": 439,
+          "symbols": []
+        },
+        {
+          "path": "backend/space_edge_network.egg-info/PKG-INFO",
+          "sha256": "c4e3ecdb2966ebca87c9fbbe8e37612688ef4e79367280ab8c1af986ea8cca5e",
+          "bytes": 465,
+          "symbols": []
+        },
+        {
+          "path": "backend/space_edge_network.egg-info/SOURCES.txt",
+          "sha256": "3a27b74d15d3936da90f3133982a3166364e469df983fa75e6b31067b35ca700",
+          "bytes": 855,
+          "symbols": []
+        },
+        {
+          "path": "backend/space_edge_network.egg-info/dependency_links.txt",
+          "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+          "bytes": 1,
+          "symbols": []
+        },
+        {
+          "path": "backend/space_edge_network.egg-info/requires.txt",
+          "sha256": "cfd4fbac63b0d1181d8b7f53e50d14ecb3c6553833c912083ac172b5b1fd1225",
+          "bytes": 148,
+          "symbols": []
+        },
+        {
+          "path": "backend/space_edge_network.egg-info/top_level.txt",
+          "sha256": "8a8f60ecb09b7e64c6d5214a8043865e608507db8c3f61f995eae6d078875901",
+          "bytes": 4,
+          "symbols": []
+        },
+        {
+          "path": "backend/tests/__init__.py",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "bytes": 0,
+          "symbols": []
+        },
+        {
+          "path": "backend/tests/test_backups.py",
+          "sha256": "91d96318b9e842048eef2fb8cb312b50aa67e0cdbafe5481480da272de1d98ec",
+          "bytes": 582,
+          "symbols": [
+            "TestBackups",
+            "test_store_and_load"
+          ]
+        },
+        {
+          "path": "backend/tests/test_cerebellum.py",
+          "sha256": "0b82edcb0a755850ce22aa5a2932386a1c44cee38ef49037c9734bf3aad5421e",
+          "bytes": 1722,
+          "symbols": [
+            "TestCerebellum",
+            "test_agent_package_roundtrip",
+            "test_node_install_and_load",
+            "test_archive"
+          ]
+        },
+        {
+          "path": "backend/tests/test_drone_health_api.py",
+          "sha256": "aba6dbbb8701a9c82ba484ca7d9d7a39a72d824bdb22e2d3b4ea44630a5e60cf",
+          "bytes": 965,
+          "symbols": [
+            "test_drone_health_check",
+            "test_satellite_health_check",
+            "test_grid_telemetry"
+          ]
+        },
+        {
+          "path": "backend/tests/test_drone_missions_api.py",
+          "sha256": "472e95647dcc5a6a99f3f18a566e08355f2887885919bbdf96b1807249d5dc33",
+          "bytes": 713,
+          "symbols": [
+            "test_run_mission_api"
+          ]
+        },
+        {
+          "path": "backend/tests/test_edge.py",
+          "sha256": "4846c11305672c3b2720da26d30a7c1d31dab39c4df49151f947ded9cbd8b986",
+          "bytes": 669,
+          "symbols": [
+            "TestEdgeClient",
+            "test_connect",
+            "test_disconnect"
+          ]
+        },
+        {
+          "path": "backend/tests/test_github_patrol.py",
+          "sha256": "dab13a5d7a8c6df96d68b61b50db6efb3ec97db3848083b1a3a02d512bec986c",
+          "bytes": 737,
+          "symbols": [
+            "TestGithubPatrol",
+            "test_patrol_scheduler_offline"
+          ]
+        },
+        {
+          "path": "backend/tests/test_mining.py",
+          "sha256": "d0222a9a4717ab00e6b1c28a0afb628907c1f7626d3a634201891d81da2c09ca",
+          "bytes": 1191,
+          "symbols": [
+            "TestMiningConfig",
+            "test_cpu_miner_wallets",
+            "test_gpu_miner_config",
+            "test_encrypted_wallet_roundtrip"
+          ]
+        },
+        {
+          "path": "backend/tests/test_mission_planning.py",
+          "sha256": "c1c8727a8f4aa17be99cb36805d87373a8fb5d400a17ccba888f8c6a8ab02299",
+          "bytes": 1214,
+          "symbols": [
+            "TestSpaceOps",
+            "test_satellite_chain_assignment",
+            "test_drone_servicing_readiness",
+            "test_telemetry_health"
+          ]
+        },
+        {
+          "path": "backend/tests/test_neuromorphic_sync.py",
+          "sha256": "a3b659c81f8a50c27870b452dad976012f3ea8f93ab941d40381288d96314adf",
+          "bytes": 2210,
+          "symbols": [
+            "TestNeuromorphicSync",
+            "test_load_nodes_returns_list",
+            "test_map_node_fields",
+            "test_sync_all_maps_all_nodes",
+            "test_node_for_name_found",
+            "test_node_for_name_missing",
+            "test_router_list_endpoint",
+            "test_router_get_endpoint"
+          ]
+        },
+        {
+          "path": "backend/tests/test_security.py",
+          "sha256": "483eda93167b0d1de565fa08021b6b136960a73d4e14f36c5cf4ca8b5643af2a",
+          "bytes": 1859,
+          "symbols": [
+            "TestSecurityGrid",
+            "test_bde_biometric_enrollment",
+            "test_key_wrap_roundtrip",
+            "test_chain_hardening",
+            "test_access_policy",
+            "test_quarantine_rule"
+          ]
+        },
+        {
+          "path": "cerebellum/__init__.py",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "bytes": 0,
+          "symbols": []
+        },
+        {
+          "path": "cerebellum/agent/package.py",
+          "sha256": "be31a9ee4eb5474327f6b401439edc61dc7361dd390ed95501fac04e0cc66f1c",
+          "bytes": 1845,
+          "symbols": [
+            "AgentManifest:",
+            "compute_checksum",
+            "AgentPackage:",
+            "add_file",
+            "finalize",
+            "to_dict"
+          ]
+        },
+        {
+          "path": "cerebellum/mesh/__init__.py",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "bytes": 0,
+          "symbols": []
+        },
+        {
+          "path": "cerebellum/mesh/discovery.py",
+          "sha256": "9055b2d3ab703c6767cc401e083093ca86702d25e3eb03ab0631fd3158c74c92",
+          "bytes": 313,
+          "symbols": [
+            "discover"
+          ]
+        },
+        {
+          "path": "cerebellum/node/__init__.py",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "bytes": 0,
+          "symbols": []
+        },
+        {
+          "path": "cerebellum/node/runtime.py",
+          "sha256": "e0353a5986b042ba560cbd82d465091607bd68ce43ca922d7212d393fd4844e6",
+          "bytes": 2032,
+          "symbols": [
+            "NodeRuntime:",
+            "install",
+            "load",
+            "call"
+          ]
+        },
+        {
+          "path": "cerebellum/protocol/__init__.py",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "bytes": 0,
+          "symbols": []
+        },
+        {
+          "path": "cerebellum/protocol/replicate.py",
+          "sha256": "81afd87a31670994481388c7a979cb3cb062172acab16ccf12b76484977aa750",
+          "bytes": 328,
+          "symbols": [
+            "replicate"
+          ]
+        },
+        {
+          "path": "cerebellum/store/__init__.py",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "bytes": 0,
+          "symbols": []
+        },
+        {
+          "path": "cerebellum/store/archive.py",
+          "sha256": "9bf9f29d6b2547075cd9231733bcc54e8a35cdbc6e4f69ceee9d91bd7c57c0bb",
+          "bytes": 1555,
+          "symbols": [
+            "ArchiveEntry:",
+            "AgentArchive:",
+            "__init__",
+            "put",
+            "list"
+          ]
+        },
+        {
+          "path": "configs/bde-policy.json",
+          "sha256": "52aaa8bde72b47925c6c048744d352ec38360272bdda2c04fbdb8c165af1a378",
+          "bytes": 199,
+          "symbols": []
+        },
+        {
+          "path": "dashboard/.gitignore",
+          "sha256": "9f9bfd1122920cefcd8494efd3c7d1cc16af5d164447f9c5c95a5146c6b39daf",
+          "bytes": 30,
+          "symbols": []
+        },
+        {
+          "path": "dashboard/index.html",
+          "sha256": "298d7cf482a2aa50e26b292d02d7f61d24e13a121a96a34fe18c36a78ef0d96b",
+          "bytes": 307,
+          "symbols": []
+        },
+        {
+          "path": "dashboard/package.json",
+          "sha256": "ccb651d82c0dc2420859df93d725fc476fd49717c1a43af755f8009e9458f411",
+          "bytes": 645,
+          "symbols": []
+        },
+        {
+          "path": "dashboard/postcss.config.js",
+          "sha256": "190c877db466995bf1482f4a16abd06e04a89ede3119341e2a86ff96e1737b27",
+          "bytes": 80,
+          "symbols": [
+            "default"
+          ]
+        },
+        {
+          "path": "dashboard/src/App.tsx",
+          "sha256": "aabdf92a4ac253ea7f4e4dc850ee1a6e8e7ac45c21befa866caa9acea0e8bb5d",
+          "bytes": 1552,
+          "symbols": []
+        },
+        {
+          "path": "dashboard/src/components/layout/Layout.tsx",
+          "sha256": "a36cb402053411a3abed1bb76cf3f8fbee1f0f152e7a6ebc4c91905c14ef8307",
+          "bytes": 397,
+          "symbols": []
+        },
+        {
+          "path": "dashboard/src/components/satellite/SatelliteGrid.tsx",
+          "sha256": "285c98cdabb539b3bfcf23756aec601b8591785f77ce0beda3f6a031af6144d2",
+          "bytes": 4359,
+          "symbols": []
+        },
+        {
+          "path": "dashboard/src/index.css",
+          "sha256": "42070e0b45bb201b2b838a52aaaa6e965f964e0b542d97f1fe517fe59c4b75a8",
+          "bytes": 23,
+          "symbols": []
+        },
+        {
+          "path": "dashboard/src/main.tsx",
+          "sha256": "6e9e5807fcbd48b75a96db5cbef36c996262196be42e6d4760dc86babbe61ad2",
+          "bytes": 230,
+          "symbols": []
+        },
+        {
+          "path": "dashboard/src/pages/Cerebellum.tsx",
+          "sha256": "6a7b070a7438e88af6487234b55d9b7a1951fa4dad8ef5d9cc67f32e5d0698ef",
+          "bytes": 1726,
+          "symbols": []
+        },
+        {
+          "path": "dashboard/src/pages/DragoonOffload.tsx",
+          "sha256": "eea644431f122cacb0da3264d24f87ffbfdd2edb09ed2744d68998afed102aee",
+          "bytes": 1864,
+          "symbols": []
+        },
+        {
+          "path": "dashboard/src/pages/DragoonRuntime.tsx",
+          "sha256": "a3de774427a2539d359c1f1ade14b4a52558fa298d7d3e30b490be9041f7a309",
+          "bytes": 1743,
+          "symbols": []
+        },
+        {
+          "path": "dashboard/src/pages/Edge.tsx",
+          "sha256": "56d9bab2ed9b1b4b291d4959fbb5092aca4ff96a5b8aaa79e915ade459260098",
+          "bytes": 1278,
+          "symbols": []
+        },
+        {
+          "path": "dashboard/src/pages/Mining.tsx",
+          "sha256": "d3c302427a995539455591bff79482647c688a134516ce1782a8b30d385fdf20",
+          "bytes": 995,
+          "symbols": []
+        },
+        {
+          "path": "dashboard/src/pages/Patrols.tsx",
+          "sha256": "98a6d9c057cd10f987883fcceb2deffdd1117b3a2b318cdfd4add4f4557e10c0",
+          "bytes": 1749,
+          "symbols": []
+        },
+        {
+          "path": "dashboard/src/pages/QuantumLoop.tsx",
+          "sha256": "ccdec23d5c95764d2770c25d9406c9a14193f9e0e8874a3fdd4c9934334fa103",
+          "bytes": 1890,
+          "symbols": []
+        },
+        {
+          "path": "dashboard/src/pages/SatelliteGrid.tsx",
+          "sha256": "9a5caa02013a172c223431eaa20bd2841d2cd0e8a5861f9ccd902009a0191e04",
+          "bytes": 259,
+          "symbols": []
+        },
+        {
+          "path": "dashboard/src/pages/Security.tsx",
+          "sha256": "830b8840e363a13dce7f5cfacde51f9a003ce509b28c4ea6946ebc85359236a7",
+          "bytes": 1504,
+          "symbols": []
+        },
+        {
+          "path": "dashboard/src/services/api/dragoon.ts",
+          "sha256": "0669e966d3e729ecf17f0499cb77fee0592e3252227e1f03c7703d15c89c4322",
+          "bytes": 1190,
+          "symbols": [
+            "const dragoonApi = axios.create",
+            "type DragoonRuntime =",
+            "type AssetChunk =",
+            "type OffloadJob =",
+            "const getDragoonRuntime =",
+            "const setDragoonRuntime =",
+            "const listDragoonAssets =",
+            "const addDragoonAsset ="
+          ]
+        },
+        {
+          "path": "dashboard/src/services/api/space-edge.ts",
+          "sha256": "16cc3f0e99a7762a0ee1342ca8bc10f1cf1031b8731a044417c84a1dde134c7a",
+          "bytes": 2100,
+          "symbols": [
+            "const spaceEdgeApi = axios.create",
+            "const listSatellites =",
+            "const listDrones =",
+            "const listMissions =",
+            "const getEdgeStatus =",
+            "const connectEdge =",
+            "const disconnectEdge =",
+            "const listMiners ="
+          ]
+        },
+        {
+          "path": "dashboard/tsconfig.json",
+          "sha256": "5f47d37b70dad9156c0c4544618b840962d507f58339232b3b79d42b3fb41610",
+          "bytes": 566,
+          "symbols": []
+        },
+        {
+          "path": "dashboard/vite.config.ts",
+          "sha256": "6dc0ce25c4170ac9fbadb4dbd19ca5c2ceb57b9c5efc5090b82e2923f53dd679",
+          "bytes": 133,
+          "symbols": [
+            "default defineConfig"
+          ]
+        },
+        {
+          "path": "deploy/docker-compose.yml",
+          "sha256": "f2f87983b143c20b950e5467a22e49323ebd13efd43366972c1086aa97a28423",
+          "bytes": 155,
+          "symbols": []
+        },
+        {
+          "path": "docs/architecture.md",
+          "sha256": "f2ff7f5e966480b82362356d96ea22ee8fe94b92bf3ba11b1641f8288c5df937",
+          "bytes": 528,
+          "symbols": []
+        },
+        {
+          "path": "docs/backup.md",
+          "sha256": "fa9c76a60a7c52f7b8667f8e53a067103d8f3dd1fb5357ad75584b73fe40a366",
+          "bytes": 286,
+          "symbols": []
+        },
+        {
+          "path": "docs/cerebellum.md",
+          "sha256": "a4b1db96e301f706711beb989fe04ed4ac98048865c7cc3cc8c2a0202e67d2ba",
+          "bytes": 661,
+          "symbols": []
+        },
+        {
+          "path": "docs/earthnet-auto-connect.md",
+          "sha256": "dda412f09c3fc10ffca632e7ccd2f7a4961c68b2a37d43c6822414d819502ac4",
+          "bytes": 855,
+          "symbols": []
+        },
+        {
+          "path": "docs/mining.md",
+          "sha256": "fd0db16a9cd7f1fd7143dacac17db44736b20035706b8fce4e38ca24d9817035",
+          "bytes": 339,
+          "symbols": []
+        },
+        {
+          "path": "docs/security-grid.md",
+          "sha256": "6ad274acd04cf7ad19eb503e941d7ed6dd37636542c30042d4adda65fc052e26",
+          "bytes": 530,
+          "symbols": []
+        },
+        {
+          "path": "drone/__init__.py",
+          "sha256": "10bc958251acf146304ecca5b69ccbfce3f294ab9f4b3bab877602aeb3964188",
+          "bytes": 71,
+          "symbols": []
+        },
+        {
+          "path": "drone/circuit_breaker.py",
+          "sha256": "fba129b9a1461d20fa1e24ed9dab91d407780d094614f8ad6dcaaa6ad749d4a5",
+          "bytes": 1553,
+          "symbols": [
+            "CBState",
+            "CircuitBreaker:",
+            "__init__",
+            "allow",
+            "record_success",
+            "record_failure",
+            "wrap",
+            "wrapper"
+          ]
+        },
+        {
+          "path": "drone/debug_wrapper.py",
+          "sha256": "0baaae51b6d71912a29679b6c9f4910920a7d5191915ab9c3bc6a6017722fce0",
+          "bytes": 1313,
+          "symbols": [
+            "DroneDebugWrapper:",
+            "__init__",
+            "log",
+            "trace_method",
+            "wrapper",
+            "recent"
+          ]
+        },
+        {
+          "path": "drone/flight.py",
+          "sha256": "327b5ea916e07599cb59d7656eabc746be021854cc5cb9d46622feb5b70665fa",
+          "bytes": 2189,
+          "symbols": [
+            "Waypoint:",
+            "FlightPlan:",
+            "FlightWrapper:",
+            "__init__",
+            "pre_flight",
+            "execute",
+            "_haversine"
+          ]
+        },
+        {
+          "path": "drone/maintenance.py",
+          "sha256": "ffbd6d834446ddc2081b70f66addd25d4a9fac3e92ae9f1f0080465638562c18",
+          "bytes": 3744,
+          "symbols": [
+            "DroneHealthStatus",
+            "ComponentReading:",
+            "DroneHealth:",
+            "DroneMaintenanceWrapper:",
+            "__init__",
+            "check",
+            "_attempt_recovery",
+            "_recover"
+          ]
+        },
+        {
+          "path": "drone/mission.py",
+          "sha256": "15653f2c6dfd59d691a28ad98ce404850fb0a759b8bbcae45a189991d4f42902",
+          "bytes": 2124,
+          "symbols": [
+            "MissionPlan:",
+            "MissionAutomation:",
+            "__init__",
+            "register",
+            "run"
+          ]
+        },
+        {
+          "path": "drone/servicing.py",
+          "sha256": "1c5a724c46d79f2a85a3338f1b810b4bb94f3575a72c818e8bbc5b6b1dd458b9",
+          "bytes": 2269,
+          "symbols": [
+            "ServicingMission:",
+            "__init__",
+            "pre_flight",
+            "execute_inspection",
+            "execute_repair",
+            "complete"
+          ]
+        },
+        {
+          "path": "ground/isp/edge/__init__.py",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "bytes": 0,
+          "symbols": []
+        },
+        {
+          "path": "ground/isp/edge/client.py",
+          "sha256": "0d35cc2113c217fae309549c01de154916f4830769628a8e5cd4ec0fd302d429",
+          "bytes": 1229,
+          "symbols": [
+            "EdgeConnection:",
+            "EarthnetEdgeClient:",
+            "__init__",
+            "connect",
+            "disconnect"
+          ]
+        },
+        {
+          "path": "ground/isp/nm/dispatcher.sh",
+          "sha256": "e04fbd839c0078537320d7eb654a4ab2e874a8d330d916fb8dc72b6de2c9dfee",
+          "bytes": 1226,
+          "symbols": []
+        },
+        {
+          "path": "ground/isp/systemd/earthnet-edge.service",
+          "sha256": "793b0ca898c84eb7e4c075b558901f045e54012065096126e568434ca416cb97",
+          "bytes": 470,
+          "symbols": []
+        },
+        {
+          "path": "ground/miner/__init__.py",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "bytes": 0,
+          "symbols": []
+        },
+        {
+          "path": "ground/miner/cuda_controller.py",
+          "sha256": "5e2e0d94634d4ef7f01230594d86daf71841f75c0cd4f1e6f103a213e009ed04",
+          "bytes": 990,
+          "symbols": [
+            "CudaMinerConfig:",
+            "CudaMinerStats:",
+            "CudaMiningController:",
+            "__init__",
+            "attach",
+            "detach"
+          ]
+        },
+        {
+          "path": "logs/debug-latest.log",
+          "sha256": "5277afcb40432321b525360b4b143c929fa37547c377c4f83769101eb505df02",
+          "bytes": 125,
+          "symbols": []
+        },
+        {
+          "path": "logs/self-heal.log",
+          "sha256": "d58169ca1998929cab60a8bf14a402680aa472c463bb835f11eb9da58033b53f",
+          "bytes": 260,
+          "symbols": []
+        },
+        {
+          "path": "satellite/__init__.py",
+          "sha256": "4f992a0985e786b5cf18c8c575786c23d5365b482b8a5587621c33c76444d41e",
+          "bytes": 73,
+          "symbols": []
+        },
+        {
+          "path": "satellite/backup/__init__.py",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "bytes": 0,
+          "symbols": []
+        },
+        {
+          "path": "satellite/backup/encrypted_store.py",
+          "sha256": "c4e5f74a9a3e677b639d5ab6d5c1d6be54f86e24d4c699d8ab94e7d9a784a530",
+          "bytes": 2113,
+          "symbols": [
+            "BackupChunk:",
+            "EncryptedBackupStore:",
+            "__init__",
+            "_chunk_path",
+            "store",
+            "load"
+          ]
+        },
+        {
+          "path": "satellite/chaining/relay.py",
+          "sha256": "f484804104e52dcc5392b85847519142ccd53080d7667986d3d76c151f1b522a",
+          "bytes": 444,
+          "symbols": [
+            "next_hop"
+          ]
+        },
+        {
+          "path": "satellite/circuit_breaker.py",
+          "sha256": "64ebfddff365ef3f8306f5eb5d0203235ef10d279f9a2e32b1c7f276b83e0c6e",
+          "bytes": 1453,
+          "symbols": [
+            "CBState",
+            "CircuitBreaker:",
+            "__init__",
+            "allow",
+            "record_success",
+            "record_failure",
+            "wrap",
+            "wrapper"
+          ]
+        },
+        {
+          "path": "satellite/debug_wrapper.py",
+          "sha256": "772d423f986d1cc5d5294fe47d79401f5d837dd443ccc47851b8ae42c5054b4d",
+          "bytes": 1347,
+          "symbols": [
+            "SatelliteDebugWrapper:",
+            "__init__",
+            "log",
+            "trace_method",
+            "wrapper",
+            "recent"
+          ]
+        },
+        {
+          "path": "satellite/grid.py",
+          "sha256": "47eb07a2e0dd46807974faa91af129ca6f897003a3d047b0057963848372bddc",
+          "bytes": 2778,
+          "symbols": [
+            "SatalightGrid:",
+            "__init__",
+            "register_satellite",
+            "register_drone",
+            "inspect_satellite",
+            "check_drone",
+            "dispatch_maintenance",
+            "grid_health"
+          ]
+        },
+        {
+          "path": "satellite/maintenance.py",
+          "sha256": "53052c1244b15f195c62cc0fd7650df06610c272390f4da483207e559e08f6e8",
+          "bytes": 3155,
+          "symbols": [
+            "SatelliteHealthStatus",
+            "SubsystemReading:",
+            "SatelliteHealth:",
+            "SatelliteMaintenanceWrapper:",
+            "__init__",
+            "check",
+            "_recover",
+            "_recover_one"
+          ]
+        },
+        {
+          "path": "satellite/mining/__init__.py",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "bytes": 0,
+          "symbols": []
+        },
+        {
+          "path": "satellite/mining/worker.py",
+          "sha256": "8db5e766a8435da7ca661b5dbf68f12838cc9848e799d4c6d2050319dc4e945c",
+          "bytes": 1843,
+          "symbols": [
+            "WalletEntry:",
+            "MinerConfig:",
+            "primary",
+            "MiningStats:",
+            "CpuMiningWorker:",
+            "__init__",
+            "start",
+            "stop"
+          ]
+        },
+        {
+          "path": "satellite/orbit.py",
+          "sha256": "ccdcbebc77d5d4145095fb7173797171d1f40b0d0dfeae1c12e29652634b3b5d",
+          "bytes": 1236,
+          "symbols": [
+            "OrbitMaintenance:",
+            "__init__",
+            "decay_compensation",
+            "attitude_trim"
+          ]
+        },
+        {
+          "path": "satellite/payload.py",
+          "sha256": "80891ba8d8315d502558718c332194b74fbc1793107b61dce419421082735e8c",
+          "bytes": 741,
+          "symbols": [
+            "PayloadMaintenance:",
+            "__init__",
+            "safe_state",
+            "reboot"
+          ]
+        },
+        {
+          "path": "satellite/telemetry.py",
+          "sha256": "1663e3284aa8e7f1d7d07c9a4d20d08b4ef9757724be468364fa9b642f7ae526",
+          "bytes": 1327,
+          "symbols": [
+            "TelemetrySample:",
+            "to_subsystem_readings",
+            "SubsystemReading:"
+          ]
+        },
+        {
+          "path": "scripts/self-debug.sh",
+          "sha256": "ca2f0c4189553e7f5b05dd1ce2868fd97dddbb8d9515e0ebd133cec134cf9d08",
+          "bytes": 254,
+          "symbols": []
+        },
+        {
+          "path": "scripts/self-heal.sh",
+          "sha256": "4287b6af12cf68a590c231d66773b7625f24ad64af3158a15c3c47bbf7296731",
+          "bytes": 403,
+          "symbols": []
+        },
+        {
+          "path": "security/__init__.py",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "bytes": 0,
+          "symbols": []
+        },
+        {
+          "path": "security/access/policy.py",
+          "sha256": "12a51be670c0f2538f5922bed73b56f0a51d13e694d7bbb022758624b8322287",
+          "bytes": 772,
+          "symbols": [
+            "AccessPolicy:",
+            "__init__",
+            "allowed"
+          ]
+        },
+        {
+          "path": "security/audit/logger.py",
+          "sha256": "db2c079b94d7636c696673d55afaa135be8024a38c6fc95c0fc383bd14127495",
+          "bytes": 1371,
+          "symbols": [
+            "AuditRecord:",
+            "AuditLogger:",
+            "__init__",
+            "log"
+          ]
+        },
+        {
+          "path": "security/bde/README.md",
+          "sha256": "1b356995a4f5f46719274049bd7f83e82f46e2e1a7f4f565e20cc270e4146ea3",
+          "bytes": 152,
+          "symbols": []
+        },
+        {
+          "path": "security/bde/bios.py",
+          "sha256": "f7959eae28a7ad62de6e80114a9f20a4131145bb33c15f6a19ff8af4c69ecfa1",
+          "bytes": 1627,
+          "symbols": [
+            "BiometricTemplate:",
+            "BdeBiometrics:",
+            "__init__",
+            "_hmac",
+            "enroll",
+            "verify",
+            "export"
+          ]
+        },
+        {
+          "path": "security/bde/patrols/__init__.py",
+          "sha256": "6d44a3c4c873a92275098222ce3c0e7919ad7fcd96c6d24c58d0645d3c0742c4",
+          "bytes": 221,
+          "symbols": []
+        },
+        {
+          "path": "security/bde/patrols/adb_patrol.py",
+          "sha256": "94667c5a3a89ab8453984ab961b62692835a86dd32d3216499dfcf8a5ffbe54e",
+          "bytes": 2659,
+          "symbols": [
+            "AdbPatrol:",
+            "__init__",
+            "run",
+            "_save"
+          ]
+        },
+        {
+          "path": "security/bde/patrols/github_scanner.py",
+          "sha256": "1b3ece2b115dc1f883f335fecb2c3285f1729d1b0db5db06bdf705f0b5edf0c6",
+          "bytes": 1880,
+          "symbols": [
+            "ToolCandidate:",
+            "GitHubPatrol:",
+            "__init__",
+            "search",
+            "recommend"
+          ]
+        },
+        {
+          "path": "security/bde/patrols/integrity_patrol.py",
+          "sha256": "6d7090492ecb71e603b74941941ca606c63aa6e35410d49496c090a546a814e9",
+          "bytes": 2400,
+          "symbols": [
+            "IntegrityPatrol:",
+            "__init__",
+            "run",
+            "_save"
+          ]
+        },
+        {
+          "path": "security/bde/patrols/scheduler.py",
+          "sha256": "600cf2c97499dfd6f939b2c9d785746c2fe5c11e2294ab8d42e684c629124a7f",
+          "bytes": 1731,
+          "symbols": [
+            "PatrolRun:",
+            "PatrolScheduler:",
+            "__init__",
+            "run",
+            "_save",
+            "latest"
+          ]
+        },
+        {
+          "path": "security/bde/patrols/system_patrol_scheduler.py",
+          "sha256": "376b97614799f80fa3ed82580087aecf74c30516d4e0d189eda5b2999c41b4b7",
+          "bytes": 1436,
+          "symbols": [
+            "SystemPatrolScheduler:",
+            "__init__",
+            "run",
+            "latest"
+          ]
+        },
+        {
+          "path": "security/bios/attestation.py",
+          "sha256": "cd7eaa2a48b96c1a02ff7f851814174dfc2776dab7fff26b0042ebfa97294dc4",
+          "bytes": 710,
+          "symbols": [
+            "AttestationReport:",
+            "measure_boot"
+          ]
+        },
+        {
+          "path": "security/crypto/keywrap.py",
+          "sha256": "844a23165caf6ce7bd9e0c6a2891e124fec52a213578bc28d2a501d8c1bbbc12",
+          "bytes": 1156,
+          "symbols": [
+            "_get_key",
+            "wrap_secret",
+            "unwrap_secret"
+          ]
+        },
+        {
+          "path": "security/ids/intrusion.py",
+          "sha256": "0684c3a288fbc8030d1249c075ab5ee714e8cb62fc0d6304e673cc13bdaa0850",
+          "bytes": 1235,
+          "symbols": [
+            "IdsEvent:",
+            "ChainIds:",
+            "__init__",
+            "alert"
+          ]
+        },
+        {
+          "path": "security/lin/scanner.py",
+          "sha256": "cf1eb4d850b507c359554ff718bc3337edbde808561a108d9f78c37b7033b665",
+          "bytes": 2835,
+          "symbols": [
+            "LinFinding:",
+            "LinReport:",
+            "LinScanner:",
+            "__init__",
+            "_sha256",
+            "scan_paths"
+          ]
+        },
+        {
+          "path": "security/policy/chain_hardening.py",
+          "sha256": "b42b34691c12b9c8812b7ba96d5c43ad01ac8cc6ea46523ee441c725a91ec568",
+          "bytes": 635,
+          "symbols": [
+            "validate_chain_links",
+            "quarantine_rule"
+          ]
+        },
+        {
+          "path": "tests/test_drone_maintenance.py",
+          "sha256": "c1b39591a81687f135f0027ee9aab5cf5dd1cbdfbac86e6d353bb34489561a9f",
+          "bytes": 1157,
+          "symbols": [
+            "TestDroneMaintenance",
+            "test_nominal",
+            "test_self_healing_recovery",
+            "test_wrap_runtime_fault",
+            "bad"
+          ]
+        },
+        {
+          "path": "tests/test_drone_satellite_wrappers.py",
+          "sha256": "d91d65df201e41f39694b7e0e3992950b493c2104192c991146a6c43f67c637e",
+          "bytes": 1919,
+          "symbols": [
+            "TestDroneDebugWrapper",
+            "test_trace_logging",
+            "test_trace_method_success_and_error",
+            "ok",
+            "bad",
+            "TestSatelliteDebugWrapper",
+            "test_trace",
+            "TestCircuitBreaker"
+          ]
+        },
+        {
+          "path": "tests/test_flight_mission_automation.py",
+          "sha256": "f4836fb1cc449a853f78da4671834931a286b3f101edad613529ac794ac42f9c",
+          "bytes": 1079,
+          "symbols": [
+            "TestFlightMissionAutomation",
+            "test_flight_plan",
+            "test_mission_automation"
+          ]
+        },
+        {
+          "path": "tests/test_orbit_payload.py",
+          "sha256": "37661d04a6892f1f47c4cd14e4341152e7fa29534654c3b06febff54eddf3d41",
+          "bytes": 813,
+          "symbols": [
+            "TestOrbitPayload",
+            "test_orbit_decay",
+            "test_orbit_attitude",
+            "test_payload_safe_and_reboot"
+          ]
+        },
+        {
+          "path": "tests/test_satalight_grid.py",
+          "sha256": "969200da2d8080ebeb521e771024abe6ab3c6fe56e0a3f61f0ef60a77d00c418",
+          "bytes": 946,
+          "symbols": [
+            "TestSatalightGrid",
+            "test_grid_health_flow"
+          ]
+        },
+        {
+          "path": "tests/test_satellite_maintenance.py",
+          "sha256": "731d35863daaab36ab21d30ec9a828b8f9a09762022c3a6c54930f7284f4c94f",
+          "bytes": 1169,
+          "symbols": [
+            "TestSatelliteMaintenance",
+            "test_active",
+            "test_degraded_recovery",
+            "test_defunct"
+          ]
+        },
+        {
+          "path": "tests/test_smoke.py",
+          "sha256": "a5b452b4fdd146a585b953a98f4a813ab1f09bdb870d3d4efd09b4d87feb0ae0",
+          "bytes": 125,
+          "symbols": []
+        },
+        {
+          "path": "vm/bootstrap.json",
+          "sha256": "eb5ebbe3e9566a56ea0d97883424b22f059daecde3a52820bad89f93a44616ea",
+          "bytes": 208,
+          "symbols": []
+        }
+      ]
+    },
+    "polsia-cli": {
+      "path": "/home/sin/Projects/polsia-cli",
+      "remote": "origin\thttps://github.com/intricos777-dot/polsia-cli.git (fetch)",
+      "branch": "master",
+      "head_commit": "bdeb638f26fce32bdd509ac7538cb1d0cb949d66",
+      "head_commit_date": "2026-08-08T19:59:45-04:00",
+      "files": [
+        {
+          "path": ".gitignore",
+          "sha256": "31b3f79a074fe86a29c9e7cd30e48af7098321c478f8f6e2d3082a0f651e544d",
+          "bytes": 30,
+          "symbols": []
+        },
+        {
+          "path": "COPYRIGHT.txt",
+          "sha256": "7a2b2b524bcdb1fc0c1d914abfd2d8737e9fe290e0ff948c9cd9c025b7d29faa",
+          "bytes": 192,
+          "symbols": []
+        },
+        {
+          "path": "README.md",
+          "sha256": "1860270f798836f3567b48bc60f9e943fbe8de18e39340a250cb4b616ffdb48e",
+          "bytes": 879,
+          "symbols": []
+        },
+        {
+          "path": "backend/.pytest_cache/.gitignore",
+          "sha256": "3ed731b65d06150c138e2dadb0be0697550888a6b47eb8c45ecc9adba8b8e9bd",
+          "bytes": 37,
+          "symbols": []
+        },
+        {
+          "path": "backend/.pytest_cache/CACHEDIR.TAG",
+          "sha256": "37dc88ef9a0abeddbe81053a6dd8fdfb13afb613045ea1eb4a5c815a74a3bde4",
+          "bytes": 191,
+          "symbols": []
+        },
+        {
+          "path": "backend/.pytest_cache/README.md",
+          "sha256": "73fd6fccdd802c419a6b2d983d6c3173b7da97558ac4b589edec2dfe443db9ad",
+          "bytes": 302,
+          "symbols": []
+        },
+        {
+          "path": "backend/.pytest_cache/v/cache/lastfailed",
+          "sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+          "bytes": 2,
+          "symbols": []
+        },
+        {
+          "path": "backend/.pytest_cache/v/cache/nodeids",
+          "sha256": "ddc53f8a94635927a4d3f7933bf71dc4bff5d15db4e47321b8bde3b59b7f9dd2",
+          "bytes": 95,
+          "symbols": []
+        },
+        {
+          "path": "backend/Dockerfile",
+          "sha256": "09202a3a170b5310aa3e9bd8d562dd44e65db494e201826e412a89f657f7688d",
+          "bytes": 180,
+          "symbols": []
+        },
+        {
+          "path": "backend/app/main.py",
+          "sha256": "da3d682e43bcf77dff42a5e7a5947cf9c26e8b63464cdc114ba46539a6eda54e",
+          "bytes": 2087,
+          "symbols": [
+            "Responder",
+            "PatrolShift",
+            "Incident",
+            "health",
+            "register_responder",
+            "list_responders",
+            "start_shift",
+            "create_incident"
+          ]
+        },
+        {
+          "path": "backend/app/routers/admin.py",
+          "sha256": "a31d89ce9ab50b7643328436efa38dbccb0d00425ad23fd2a11e15f77382340b",
+          "bytes": 872,
+          "symbols": [
+            "SealRequest",
+            "async seal_paths",
+            "AuditRequest",
+            "async audit_access"
+          ]
+        },
+        {
+          "path": "backend/app/routers/health.py",
+          "sha256": "68aa38dfc8c861af6371d15b39fd0cf6be02cccb670d421cd35ffd2081acd610",
+          "bytes": 218,
+          "symbols": [
+            "Health",
+            "async health_check"
+          ]
+        },
+        {
+          "path": "backend/app/routers/incidents.py",
+          "sha256": "8645eff5ac4592545a0af2560ab8c01b201cf791b39584bdf677988f551a2f21",
+          "bytes": 840,
+          "symbols": [
+            "Incident",
+            "async list_incidents",
+            "async create_incident"
+          ]
+        },
+        {
+          "path": "backend/app/routers/patrols.py",
+          "sha256": "92f32b1d5c4b1f7a1991bdf87ca11aa59d3fce4e1192043d90eb8b9a1a349fc2",
+          "bytes": 881,
+          "symbols": [
+            "PatrolShift",
+            "async list_patrols",
+            "async create_patrol"
+          ]
+        },
+        {
+          "path": "backend/app/routers/payroll.py",
+          "sha256": "f4e3a8c6000f95adc72a4a1c363d2fce72e9ad7a7a2a3d37e894ff54dc127336",
+          "bytes": 1030,
+          "symbols": [
+            "Payout",
+            "async list_payouts",
+            "async create_payout"
+          ]
+        },
+        {
+          "path": "backend/app/routers/responders.py",
+          "sha256": "41029ad579ec4e681a8bbe9126260251307cbf9d493d1d79ff04edd7b66f9e6c",
+          "bytes": 779,
+          "symbols": [
+            "Responder",
+            "async list_responders",
+            "async create_responder"
+          ]
+        },
+        {
+          "path": "backend/app/routers/subsidies.py",
+          "sha256": "668847abab6a00fd7950500423b59bb4320343a57b32b24e702bbb7e4881b240",
+          "bytes": 719,
+          "symbols": [
+            "SubsidyClaim",
+            "async list_subsidies",
+            "async create_subsidy"
+          ]
+        },
+        {
+          "path": "backend/app/services/access_control.py",
+          "sha256": "87d99237b19d8439ce4d12ececf15935697f5aa8f0bc9f1398515317d148dd40",
+          "bytes": 1072,
+          "symbols": [
+            "AccessContext:",
+            "PolsiaAccessPolicy:",
+            "__init__",
+            "allowed",
+            "audit"
+          ]
+        },
+        {
+          "path": "backend/app/services/data_integrity.py",
+          "sha256": "e4953cc148fe2fcdf9a121de882d74385bb4a1efd57aee6e8fb748a5737b6913",
+          "bytes": 1599,
+          "symbols": [
+            "IntegrityRecord:",
+            "_sign",
+            "mark_poisoned",
+            "corrupt_if_externalized",
+            "seal_directory"
+          ]
+        },
+        {
+          "path": "backend/app/services/dispatch.py",
+          "sha256": "bb981366b890fe0ddea64316918897daa745a6bc090b9d6b8674256d6148391a",
+          "bytes": 761,
+          "symbols": [
+            "_haversine_m",
+            "find_nearest_active"
+          ]
+        },
+        {
+          "path": "backend/app/services/fund_routing.py",
+          "sha256": "4096c7ccdeb466b3567fccd0f20ab123784bc9655d578e2804a5ec12f4de64e2",
+          "bytes": 1176,
+          "symbols": [
+            "VerifiedAccount:",
+            "get_allowed_accounts",
+            "validate_payout"
+          ]
+        },
+        {
+          "path": "backend/app/services/payroll.py",
+          "sha256": "61794cda66080d3b1e4c47a617ba78ba13ed7ae98eb76955f2b702460237cc08",
+          "bytes": 289,
+          "symbols": [
+            "estimate_shift_pay",
+            "estimate_incident_bonus"
+          ]
+        },
+        {
+          "path": "backend/app/services/subsidies.py",
+          "sha256": "7a7fccf50240eeeb737ac29001ab60c932e4b5a3baf56b9aa4d972f18ba7f769",
+          "bytes": 270,
+          "symbols": [
+            "eligible_programs"
+          ]
+        },
+        {
+          "path": "backend/polsia_emergency_response.egg-info/PKG-INFO",
+          "sha256": "7bf53ed48678e09b6644800332286a1dc148cb6d9651fb3b30a6b56e1deb6489",
+          "bytes": 537,
+          "symbols": []
+        },
+        {
+          "path": "backend/polsia_emergency_response.egg-info/SOURCES.txt",
+          "sha256": "9bd345f181e7cdd6ebd33e0245d77cce10561ea39e2f58e5319a95e1a9ffe5f4",
+          "bytes": 806,
+          "symbols": []
+        },
+        {
+          "path": "backend/polsia_emergency_response.egg-info/dependency_links.txt",
+          "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+          "bytes": 1,
+          "symbols": []
+        },
+        {
+          "path": "backend/polsia_emergency_response.egg-info/requires.txt",
+          "sha256": "0e1ddcdf137055f6c7439f0e9ec728f2c0b51655896a643718f7024d5e07a66f",
+          "bytes": 176,
+          "symbols": []
+        },
+        {
+          "path": "backend/polsia_emergency_response.egg-info/top_level.txt",
+          "sha256": "8a8f60ecb09b7e64c6d5214a8043865e608507db8c3f61f995eae6d078875901",
+          "bytes": 4,
+          "symbols": []
+        },
+        {
+          "path": "backend/pyproject.toml",
+          "sha256": "d28546a4a7eec43f1c0dffa65d7291e2514d574558122ac30f3b970bf218c696",
+          "bytes": 501,
+          "symbols": []
+        },
+        {
+          "path": "backend/tests/__init__.py",
+          "sha256": "994ecb497f2a461122d8afdcd2ee04bfc64d07c644bafa5d5df80888156fa8d6",
+          "bytes": 100,
+          "symbols": []
+        },
+        {
+          "path": "backend/tests/test_access_control.py",
+          "sha256": "575ff9c1359e1adea5d0a7229c6cd4f38168cc4359ab4478b826696e4cd525df",
+          "bytes": 593,
+          "symbols": [
+            "TestAccessControl",
+            "test_owner_allowed",
+            "test_other_denied"
+          ]
+        },
+        {
+          "path": "backend/tests/test_api.py",
+          "sha256": "cce28ec8330873b36698dd90b1ecba81f726afbf3dcb4fef6b53707d32b6ee61",
+          "bytes": 726,
+          "symbols": [
+            "test_health",
+            "test_responder_and_incident_flow"
+          ]
+        },
+        {
+          "path": "backend/tests/test_data_integrity.py",
+          "sha256": "7feaa23402c88d112cd9dcd2ac099626054e3a49f1908ff2ecd3c1618934f66e",
+          "bytes": 1452,
+          "symbols": [
+            "TestDataIntegrity",
+            "test_externalized_file_detected",
+            "test_matching_signature_keeps_data",
+            "test_seal_directory"
+          ]
+        },
+        {
+          "path": "backend/tests/test_dispatch.py",
+          "sha256": "2e10b9fb3dbbb7ddf255faf35bda67fd4abaa0a1c8b88bfba92b606ec7d15594",
+          "bytes": 1395,
+          "symbols": [
+            "TestDispatch",
+            "test_nearest_active_patrol"
+          ]
+        },
+        {
+          "path": "backend/tests/test_fund_routing.py",
+          "sha256": "5298be7ff50c47de00d58fc38ddb3905e2147b66978f08b302c995f7a5722a76",
+          "bytes": 774,
+          "symbols": [
+            "TestFundRouting",
+            "test_only_owner_paypal_allowed",
+            "test_only_owner_stripe_allowed",
+            "test_other_destination_blocked"
+          ]
+        },
+        {
+          "path": "backend/tests/test_payroll.py",
+          "sha256": "c71ea9e188d910b18ce2887d17b2f60f0551e1a5d92f550190ae33758f02c774",
+          "bytes": 539,
+          "symbols": [
+            "TestPayroll",
+            "test_shift_pay",
+            "test_incident_bonus"
+          ]
+        },
+        {
+          "path": "backend/tests/test_security_hardening.py",
+          "sha256": "355e6c69b38633d92b85a49c809557c310e918ce5949a8c253414359c0e4f3e4",
+          "bytes": 1000,
+          "symbols": [
+            "TestSecurityHardening",
+            "test_only_two_allowed_accounts",
+            "test_payroll_blocked_for_non_owner",
+            "test_access_policy_denies_unknown"
+          ]
+        },
+        {
+          "path": "backend/tests/test_subsidies.py",
+          "sha256": "c026f68124e622fff3374bfbcc2113d42859acd2bdacf4103e996f168ad85004",
+          "bytes": 549,
+          "symbols": [
+            "TestSubsidies",
+            "test_rural_program",
+            "test_high_volume_program"
+          ]
+        },
+        {
+          "path": "configs/bde-policy.json",
+          "sha256": "52aaa8bde72b47925c6c048744d352ec38360272bdda2c04fbdb8c165af1a378",
+          "bytes": 199,
+          "symbols": []
+        },
+        {
+          "path": "deploy/docker-compose.yml",
+          "sha256": "f2f87983b143c20b950e5467a22e49323ebd13efd43366972c1086aa97a28423",
+          "bytes": 155,
+          "symbols": []
+        },
+        {
+          "path": "docs/compliance.md",
+          "sha256": "f1deeb2d481a9504e6f6e3650e956f19ae8fef785dad817ebe27746d61bcaabe",
+          "bytes": 218,
+          "symbols": []
+        },
+        {
+          "path": "docs/subsidy-playbook.md",
+          "sha256": "35625acc45050253a54e3c346a319f4bc2417ef7edad4225dae57dc06bc41f0b",
+          "bytes": 221,
+          "symbols": []
+        },
+        {
+          "path": "logs/debug-latest.log",
+          "sha256": "5277afcb40432321b525360b4b143c929fa37547c377c4f83769101eb505df02",
+          "bytes": 125,
+          "symbols": []
+        },
+        {
+          "path": "logs/self-heal.log",
+          "sha256": "d58169ca1998929cab60a8bf14a402680aa472c463bb835f11eb9da58033b53f",
+          "bytes": 260,
+          "symbols": []
+        },
+        {
+          "path": "scripts/self-debug.sh",
+          "sha256": "ca2f0c4189553e7f5b05dd1ce2868fd97dddbb8d9515e0ebd133cec134cf9d08",
+          "bytes": 254,
+          "symbols": []
+        },
+        {
+          "path": "scripts/self-heal.sh",
+          "sha256": "4287b6af12cf68a590c231d66773b7625f24ad64af3158a15c3c47bbf7296731",
+          "bytes": 403,
+          "symbols": []
+        },
+        {
+          "path": "security/bde/README.md",
+          "sha256": "1b356995a4f5f46719274049bd7f83e82f46e2e1a7f4f565e20cc270e4146ea3",
+          "bytes": 152,
+          "symbols": []
+        },
+        {
+          "path": "tests/__init__.py",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "bytes": 0,
+          "symbols": []
+        },
+        {
+          "path": "tests/test_smoke.py",
+          "sha256": "a5b452b4fdd146a585b953a98f4a813ab1f09bdb870d3d4efd09b4d87feb0ae0",
+          "bytes": 125,
+          "symbols": []
+        },
+        {
+          "path": "vm/bootstrap.json",
+          "sha256": "eb5ebbe3e9566a56ea0d97883424b22f059daecde3a52820bad89f93a44616ea",
+          "bytes": 208,
+          "symbols": []
+        }
+      ]
+    },
+    "quantum-loop": {
+      "path": "/home/sin/Projects/quantum-loop",
+      "remote": "origin\thttps://github.com/intricos777-dot/quantum-loop.git (fetch)",
+      "branch": "master",
+      "head_commit": "d6a3341a5e5aeb5e6123ad9417290c46cb266ef8",
+      "head_commit_date": "2026-08-08T19:59:46-04:00",
+      "files": [
+        {
+          "path": ".gitignore",
+          "sha256": "05cc6ae53cfd6129f1d7010aa874c6cf0a6019b1adfeff3f4fab27f2d04f43ca",
+          "bytes": 18,
+          "symbols": []
+        },
+        {
+          "path": "COPYRIGHT.txt",
+          "sha256": "facf4b0ff191b77c48fdf9b26371a26db577dea4c1b2859ea7010f8fc05ea705",
+          "bytes": 146,
+          "symbols": []
+        },
+        {
+          "path": "README.md",
+          "sha256": "3c48fa77b30f16cd2560fdd152a38fd605345d8ab6026244420688127394cdad",
+          "bytes": 629,
+          "symbols": []
+        },
+        {
+          "path": "backend/app/__init__.py",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "bytes": 0,
+          "symbols": []
+        },
+        {
+          "path": "backend/app/main.py",
+          "sha256": "5e6b7878a5c74f2c0916fcda58977f9466e8a2ae6249fabe71263c7c307da243",
+          "bytes": 363,
+          "symbols": []
+        },
+        {
+          "path": "backend/app/routers/__init__.py",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "bytes": 0,
+          "symbols": []
+        },
+        {
+          "path": "backend/app/routers/health.py",
+          "sha256": "d635faec8961b374ce2c3aba07ef00d5f81b19d322432f12483162ec97dbe8c1",
+          "bytes": 256,
+          "symbols": [
+            "Health",
+            "async health_check"
+          ]
+        },
+        {
+          "path": "backend/app/routers/scheduler.py",
+          "sha256": "961f9490aaf6e0f8b7ec6f249a99e553491af5201646c7c1d077b8895bae5313",
+          "bytes": 121,
+          "symbols": [
+            "async list_jobs"
+          ]
+        },
+        {
+          "path": "backend/app/routers/transport.py",
+          "sha256": "a93c24aaf9d27e1b726d405b2cbcf53419a2d2c0d05deed3815be643e961d093",
+          "bytes": 153,
+          "symbols": [
+            "async transport_status"
+          ]
+        },
+        {
+          "path": "cli/ql-agent.py",
+          "sha256": "9b07db70a56539322bee14506110fa0ca6419a8b48ab5fc7f06255ed2647e6d3",
+          "bytes": 922,
+          "symbols": [
+            "main"
+          ]
+        },
+        {
+          "path": "cli/ql-attach.py",
+          "sha256": "68f116cd09c94dfeabc8696dc8121a2b4ba5143fcae1f945af228556ab4c80a5",
+          "bytes": 1330,
+          "symbols": [
+            "main"
+          ]
+        },
+        {
+          "path": "configs/bde-policy.json",
+          "sha256": "52aaa8bde72b47925c6c048744d352ec38360272bdda2c04fbdb8c165af1a378",
+          "bytes": 199,
+          "symbols": []
+        },
+        {
+          "path": "core/resource/__init__.py",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "bytes": 0,
+          "symbols": []
+        },
+        {
+          "path": "core/resource/gpu/cuda.py",
+          "sha256": "44c7b632dee96eb577f14f619736c7fdfde912b4af4f591e79f8f4e0a92c8686",
+          "bytes": 847,
+          "symbols": [
+            "GpuDevice:",
+            "CudaPool:",
+            "from_local",
+            "reserve"
+          ]
+        },
+        {
+          "path": "core/resource/pool.py",
+          "sha256": "b94b434f308fc6364958ad2f9fe976cf063c3f1635d224e1d3f22b1203ca0ae2",
+          "bytes": 764,
+          "symbols": [
+            "CpuResource:",
+            "GpuResource:",
+            "ResourcePool:",
+            "from_local",
+            "total_compute"
+          ]
+        },
+        {
+          "path": "core/scheduler/__init__.py",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "bytes": 0,
+          "symbols": []
+        },
+        {
+          "path": "core/scheduler/dispatcher.py",
+          "sha256": "aae43d7657d8b1ed8abd5c2d9b46feba934d77577e2ebf5153da0a2c46094a89",
+          "bytes": 822,
+          "symbols": [
+            "Task:",
+            "Dispatcher:",
+            "submit",
+            "next"
+          ]
+        },
+        {
+          "path": "core/scheduler/failover/ha.py",
+          "sha256": "e01152171e9235ae3070b5d95abe045a29616d2ce9f05071eef17bcb3cc408f9",
+          "bytes": 1128,
+          "symbols": [
+            "NodeStatus:",
+            "FailoverScheduler:",
+            "__init__",
+            "heartbeat",
+            "detect_failures",
+            "requeue_for_node"
+          ]
+        },
+        {
+          "path": "core/scheduler/steal/stealing.py",
+          "sha256": "42e33761fca445de6e40620a18794dcc882e13f037819c434cf2a10fc32b9efb",
+          "bytes": 577,
+          "symbols": [
+            "WorkStealingScheduler:",
+            "__init__",
+            "steal"
+          ]
+        },
+        {
+          "path": "core/security/__init__.py",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "bytes": 0,
+          "symbols": []
+        },
+        {
+          "path": "core/security/attestation.py",
+          "sha256": "879dfb82456d6bd701023f765b73c69d8a702a0002414361402b6cd9978b08b7",
+          "bytes": 516,
+          "symbols": [
+            "Attestation:",
+            "sign",
+            "verify"
+          ]
+        },
+        {
+          "path": "core/transport/__init__.py",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "bytes": 0,
+          "symbols": []
+        },
+        {
+          "path": "core/transport/channel.py",
+          "sha256": "51c826d2cfcd3d1e295e70e0410c8ededfa1780017e13e586a5dabe3c53fff38",
+          "bytes": 1029,
+          "symbols": [
+            "Channel:",
+            "encrypt",
+            "decrypt"
+          ]
+        },
+        {
+          "path": "core/transport/mesh/router.py",
+          "sha256": "d2861c7c8e00d567f40aa2efb76772c2d9cf16dfae970f9eb11a97f194921627",
+          "bytes": 526,
+          "symbols": [
+            "Route:",
+            "MeshRouter:",
+            "__init__",
+            "best_route"
+          ]
+        },
+        {
+          "path": "core/transport/nat/traversal.py",
+          "sha256": "8d828bf6356358db261de6454c5a4debe056b5de214f28700c95796151121b19",
+          "bytes": 614,
+          "symbols": [
+            "NatInfo:",
+            "detect_local_ip",
+            "probe_udp_hole"
+          ]
+        },
+        {
+          "path": "core/transport/node.py",
+          "sha256": "20ee5e45b31aa13f50b4984275c928f86dc7068a5ad5663fd1d4aba1759048dc",
+          "bytes": 663,
+          "symbols": [
+            "NodeIdentity:",
+            "generate_id"
+          ]
+        },
+        {
+          "path": "docs/gpu.md",
+          "sha256": "7af89d7f2b543582453e9ad7c8bdac16fd1ade518a5062e185342c28c8870e52",
+          "bytes": 127,
+          "symbols": []
+        },
+        {
+          "path": "docs/nat.md",
+          "sha256": "adec721285498e54145469389a7cbb783eba9b8c223d93af6cf993e0f6c03568",
+          "bytes": 259,
+          "symbols": []
+        },
+        {
+          "path": "docs/usage.md",
+          "sha256": "1407f663c95c73d53d6fcfc0f5f7b6beaf0db2e38a546aaa2fd34da7eaeec8dc",
+          "bytes": 176,
+          "symbols": []
+        },
+        {
+          "path": "logs/debug-latest.log",
+          "sha256": "5277afcb40432321b525360b4b143c929fa37547c377c4f83769101eb505df02",
+          "bytes": 125,
+          "symbols": []
+        },
+        {
+          "path": "logs/self-heal.log",
+          "sha256": "d58169ca1998929cab60a8bf14a402680aa472c463bb835f11eb9da58033b53f",
+          "bytes": 260,
+          "symbols": []
+        },
+        {
+          "path": "scripts/self-debug.sh",
+          "sha256": "ca2f0c4189553e7f5b05dd1ce2868fd97dddbb8d9515e0ebd133cec134cf9d08",
+          "bytes": 254,
+          "symbols": []
+        },
+        {
+          "path": "scripts/self-heal.sh",
+          "sha256": "4287b6af12cf68a590c231d66773b7625f24ad64af3158a15c3c47bbf7296731",
+          "bytes": 403,
+          "symbols": []
+        },
+        {
+          "path": "security/bde/README.md",
+          "sha256": "1b356995a4f5f46719274049bd7f83e82f46e2e1a7f4f565e20cc270e4146ea3",
+          "bytes": 152,
+          "symbols": []
+        },
+        {
+          "path": "tests/__init__.py",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "bytes": 0,
+          "symbols": []
+        },
+        {
+          "path": "tests/test_nat_traversal.py",
+          "sha256": "65441158fd241df9a756c3bf6394288786a4855353b20ee1addf4eadcbe6c114",
+          "bytes": 1424,
+          "symbols": [
+            "TestAdvancedQuantumLoop",
+            "test_local_ip_detected",
+            "test_mesh_route",
+            "test_cuda_pool_empty_by_default",
+            "test_work_stealing",
+            "test_failover_detection"
+          ]
+        },
+        {
+          "path": "tests/test_quantum_loop.py",
+          "sha256": "355e1d4faacbfaf01d0444a68cea8c652c5cd002137dfc6a500f35bd8940d191",
+          "bytes": 1488,
+          "symbols": [
+            "TestQuantumLoop",
+            "test_node_identity",
+            "test_channel_roundtrip",
+            "test_resource_pool",
+            "test_dispatcher",
+            "test_attestation"
+          ]
+        },
+        {
+          "path": "tests/test_smoke.py",
+          "sha256": "a5b452b4fdd146a585b953a98f4a813ab1f09bdb870d3d4efd09b4d87feb0ae0",
+          "bytes": 125,
+          "symbols": []
+        },
+        {
+          "path": "vm/bootstrap.json",
+          "sha256": "eb5ebbe3e9566a56ea0d97883424b22f059daecde3a52820bad89f93a44616ea",
+          "bytes": 208,
+          "symbols": []
+        }
+      ]
+    },
+    "profit-widget": {
+      "path": "/home/sin/Projects/profit-widget",
+      "remote": "origin\thttps://github.com/intricos777-dot/profit-widget.git (fetch)",
+      "branch": "master",
+      "head_commit": "b060074e21881ee91aad5ed665ccedb1435c296c",
+      "head_commit_date": "2026-08-08T19:59:48-04:00",
+      "files": [
+        {
+          "path": "COPYRIGHT.txt",
+          "sha256": "facf4b0ff191b77c48fdf9b26371a26db577dea4c1b2859ea7010f8fc05ea705",
+          "bytes": 146,
+          "symbols": []
+        },
+        {
+          "path": "configs/bde-policy.json",
+          "sha256": "52aaa8bde72b47925c6c048744d352ec38360272bdda2c04fbdb8c165af1a378",
+          "bytes": 199,
+          "symbols": []
+        },
+        {
+          "path": "logs/debug-latest.log",
+          "sha256": "5277afcb40432321b525360b4b143c929fa37547c377c4f83769101eb505df02",
+          "bytes": 125,
+          "symbols": []
+        },
+        {
+          "path": "logs/self-heal.log",
+          "sha256": "d58169ca1998929cab60a8bf14a402680aa472c463bb835f11eb9da58033b53f",
+          "bytes": 260,
+          "symbols": []
+        },
+        {
+          "path": "profit-dashboard.py",
+          "sha256": "659e0cfa0aae020e343de47f3bc39483115975149c29509cdfc981f60d2fc2d6",
+          "bytes": 37026,
+          "symbols": [
+            "fetch_json",
+            "load_state",
+            "save_state",
+            "format_hashrate",
+            "format_usd",
+            "pid_running",
+            "find_pid_by_cmd",
+            "ProfitDashboard"
+          ]
+        },
+        {
+          "path": "scripts/self-debug.sh",
+          "sha256": "ca2f0c4189553e7f5b05dd1ce2868fd97dddbb8d9515e0ebd133cec134cf9d08",
+          "bytes": 254,
+          "symbols": []
+        },
+        {
+          "path": "scripts/self-heal.sh",
+          "sha256": "4287b6af12cf68a590c231d66773b7625f24ad64af3158a15c3c47bbf7296731",
+          "bytes": 403,
+          "symbols": []
+        },
+        {
+          "path": "security/bde/README.md",
+          "sha256": "1b356995a4f5f46719274049bd7f83e82f46e2e1a7f4f565e20cc270e4146ea3",
+          "bytes": 152,
+          "symbols": []
+        },
+        {
+          "path": "service.py",
+          "sha256": "cef1a62d0e9c69366967c7e38f8306378c2f941c38d8d533c949dab459fcbf2d",
+          "bytes": 172,
+          "symbols": [
+            "health"
+          ]
+        },
+        {
+          "path": "tests/test_smoke.py",
+          "sha256": "a5b452b4fdd146a585b953a98f4a813ab1f09bdb870d3d4efd09b4d87feb0ae0",
+          "bytes": 125,
+          "symbols": []
+        },
+        {
+          "path": "vm/bootstrap.json",
+          "sha256": "eb5ebbe3e9566a56ea0d97883424b22f059daecde3a52820bad89f93a44616ea",
+          "bytes": 208,
+          "symbols": []
+        }
+      ]
+    },
+    "crypto-bot": {
+      "path": "/home/sin/Projects/crypto-bot",
+      "remote": "origin\thttps://github.com/intricos777-dot/crypto-bot.git (fetch)",
+      "branch": "master",
+      "head_commit": "b2851972cb340bd52342fa0954fa507bebba1c8d",
+      "head_commit_date": "2026-08-08T19:55:26-04:00",
+      "files": [
+        {
+          "path": ".env",
+          "sha256": "1bf62185ea1ca79c5143bec024f251673c8529295706a034c49d609276012b1a",
+          "bytes": 1786,
+          "symbols": []
+        },
+        {
+          "path": ".env.example",
+          "sha256": "63011bc3c920fec0902f84c2efff08243d384fb806755d4ad2565d810bdc6727",
+          "bytes": 1261,
+          "symbols": []
+        },
+        {
+          "path": ".faucet-credentials/store.enc",
+          "sha256": "c45173a4ecebcaf7b5ab7108cf24ef52c850b02532c599eea736c7f303274a7e",
+          "bytes": 448,
+          "symbols": []
+        },
+        {
+          "path": ".gitignore",
+          "sha256": "027feb0d86db3b7e18f42d4531607f7e099df4f1abd231b6f295a6cdd668129d",
+          "bytes": 104,
+          "symbols": []
+        },
+        {
+          "path": "COPYRIGHT.txt",
+          "sha256": "facf4b0ff191b77c48fdf9b26371a26db577dea4c1b2859ea7010f8fc05ea705",
+          "bytes": 146,
+          "symbols": []
+        },
+        {
+          "path": "README.md",
+          "sha256": "013305e2b43845e8481f8cde85c0a98f99bd594b5f947010c5985432728d2f0b",
+          "bytes": 2856,
+          "symbols": []
+        },
+        {
+          "path": "configs/bde-policy.json",
+          "sha256": "52aaa8bde72b47925c6c048744d352ec38360272bdda2c04fbdb8c165af1a378",
+          "bytes": 199,
+          "symbols": []
+        },
+        {
+          "path": "crypto-bot-api.service",
+          "sha256": "c47335db69c8f7197ce7bee02b57d33b886668f339f3af64baf2922b5b87220c",
+          "bytes": 523,
+          "symbols": []
+        },
+        {
+          "path": "crypto-bot.service",
+          "sha256": "d1144e0630f9163cfbf8af0ae1b85332943ab8da75c0b55c45b46982cbb431c2",
+          "bytes": 520,
+          "symbols": []
+        },
+        {
+          "path": "faucet-daemon.service",
+          "sha256": "5352235d869c4c4584292a50922c53375fa7ea558a4725206700fe14aa5a705f",
+          "bytes": 485,
+          "symbols": []
+        },
+        {
+          "path": "logs/debug-latest.log",
+          "sha256": "97f355e815fdf03e527133a473cfc4edf58dc1359a7e1d2cc1f2cb130fc7e97f",
+          "bytes": 116,
+          "symbols": []
+        },
+        {
+          "path": "logs/self-heal.log",
+          "sha256": "a0ecef5d8d302132ef4722b8b6d5b166ac4868cebaa0bf215a4925af705cdf14",
+          "bytes": 260,
+          "symbols": []
+        },
+        {
+          "path": "mine-btc-solo.sh",
+          "sha256": "dac69cb8affda96c0f56501ebeb0f5d2f604b22d36544d1855c529fb5dd35250",
+          "bytes": 313,
+          "symbols": []
+        },
+        {
+          "path": "mining-monitor.py",
+          "sha256": "579fda90f901bd27622a6bb5a2cc615e3db08fddd8d25c4ca511a8293032902d",
+          "bytes": 10284,
+          "symbols": [
+            "MiningMonitor:",
+            "__init__",
+            "async start",
+            "async monitor_service",
+            "update_stats",
+            "check_block_found",
+            "async send_block_notification",
+            "async send_notifications"
+          ]
+        },
+        {
+          "path": "package-lock.json",
+          "sha256": "779fe9543a21d4e03de6b5207a99830a774884e0d6009b2aab9685d295a66b1f",
+          "bytes": 80056,
+          "symbols": []
+        },
+        {
+          "path": "package.json",
+          "sha256": "23237d41db882604fed218acfffaf250ca26ecf7bfa88be656e33cd7480cd50b",
+          "bytes": 1114,
+          "symbols": []
+        },
+        {
+          "path": "scripts/self-debug.sh",
+          "sha256": "ca2f0c4189553e7f5b05dd1ce2868fd97dddbb8d9515e0ebd133cec134cf9d08",
+          "bytes": 254,
+          "symbols": []
+        },
+        {
+          "path": "scripts/self-heal.sh",
+          "sha256": "4287b6af12cf68a590c231d66773b7625f24ad64af3158a15c3c47bbf7296731",
+          "bytes": 403,
+          "symbols": []
+        },
+        {
+          "path": "security/bde/README.md",
+          "sha256": "1b356995a4f5f46719274049bd7f83e82f46e2e1a7f4f565e20cc270e4146ea3",
+          "bytes": 152,
+          "symbols": []
+        },
+        {
+          "path": "setup-agent-bridge.sh",
+          "sha256": "b97b24aba9bf77facd8507a7e86d2ee5eb08590dbc1b499add6328717c7927db",
+          "bytes": 1886,
+          "symbols": []
+        },
+        {
+          "path": "src/agent-sync.js",
+          "sha256": "b0258b9551086d6664c4414528a69204c88a3e1eeee33fc74320a6e9ce2b85b3",
+          "bytes": 1164,
+          "symbols": []
+        },
+        {
+          "path": "src/config/default.ts",
+          "sha256": "9b7ef4e90455f29a87cda8002c966b8588e5509331a5bd6cd31cc5d620b8be7f",
+          "bytes": 4665,
+          "symbols": [
+            "const logger = winston.createLogger",
+            "interface KrakenConfig",
+            "interface CoinbaseConfig",
+            "interface CoinbaseExchangeConfig",
+            "interface OpenseaConfig",
+            "interface BurnConfig",
+            "interface BotConfig",
+            "interface FaucetConfig"
+          ]
+        },
+        {
+          "path": "src/credentials/encrypted-store.ts",
+          "sha256": "8b9b63fad2736a4c67b0015e798caa94ca576b5997e87e93c0816ad5f9032e00",
+          "bytes": 3645,
+          "symbols": [
+            "interface FaucetCredential",
+            "EncryptedStore",
+            "const credentialStore = new EncryptedStore"
+          ]
+        },
+        {
+          "path": "src/exchanges/base.ts",
+          "sha256": "93ea16e7ac6543acc815d21865c943fd384915f07132795704e4cd0b3a57b999",
+          "bytes": 2216,
+          "symbols": [
+            "interface OrderBook",
+            "interface Ticker",
+            "interface Balance",
+            "interface NetworkInfo",
+            "interface Order",
+            "interface Position",
+            "interface ExchangeConfig",
+            "abstract Exchange"
+          ]
+        },
+        {
+          "path": "src/exchanges/coinbase.ts",
+          "sha256": "467ead0efe4727d0b6a32219ec805723e029d7dc94356185774be9a1deaf8b3f",
+          "bytes": 8343,
+          "symbols": [
+            "interface CoinbaseExchangeConfig",
+            "CoinbaseExchange extends Exchange"
+          ]
+        },
+        {
+          "path": "src/exchanges/himalaya.ts",
+          "sha256": "6d587f249de0668a9075deca20d5590dd909566ed0c592ed9dab541764dcfbef",
+          "bytes": 5065,
+          "symbols": [
+            "HimalayaExchange extends Exchange"
+          ]
+        },
+        {
+          "path": "src/exchanges/index.ts",
+          "sha256": "32f19596fed87036f96fecdd9c576367ffdfde678b240e21dc54b257a5c47646",
+          "bytes": 239,
+          "symbols": [
+            "",
+            "type",
+            "",
+            ""
+          ]
+        },
+        {
+          "path": "src/exchanges/kraken.ts",
+          "sha256": "01f7c1dd952155410d8ca49915c2224ae21b4c6fc5eb7146fdee96fd5f82677e",
+          "bytes": 6056,
+          "symbols": [
+            "KrakenExchange extends Exchange"
+          ]
+        },
+        {
+          "path": "src/exchanges/opensea.ts",
+          "sha256": "7dfa3af21477cf0afe9416a49e6fd036211ee7705bc532840f34f5c67608bb06",
+          "bytes": 2557,
+          "symbols": [
+            "interface OpenseaConfig",
+            "OpenseaExchange extends Exchange"
+          ]
+        },
+        {
+          "path": "src/faucets/base-faucet.ts",
+          "sha256": "07454a249aa08c3095ab4f879ec9cae81af33475e325daf9aebdae7f20fdfc13",
+          "bytes": 7291,
+          "symbols": [
+            "interface FaucetConfig",
+            "interface ClaimResult",
+            "interface FaucetBalance",
+            "abstract BaseFaucet",
+            "FaucetRegistry"
+          ]
+        },
+        {
+          "path": "src/faucets/cli.ts",
+          "sha256": "6a9e3e826f48085bb0e0747bfdcaebe4bc729fd619cfb9b4d64f35277b3d73f0",
+          "bytes": 3028,
+          "symbols": []
+        },
+        {
+          "path": "src/faucets/cointiply.ts",
+          "sha256": "68c282bd538d414930c418b8dae4abc444bf16bf2d749e495ef4f5beedde6e45",
+          "bytes": 7605,
+          "symbols": [
+            "CointiplyFaucet extends BaseFaucet",
+            "const cointiplyFaucet = new CointiplyFaucet"
+          ]
+        },
+        {
+          "path": "src/faucets/freebitco.ts",
+          "sha256": "97d75917e2250679a6aa3ec95d9c5dbdc32a90665cbc545901e67b00f2829817",
+          "bytes": 6635,
+          "symbols": [
+            "FreeBitcoFaucet extends BaseFaucet",
+            "const freebitcoFaucet = new FreeBitcoFaucet"
+          ]
+        },
+        {
+          "path": "src/faucets/index.ts",
+          "sha256": "50fde3810a1c21b10afb862060699a52886b4c2bb4aec53bb396d1e1347ed91c",
+          "bytes": 407,
+          "symbols": [
+            "",
+            "",
+            "",
+            "",
+            ""
+          ]
+        },
+        {
+          "path": "src/faucets/manager.ts",
+          "sha256": "78f7a40c129f263108b037a34df6db46a541b19103d73beb436c158aaf5a4d3b",
+          "bytes": 5367,
+          "symbols": [
+            "interface FaucetManagerConfig",
+            "FaucetManager",
+            "const faucetManager = new FaucetManager"
+          ]
+        },
+        {
+          "path": "src/health.py",
+          "sha256": "76177e5c060cb6357c78e4c280ad1ea87ccd8aba26feca08540f314e8ab10e5a",
+          "bytes": 141,
+          "symbols": [
+            "health"
+          ]
+        },
+        {
+          "path": "src/index.ts",
+          "sha256": "fcc15e36292336dd08f586b8aa002e69b9e696ea44937d45f7fda10c085c7029",
+          "bytes": 176,
+          "symbols": []
+        },
+        {
+          "path": "src/integrations/agent-bridge.js",
+          "sha256": "290d1470c81130f69d40eaf8dc797175e88e1a8595157bf64e377fa2292daa43",
+          "bytes": 6888,
+          "symbols": [
+            "AgentBridge",
+            "default AgentBridge;"
+          ]
+        },
+        {
+          "path": "src/integrations/opensea-service.ts",
+          "sha256": "11bf9eebd78115507b84044109267c26d665d4b459093bf9bd39b77dc0c98b83",
+          "bytes": 4106,
+          "symbols": [
+            "interface OpenseaConfig",
+            "OpenseaService"
+          ]
+        },
+        {
+          "path": "src/server/api.ts",
+          "sha256": "0c1c7d7f383bdd03ed6c84a6464b1011ea7f1d22e860b2068e76d1469f333717",
+          "bytes": 15400,
+          "symbols": [
+            "ensureDir",
+            "async startServer"
+          ]
+        },
+        {
+          "path": "src/server/index.ts",
+          "sha256": "fcc15e36292336dd08f586b8aa002e69b9e696ea44937d45f7fda10c085c7029",
+          "bytes": 176,
+          "symbols": []
+        },
+        {
+          "path": "src/signals/indicators.ts",
+          "sha256": "acdf227c330a3c6515641bd907be2436c74bf364e5d54129c39f06ecbc0f741a",
+          "bytes": 6183,
+          "symbols": [
+            "interface OHLCV",
+            "sma",
+            "ema",
+            "rsi",
+            "macd",
+            "bollingerBands",
+            "atr",
+            "adx"
+          ]
+        },
+        {
+          "path": "src/sinks/coinbase.ts",
+          "sha256": "2564a5e2db68a9e85aaa47c00c44c0f63338f295d40c093d5982e07bfda6c6b2",
+          "bytes": 4319,
+          "symbols": [
+            "CoinbaseSink"
+          ]
+        },
+        {
+          "path": "src/sinks/index.ts",
+          "sha256": "01be490b0a711f913d2800b8dff0eac02ade2436ea3f170a2e3fac27360d10a5",
+          "bytes": 46,
+          "symbols": [
+            ""
+          ]
+        },
+        {
+          "path": "src/strategies/base.ts",
+          "sha256": "fdc16c2c19da092e485c129f6ccc4db52ebddbb4a8a9d7ad46b9668a7e0fd76c",
+          "bytes": 557,
+          "symbols": [
+            "interface Signal",
+            "abstract Strategy"
+          ]
+        },
+        {
+          "path": "src/strategies/grid.ts",
+          "sha256": "683027f1a88dc420b70275ae665723daff9e548c987d0f38b54690fe7d499165",
+          "bytes": 1826,
+          "symbols": [
+            "GridStrategy extends Strategy"
+          ]
+        },
+        {
+          "path": "src/strategies/index.ts",
+          "sha256": "398c0d53e09549287cb4a492a130082a1d512d2b37806db37a09cb5803eb3dd6",
+          "bytes": 93,
+          "symbols": [
+            "",
+            ""
+          ]
+        },
+        {
+          "path": "steam-game-monitor.py",
+          "sha256": "f2cf15aa7f130081a872ed648e5d93db302dbde10d8326b97b860fb6b5c0884c",
+          "bytes": 6872,
+          "symbols": [
+            "SteamGameMonitor:",
+            "__init__",
+            "get_steam_games",
+            "get_gpu_processes",
+            "is_game_running",
+            "control_miners",
+            "async monitor",
+            "async main"
+          ]
+        },
+        {
+          "path": "steam-link-watchdog.py",
+          "sha256": "cd6eb95e4719544c69f78757de68b70d36be73e7e42db0dd07d676a885392568",
+          "bytes": 2822,
+          "symbols": [
+            "log",
+            "async restart_steam_streaming",
+            "async tail_log",
+            "async monitor",
+            "async main"
+          ]
+        },
+        {
+          "path": "test-api.mjs",
+          "sha256": "2f6970b629e8d5723c14f95d04e80f2f4b3b8a117c0eedd79c30b9a0840c4498",
+          "bytes": 1113,
+          "symbols": []
+        },
+        {
+          "path": "test-config.ts",
+          "sha256": "5ac70ce75a258c43121e854284cfd083a9fe85d2bba9f990289d306768546394",
+          "bytes": 185,
+          "symbols": []
+        },
+        {
+          "path": "tests/test_smoke.py",
+          "sha256": "a5b452b4fdd146a585b953a98f4a813ab1f09bdb870d3d4efd09b4d87feb0ae0",
+          "bytes": 125,
+          "symbols": []
+        },
+        {
+          "path": "tsconfig.json",
+          "sha256": "a29e4d573e2ce2443abb3c4aa1407566b480cb6a869f03e7c3b28a90107ff2c7",
+          "bytes": 318,
+          "symbols": []
+        },
+        {
+          "path": "vm/bootstrap.json",
+          "sha256": "eb5ebbe3e9566a56ea0d97883424b22f059daecde3a52820bad89f93a44616ea",
+          "bytes": 208,
+          "symbols": []
+        }
+      ]
+    },
+    "himalaya-exchange": {
+      "path": "/home/sin/Projects/himalaya-exchange",
+      "remote": "origin\thttps://github.com/intricos777-dot/himalaya-exchange.git (fetch)",
+      "branch": "master",
+      "head_commit": "bae6c4746c0269758268fb6dcc1a13288708b7df",
+      "head_commit_date": "2026-08-08T18:10:20-04:00",
+      "files": [
+        {
+          "path": "COPYRIGHT.txt",
+          "sha256": "facf4b0ff191b77c48fdf9b26371a26db577dea4c1b2859ea7010f8fc05ea705",
+          "bytes": 146,
+          "symbols": []
+        },
+        {
+          "path": "configs/bde-policy.json",
+          "sha256": "52aaa8bde72b47925c6c048744d352ec38360272bdda2c04fbdb8c165af1a378",
+          "bytes": 199,
+          "symbols": []
+        },
+        {
+          "path": "logs/debug-latest.log",
+          "sha256": "97f355e815fdf03e527133a473cfc4edf58dc1359a7e1d2cc1f2cb130fc7e97f",
+          "bytes": 116,
+          "symbols": []
+        },
+        {
+          "path": "logs/self-heal.log",
+          "sha256": "a0ecef5d8d302132ef4722b8b6d5b166ac4868cebaa0bf215a4925af705cdf14",
+          "bytes": 260,
+          "symbols": []
+        },
+        {
+          "path": "package-lock.json",
+          "sha256": "c89d8f9538ee8695e6db0b18291f2cd11f3456c5836e6c3e60ac64beef8e7082",
+          "bytes": 62858,
+          "symbols": []
+        },
+        {
+          "path": "package.json",
+          "sha256": "7409ae2de30f8dac5b830063e96f3dc4dc6bcb88ed18a21fdce692c5cfae324f",
+          "bytes": 646,
+          "symbols": []
+        },
+        {
+          "path": "scripts/self-debug.sh",
+          "sha256": "ca2f0c4189553e7f5b05dd1ce2868fd97dddbb8d9515e0ebd133cec134cf9d08",
+          "bytes": 254,
+          "symbols": []
+        },
+        {
+          "path": "scripts/self-heal.sh",
+          "sha256": "4287b6af12cf68a590c231d66773b7625f24ad64af3158a15c3c47bbf7296731",
+          "bytes": 403,
+          "symbols": []
+        },
+        {
+          "path": "security/bde/README.md",
+          "sha256": "1b356995a4f5f46719274049bd7f83e82f46e2e1a7f4f565e20cc270e4146ea3",
+          "bytes": 152,
+          "symbols": []
+        },
+        {
+          "path": "src/health.ts",
+          "sha256": "9c8b4584157c80fc445e26205909e1f5c6e1f2c399c368500695003f92f1ed34",
+          "bytes": 263,
+          "symbols": [
+            "default app;"
+          ]
+        },
+        {
+          "path": "src/index.ts",
+          "sha256": "cbed8740fc748ad20896c48d31f03edd421d9322bec6cc7309820f052d92232f",
+          "bytes": 12223,
+          "symbols": [
+            "ensureDir",
+            "log",
+            "getWsClients",
+            "broadcast",
+            "generateTicker",
+            "generateOrderBook",
+            "getBalance",
+            "updateBalance"
+          ]
+        },
+        {
+          "path": "src/types.ts",
+          "sha256": "5f2221d064bd14ec90b59cd40b81c8637da71e4923ef728f14c0fddd2d7e84b3",
+          "bytes": 1433,
+          "symbols": [
+            "type Side = \"BUY\" | \"SELL\";",
+            "type OrderType = \"LIMIT\" | \"MARKET\";",
+            "type OrderStatus = \"NEW\" | \"PARTIALLY_FILLED\" | \"FILLED\" | \"CANCELED\" | \"REJECTED\";",
+            "type TimeInForce = \"GTC\" | \"IOC\" | \"FOK\";",
+            "interface Order",
+            "interface Trade",
+            "interface Balance",
+            "interface Ticker"
+          ]
+        },
+        {
+          "path": "tests/smoke.test.js",
+          "sha256": "df9a4e4fe06ee2c0924d32c49ea0b0ccbee683dbcbd69c8e9df12d88c9fe8990",
+          "bytes": 25,
+          "symbols": []
+        },
+        {
+          "path": "tsconfig.json",
+          "sha256": "af9abf1df3241fa4ca9c6a4b805fed9df60dd12fbda34c5cc094d0852356cc9d",
+          "bytes": 292,
+          "symbols": []
+        },
+        {
+          "path": "vm/bootstrap.json",
+          "sha256": "eb5ebbe3e9566a56ea0d97883424b22f059daecde3a52820bad89f93a44616ea",
+          "bytes": 208,
+          "symbols": []
+        }
+      ]
+    },
+    "lia-groq-bridge": {
+      "path": "/home/sin/Projects/lia-groq-bridge",
+      "remote": "origin\thttps://github.com/intricos777-dot/lia-groq-bridge.git (fetch)",
+      "branch": "master",
+      "head_commit": "80fcbf79893c289ad97f3a087d832c1a9e19ee1e",
+      "head_commit_date": "2026-08-08T18:50:05-04:00",
+      "files": [
+        {
+          "path": "COPYRIGHT.txt",
+          "sha256": "facf4b0ff191b77c48fdf9b26371a26db577dea4c1b2859ea7010f8fc05ea705",
+          "bytes": 146,
+          "symbols": []
+        },
+        {
+          "path": "configs/bde-policy.json",
+          "sha256": "52aaa8bde72b47925c6c048744d352ec38360272bdda2c04fbdb8c165af1a378",
+          "bytes": 199,
+          "symbols": []
+        },
+        {
+          "path": "logs/debug-latest.log",
+          "sha256": "97f355e815fdf03e527133a473cfc4edf58dc1359a7e1d2cc1f2cb130fc7e97f",
+          "bytes": 116,
+          "symbols": []
+        },
+        {
+          "path": "logs/self-heal.log",
+          "sha256": "a0ecef5d8d302132ef4722b8b6d5b166ac4868cebaa0bf215a4925af705cdf14",
+          "bytes": 260,
+          "symbols": []
+        },
+        {
+          "path": "package-lock.json",
+          "sha256": "85987a35fbc7a2445c0adc33b0223617c423558a6b40e65298055f5b1b0954ec",
+          "bytes": 31099,
+          "symbols": []
+        },
+        {
+          "path": "package.json",
+          "sha256": "e1ce5b5f4b04c4c812d5894ffdc818e4b7f8fc2c89057f525be8901e4cdf637f",
+          "bytes": 391,
+          "symbols": []
+        },
+        {
+          "path": "scripts/self-debug.sh",
+          "sha256": "ca2f0c4189553e7f5b05dd1ce2868fd97dddbb8d9515e0ebd133cec134cf9d08",
+          "bytes": 254,
+          "symbols": []
+        },
+        {
+          "path": "scripts/self-heal.sh",
+          "sha256": "4287b6af12cf68a590c231d66773b7625f24ad64af3158a15c3c47bbf7296731",
+          "bytes": 403,
+          "symbols": []
+        },
+        {
+          "path": "security/bde/README.md",
+          "sha256": "1b356995a4f5f46719274049bd7f83e82f46e2e1a7f4f565e20cc270e4146ea3",
+          "bytes": 152,
+          "symbols": []
+        },
+        {
+          "path": "src/health.js",
+          "sha256": "dfc95dec2c3773a736742575c0ce3da745c0c14b990bd9774249422def9c7ea1",
+          "bytes": 435,
+          "symbols": []
+        },
+        {
+          "path": "src/index.js",
+          "sha256": "c6137fa545296766699da6944a0b89a26034150ef0a483f8e71d3843d9dc44fd",
+          "bytes": 10059,
+          "symbols": [
+            "ensureDir",
+            "log",
+            "parseCommand",
+            "sleep",
+            ""
+          ]
+        },
+        {
+          "path": "tests/smoke.test.js",
+          "sha256": "df9a4e4fe06ee2c0924d32c49ea0b0ccbee683dbcbd69c8e9df12d88c9fe8990",
+          "bytes": 25,
+          "symbols": []
+        },
+        {
+          "path": "vm/bootstrap.json",
+          "sha256": "eb5ebbe3e9566a56ea0d97883424b22f059daecde3a52820bad89f93a44616ea",
+          "bytes": 208,
+          "symbols": []
+        }
+      ]
+    },
+    "lin-antimalware-tools": {
+      "path": "/home/sin/Projects/lin-antimalware-tools",
+      "remote": "origin\thttps://github.com/intricos777-dot/lin-antimalware-tools.git (fetch)",
+      "branch": "master",
+      "head_commit": "45a56fdda1f5854a0fd2593dffdf55b1d7e18759",
+      "head_commit_date": "2026-08-08T19:59:13-04:00",
+      "files": [
+        {
+          "path": "COPYRIGHT.txt",
+          "sha256": "7a2b2b524bcdb1fc0c1d914abfd2d8737e9fe290e0ff948c9cd9c025b7d29faa",
+          "bytes": 192,
+          "symbols": []
+        },
+        {
+          "path": "README.md",
+          "sha256": "c35bb5153775090a09dbc93413a6cb7dc1674d1a55ed7f72460d96c0fefabae5",
+          "bytes": 385,
+          "symbols": []
+        },
+        {
+          "path": "blackhat/__init__.py",
+          "sha256": "74310e2112ae0cd372bbafe50f7c848c13f0e2d225e3f24b2e374e6bec23ed8f",
+          "bytes": 284,
+          "symbols": []
+        },
+        {
+          "path": "configs/adb_allowlist.json",
+          "sha256": "118b8ae0e41fde93ff834c44d84d8b624364286c56ab734b6562d1595721978c",
+          "bytes": 1129,
+          "symbols": []
+        },
+        {
+          "path": "configs/minds.json",
+          "sha256": "409a26ab46744d3910312e34e3349831773905703efcc271d99f090730f95952",
+          "bytes": 2038,
+          "symbols": []
+        },
+        {
+          "path": "redhat/auto_shutdown.py",
+          "sha256": "6e308402195639451860460688e84e12096f6c3ff8b9db11ef8249da2a9826bf",
+          "bytes": 3534,
+          "symbols": [
+            "AutoShutdown:",
+            "__init__",
+            "_load_state",
+            "check_indicators",
+            "should_trigger",
+            "execute",
+            "run"
+          ]
+        },
+        {
+          "path": "redhat/port_lock.py",
+          "sha256": "9707b1c49ac2540619f0940d324d8a6718470470a17564fd604e293c27b489c0",
+          "bytes": 3851,
+          "symbols": [
+            "PortLock:",
+            "__init__",
+            "_load_state",
+            "_save_state",
+            "block_port",
+            "unblock_port",
+            "lockdown",
+            "list_blocked"
+          ]
+        },
+        {
+          "path": "scripts/self-debug.sh",
+          "sha256": "ca2f0c4189553e7f5b05dd1ce2868fd97dddbb8d9515e0ebd133cec134cf9d08",
+          "bytes": 254,
+          "symbols": []
+        },
+        {
+          "path": "scripts/self-heal.sh",
+          "sha256": "4287b6af12cf68a590c231d66773b7625f24ad64af3158a15c3c47bbf7296731",
+          "bytes": 403,
+          "symbols": []
+        },
+        {
+          "path": "tests/__init__.py",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "bytes": 0,
+          "symbols": []
+        },
+        {
+          "path": "tests/test_whitehat_adb.py",
+          "sha256": "1e939619101359a794395af3d9e26caf21c858dc66b5912c1011be49236379fc",
+          "bytes": 1563,
+          "symbols": [
+            "TestWhitehatADB",
+            "test_allowlist_json_valid",
+            "test_minds_json_valid",
+            "test_adb_integrity_importable",
+            "test_adb_reporter_importable"
+          ]
+        },
+        {
+          "path": "tools/__init__.py",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "bytes": 0,
+          "symbols": []
+        },
+        {
+          "path": "tools/bridge.py",
+          "sha256": "d1a38cc2439ccb1d2f242ba2297277bdba3a0f87f5202bb3ecdecde8daa960e7",
+          "bytes": 2047,
+          "symbols": [
+            "Mind:",
+            "__init__",
+            "_load_minds",
+            "request",
+            "registry"
+          ]
+        },
+        {
+          "path": "vm/bootstrap.json",
+          "sha256": "dd261fa504cb69c46fa77c14f365bce5f954e33600395378a1a7d9d4339124d2",
+          "bytes": 225,
+          "symbols": []
+        },
+        {
+          "path": "whitehat/__init__.py",
+          "sha256": "f3e13c97100b40358c72fe2207c5659aa5a365edcbfbcd3551c640f2d3f32a64",
+          "bytes": 72,
+          "symbols": []
+        },
+        {
+          "path": "whitehat/adb_integrity.py",
+          "sha256": "ee76917e158dcd995068845ac6f670e3cbd55148edc28f2b5c026fd9befdbdb1",
+          "bytes": 4069,
+          "symbols": [
+            "_adb",
+            "load_allowlist",
+            "list_devices",
+            "device_info",
+            "check_usb_authorization",
+            "suspicious_packages",
+            "summarize"
+          ]
+        },
+        {
+          "path": "whitehat/adb_reporter.py",
+          "sha256": "89304fd18a538c5556d97bf54a6b5fcdff3180a8b4dc6346efa7d6141aed4413",
+          "bytes": 682,
+          "symbols": [
+            "write_report"
+          ]
+        },
+        {
+          "path": "whitehat/analyzer.py",
+          "sha256": "0f1bd3cc3d8f0edfb367d4e00dd8138002d0c3804a44afaa8e04fdb9ff440a74",
+          "bytes": 1002,
+          "symbols": [
+            "detect_new_listeners",
+            "detect_process_changes",
+            "detect_project_changes"
+          ]
+        },
+        {
+          "path": "whitehat/reporter.py",
+          "sha256": "3a20aa309fe623f121d3cf7ff9ba3a7c3285a1d7a81b50645bb4dbf0f7d8d501",
+          "bytes": 676,
+          "symbols": [
+            "write_report"
+          ]
+        },
+        {
+          "path": "whitehat/scanner.py",
+          "sha256": "7ebd6860cd57e5ebc776899247c526a1bea19b49385d894ced667f22700f4137",
+          "bytes": 2295,
+          "symbols": [
+            "sha256",
+            "scan_projects",
+            "scan_network",
+            "scan_processes"
+          ]
+        }
+      ]
+    },
+    "living-sin-search": {
+      "path": "/home/sin/Projects/living-sin-search",
+      "remote": "origin\thttps://github.com/intricos777-dot/living-sin-search.git (fetch)",
+      "branch": "master",
+      "head_commit": "d8e633f143f048311f1a79c2f392a5d7f10d4e9e",
+      "head_commit_date": "2026-08-08T18:07:57-04:00",
+      "files": [
+        {
+          "path": ".gitignore",
+          "sha256": "05cc6ae53cfd6129f1d7010aa874c6cf0a6019b1adfeff3f4fab27f2d04f43ca",
+          "bytes": 18,
+          "symbols": []
+        },
+        {
+          "path": "COPYRIGHT.txt",
+          "sha256": "facf4b0ff191b77c48fdf9b26371a26db577dea4c1b2859ea7010f8fc05ea705",
+          "bytes": 146,
+          "symbols": []
+        },
+        {
+          "path": "README.md",
+          "sha256": "b91f8b08fc375595bf3d96f5b75473b1c60004d499983f2504845834e6b228f8",
+          "bytes": 695,
+          "symbols": []
+        },
+        {
+          "path": "cli/lss.py",
+          "sha256": "9e8f8efc348f8336ad5f6bdb2945fe0bacd01e697f68f1164a83a3cde603c7cb",
+          "bytes": 881,
+          "symbols": [
+            "main"
+          ]
+        },
+        {
+          "path": "cli/voice.py",
+          "sha256": "8fc8209e40a3a191f9a2e987c91917bb03e6dde91b583890d35f8bb78a359e6d",
+          "bytes": 1188,
+          "symbols": [
+            "main"
+          ]
+        },
+        {
+          "path": "configs/bde-policy.json",
+          "sha256": "52aaa8bde72b47925c6c048744d352ec38360272bdda2c04fbdb8c165af1a378",
+          "bytes": 199,
+          "symbols": []
+        },
+        {
+          "path": "core/generation/generator.py",
+          "sha256": "9ca387b39ae67dc8cd3d3a98faff86d575cecf53a91ddbbff85a40cbe324cf2d",
+          "bytes": 1377,
+          "symbols": [
+            "GenerationResult:",
+            "OllamaGenerator:",
+            "__init__",
+            "generate"
+          ]
+        },
+        {
+          "path": "core/index/indexer.py",
+          "sha256": "dfb71c72efc2d674c3a90433803abaa77a41e5110630c4c1579b32adb2c3ce1b",
+          "bytes": 2684,
+          "symbols": [
+            "Document:",
+            "Index:",
+            "RepoIndexer:",
+            "__init__",
+            "_checksum",
+            "_should_index",
+            "index_path",
+            "search"
+          ]
+        },
+        {
+          "path": "core/retrieval/retriever.py",
+          "sha256": "aad5cc49f34a0bfc784031416388f5b6c5f9416eef2441f35b99c7d19f37e690",
+          "bytes": 465,
+          "symbols": [
+            "Retriever:",
+            "__init__",
+            "add",
+            "query"
+          ]
+        },
+        {
+          "path": "core/state/__init__.py",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "bytes": 0,
+          "symbols": []
+        },
+        {
+          "path": "core/state/store.py",
+          "sha256": "5cac5d1644caa460e12d42f78e7cfbddf8e77caf1c1a177c4f09e8b317b23c78",
+          "bytes": 1149,
+          "symbols": [
+            "_get_key",
+            "encrypt_state",
+            "decrypt_state"
+          ]
+        },
+        {
+          "path": "core/stt/__init__.py",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "bytes": 0,
+          "symbols": []
+        },
+        {
+          "path": "core/stt/listener.py",
+          "sha256": "ff26eb218124c81fe790f578336eb1486f87e5cd9626562f6cabb9c9cd58a64f",
+          "bytes": 1275,
+          "symbols": [
+            "SttResult:",
+            "SttListener:",
+            "__init__",
+            "_load",
+            "transcribe"
+          ]
+        },
+        {
+          "path": "core/tts/__init__.py",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "bytes": 0,
+          "symbols": []
+        },
+        {
+          "path": "core/tts/speaker.py",
+          "sha256": "2f0b0ea210a28d301e0cfc917ae1d4e7476dfaab9d6536149d89ff60e7bde791",
+          "bytes": 1375,
+          "symbols": [
+            "TtsResult:",
+            "TtsSpeaker:",
+            "__init__",
+            "_load",
+            "speak"
+          ]
+        },
+        {
+          "path": "core/web/search.py",
+          "sha256": "ba62e296939d1adfba5ca6dcf0be1429db8d7b27393ba81f5818be7680a2a5b5",
+          "bytes": 495,
+          "symbols": [
+            "WebResult:",
+            "WebSearch:",
+            "__init__",
+            "search"
+          ]
+        },
+        {
+          "path": "deploy/lss.service",
+          "sha256": "b40ef0c2a9248c4b8f22cb8ae6c05837e249c403fd5dbe659f959e26c1933ae3",
+          "bytes": 269,
+          "symbols": []
+        },
+        {
+          "path": "docs/privacy.md",
+          "sha256": "703f422393c4537327ea96ef2385908c460dadada7501b930bef88a484dad125",
+          "bytes": 201,
+          "symbols": []
+        },
+        {
+          "path": "docs/usage.md",
+          "sha256": "f58fb43668a5385bd47ce7300ac07e5c0a128f0082bdb174f3419e2fe02f4a34",
+          "bytes": 326,
+          "symbols": []
+        },
+        {
+          "path": "docs/voice.md",
+          "sha256": "8e693742b3e9035ac78152c500e4186e8ec62262fc5f03b25892fbb6ff1d47e2",
+          "bytes": 236,
+          "symbols": []
+        },
+        {
+          "path": "logs/debug-latest.log",
+          "sha256": "5277afcb40432321b525360b4b143c929fa37547c377c4f83769101eb505df02",
+          "bytes": 125,
+          "symbols": []
+        },
+        {
+          "path": "logs/self-heal.log",
+          "sha256": "d58169ca1998929cab60a8bf14a402680aa472c463bb835f11eb9da58033b53f",
+          "bytes": 260,
+          "symbols": []
+        },
+        {
+          "path": "scripts/self-debug.sh",
+          "sha256": "ca2f0c4189553e7f5b05dd1ce2868fd97dddbb8d9515e0ebd133cec134cf9d08",
+          "bytes": 254,
+          "symbols": []
+        },
+        {
+          "path": "scripts/self-heal.sh",
+          "sha256": "4287b6af12cf68a590c231d66773b7625f24ad64af3158a15c3c47bbf7296731",
+          "bytes": 403,
+          "symbols": []
+        },
+        {
+          "path": "security/bde/README.md",
+          "sha256": "1b356995a4f5f46719274049bd7f83e82f46e2e1a7f4f565e20cc270e4146ea3",
+          "bytes": 152,
+          "symbols": []
+        },
+        {
+          "path": "tests/__init__.py",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "bytes": 0,
+          "symbols": []
+        },
+        {
+          "path": "tests/test_search.py",
+          "sha256": "6e89e3b4d24c37becf8f53191f529c43da12ccf65e2014f05aaef04a2a6e56b5",
+          "bytes": 1005,
+          "symbols": [
+            "TestSearch",
+            "test_index_and_search",
+            "test_retriever",
+            "test_generator_requires_requests"
+          ]
+        },
+        {
+          "path": "tests/test_smoke.py",
+          "sha256": "a5b452b4fdd146a585b953a98f4a813ab1f09bdb870d3d4efd09b4d87feb0ae0",
+          "bytes": 125,
+          "symbols": []
+        },
+        {
+          "path": "tests/test_voice_pipeline.py",
+          "sha256": "ebda105eab7e1b4e7767f8b78bc17bbb60c91ffd801cf5205ee32480d195eaf9",
+          "bytes": 1174,
+          "symbols": [
+            "TestVoicePipeline",
+            "test_encrypted_state_roundtrip",
+            "test_tts_speaker_init",
+            "test_stt_listener_init",
+            "test_web_search_offline"
+          ]
+        },
+        {
+          "path": "vm/bootstrap.json",
+          "sha256": "eb5ebbe3e9566a56ea0d97883424b22f059daecde3a52820bad89f93a44616ea",
+          "bytes": 208,
+          "symbols": []
+        }
+      ]
+    },
+    "ai-autonomy-framework": {
+      "path": "/home/sin/Projects/ai-autonomy-framework",
+      "remote": "origin\thttps://github.com/intricos777-dot/ai-autonomy-framework.git (fetch)",
+      "branch": "master",
+      "head_commit": "3611b2d28a4b4ef166702ffcd5a73f1d559b2daa",
+      "head_commit_date": "2026-08-08T18:10:21-04:00",
+      "files": [
+        {
+          "path": "COPYRIGHT.txt",
+          "sha256": "facf4b0ff191b77c48fdf9b26371a26db577dea4c1b2859ea7010f8fc05ea705",
+          "bytes": 146,
+          "symbols": []
+        },
+        {
+          "path": "configs/bde-policy.json",
+          "sha256": "52aaa8bde72b47925c6c048744d352ec38360272bdda2c04fbdb8c165af1a378",
+          "bytes": 199,
+          "symbols": []
+        },
+        {
+          "path": "logs/debug-latest.log",
+          "sha256": "df8c1147ace551779899dafd8172d63981d60584d36b3fc23dad3d6c363f9501",
+          "bytes": 133,
+          "symbols": []
+        },
+        {
+          "path": "logs/self-heal.log",
+          "sha256": "a0ecef5d8d302132ef4722b8b6d5b166ac4868cebaa0bf215a4925af705cdf14",
+          "bytes": 260,
+          "symbols": []
+        },
+        {
+          "path": "scripts/self-debug.sh",
+          "sha256": "ca2f0c4189553e7f5b05dd1ce2868fd97dddbb8d9515e0ebd133cec134cf9d08",
+          "bytes": 254,
+          "symbols": []
+        },
+        {
+          "path": "scripts/self-heal.sh",
+          "sha256": "4287b6af12cf68a590c231d66773b7625f24ad64af3158a15c3c47bbf7296731",
+          "bytes": 403,
+          "symbols": []
+        },
+        {
+          "path": "security/bde/README.md",
+          "sha256": "1b356995a4f5f46719274049bd7f83e82f46e2e1a7f4f565e20cc270e4146ea3",
+          "bytes": 152,
+          "symbols": []
+        },
+        {
+          "path": "tests/smoke.txt",
+          "sha256": "5618eadecf51752db8007bedd4c7a79cb67d018ed98814f3868b96b9aa087611",
+          "bytes": 9,
+          "symbols": []
+        },
+        {
+          "path": "tests/test_smoke.txt",
+          "sha256": "5618eadecf51752db8007bedd4c7a79cb67d018ed98814f3868b96b9aa087611",
+          "bytes": 9,
+          "symbols": []
+        },
+        {
+          "path": "vm/bootstrap.json",
+          "sha256": "eb5ebbe3e9566a56ea0d97883424b22f059daecde3a52820bad89f93a44616ea",
+          "bytes": 208,
+          "symbols": []
+        }
+      ]
+    }
+  },
+  "infringements": [
+    {
+      "timestamp_utc": "20260809-130531",
+      "url": "https://github.com/Baal-TehDriverman/vm-ai-gateway",
+      "status": "pending_dmca"
+    },
+    {
+      "timestamp_utc": "20260809-130531",
+      "url": "https://github.com/NousResearch/hermes-agent-self-evolution/pull/157",
+      "status": "pending_dmca"
+    },
+    {
+      "timestamp_utc": "20260809-130620",
+      "url": "https://github.com/Baal-TehDriverman/vm-ai-gateway",
+      "status": "pending_dmca"
+    },
+    {
+      "timestamp_utc": "20260811-020239",
+      "url": "https://github.com/Baal-TehDriverman/vm-ai-gateway",
+      "status": "pending_dmca"
+    },
+    {
+      "timestamp_utc": "20260811-101101",
+      "url": "https://glama.ai/mcp/servers/intricos777-dot/void-bridge",
+      "status": "pending_dmca"
+    },
+    {
+      "timestamp_utc": "20260811-101155",
+      "url": "https://m8ven.ai/mcp/intricos777-dot-void-bridge-1k49i0",
+      "status": "pending_dmca"
+    }
+  ]
+}

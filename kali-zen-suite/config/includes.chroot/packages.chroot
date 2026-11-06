@@ -1,0 +1,10 @@
+# Additional packages
+fastfetch
+htop
+neovim
+curl
+wget
+git
+python3
+python3-pip
+openssh-client

@@ -1,0 +1,107 @@
+# Kali-Zen hardened pentest package set
+# Official Kali rolling repos only
+
+# Base system + live
+systemd
+systemd-sysv
+live-boot
+live-config
+squashfs-tools
+genisoimage
+xorriso
+
+# Pentest core
+kali-linux-large
+kali-tools-top10
+kali-linux-headless
+
+# Hardened tooling
+ufw
+auditd
+aide
+rkhunter
+chkrootkit
+lynis
+fail2ban
+apparmor
+apparmor-utils
+
+# Privacy / anonymity
+tor
+torsocks
+proxychains4
+macchanger
+wireguard
+openvpn
+stunnel4
+
+# Crypto / blockchain
+python3-pip
+python3-venv
+nodejs
+npm
+golang
+rustc
+
+# Monitoring / forensics
+tcpdump
+tcpflow
+tshark
+wireshark-common
+
+autopsy
+sleuthkit
+gdb
+radare2
+
+# Network utilities
+netcat-openbsd
+nmap
+masscan
+zmap
+hping3
+ettercap-graphical
+bettercap
+responder
+impacket-scripts
+
+# System / admin
+sudo
+openssh-server
+git
+curl
+wget
+vim
+tmux
+htop
+iotop
+iftop
+jq
+yq
+rsync
+borgbackup
+cryptsetup
+lvm2
+smartmontools
+
+# Privacy-first defaults
+firefox-esr
+
+# Development / build
+build-essential
+python3-dev
+nodejs
+npm
+docker.io
+podman
+
+# Anti-malware
+chkrootkit
+rkhunter
+clamav
+clamav-daemon
+lynis
+
+# Local function guard runtime
+libc6
+libsystemd0

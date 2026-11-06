@@ -1,0 +1,20 @@
+{
+  "stack_version": "1.0.0",
+  "total_layers": 14,
+  "layers": [
+    {"id": 1, "name": "aes256_gcm", "type": "symmetric", "key_size": 256, "mode": "gcm"},
+    {"id": 2, "name": "chacha20_poly1305", "type": "symmetric", "key_size": 256, "mode": "aead"},
+    {"id": 3, "name": "rsa4096_oaep", "type": "asymmetric", "key_size": 4096, "mode": "oaep_sha256"},
+    {"id": 4, "name": "ecc_p521", "type": "asymmetric", "curve": "secp521r1", "mode": "ecdh"},
+    {"id": 5, "name": "kyber1024", "type": "post_quantum", "security_level": 5},
+    {"id": 6, "name": "dilithium5", "type": "post_quantum_signature", "security_level": 5},
+    {"id": 7, "name": "hmac_sha512", "type": "mac", "hash": "sha512"},
+    {"id": 8, "name": "argon2id_kdf", "type": "kdf", "memory_cost": 65536, "iterations": 4},
+    {"id": 9, "name": "siv_encrypt", "type": "synthetic_iv", "mode": "aes256_siv"},
+    {"id": 10, "name": "stealth_nonce", "type": "nonce_mangling", "rotation_hz": 4},
+    {"id": 11, "name": "traffic_shaping", "type": "network", "padding": "variable", "cover_traffic": true},
+    {"id": 12, "name": "plausible_deniability", "type": "metadata_hiding", "hidden_volume": true},
+    {"id": 13, "name": "tpm2_attestation", "type": "hardware_root", "binding": "tpm2_key"},
+    {"id": 14, "name": "bde_tamper_wrap", "type": "integrity", "scan_interval_s": 15, "action": "lockdown"}
+  ]
+}

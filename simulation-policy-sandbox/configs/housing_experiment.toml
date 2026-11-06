@@ -1,0 +1,54 @@
+# Watermark: Living_Sin (intricos777-dot) + AI agents (Hermes, Lia, opencode) - collaborative work
+[domain]
+name = "housing"
+model = "domains.housing.model:simulate"
+
+[experiment]
+method = "monte_carlo"
+trials = 200
+steps = 120
+
+[[variable]]
+name = "initial_supply"
+low = 50000
+high = 150000
+
+[[variable]]
+name = "initial_demand"
+low = 45000
+high = 130000
+
+[[variable]]
+name = "construction_rate"
+low = 0.98
+high = 1.06
+
+[[variable]]
+name = "demand_growth"
+low = 1.00
+high = 1.04
+
+[[variable]]
+name = "rent_control"
+low = 0.0
+high = 0.3
+
+[[variable]]
+name = "inclusionary_zoning"
+low = 0.0
+high = 0.3
+
+[[variable]]
+name = "vacancy_tax"
+low = 0.0
+high = 0.2
+
+[[variable]]
+name = "base_rent"
+low = 1000
+high = 2500
+
+[[variable]]
+name = "maintenance_decay"
+low = 0.99
+high = 0.999

@@ -1,0 +1,69 @@
+--- PAM: /etc/pam.d/sudo ---
+#%PAM-1.0
+auth		include		system-auth
+account		include		system-auth
+session		include		system-auth
+session		optional	pam_systemd.so class=none
+
+--- PAM: /etc/pam.d/system-auth ---
+#%PAM-1.0
+
+auth       required                    pam_faillock.so      preauth
+# Optionally use requisite above if you do not want to prompt for the password
+# on locked accounts.
+-auth      [success=2 default=ignore]  pam_systemd_home.so
+auth       [success=1 default=bad]     pam_unix.so          try_first_pass 
+auth       [default=die]               pam_faillock.so      authfail
+auth       optional                    pam_permit.so
+auth       required                    pam_env.so
+auth       required                    pam_faillock.so      authsucc
+# If you drop the above call to pam_faillock.so the lock will be done also
+# on non-consecutive authentication failures.
+
+-account   [success=1 default=ignore]  pam_systemd_home.so
+account    required                    pam_unix.so
+account    optional                    pam_permit.so
+account    required                    pam_time.so
+
+-password  [success=1 default=ignore]  pam_systemd_home.so
+password   required                    pam_unix.so          try_first_pass  shadow
+password   optional                    pam_permit.so
+
+-session   optional                    pam_systemd_home.so
+session    required                    pam_limits.so
+session    required                    pam_unix.so
+session    optional                    pam_permit.so
+
+--- PAM: /usr/lib/pam.d/polkit-1 ---
+#%PAM-1.0
+
+auth       include      system-auth
+account    include      system-auth
+password   include      system-auth
+session    include      system-auth
+
+--- auth helpers and modes ---
+4755 root root /usr/bin/sudo
+4755 root root /usr/bin/su
+4755 root root /usr/bin/pkexec
+755 root root /usr/lib/polkit-1/polkit-agent-helper-1
+6755 root root /usr/bin/unix_chkpwd
+
+--- password status (no hash) ---
+livingsin P 2026-10-24 -1 99999 7 -1
+Last password change					: Oct 24, 2026
+Password expires					: Aug 08, 2300
+Password inactive					: never
+Account expires						: never
+Maximum number of days between password change		: 99999
+Number of days of warning before password expires	: 7
+
+--- groups (no shadow membership) ---
+livingsin : livingsin wheel input lp video realtime shield-admin
+
+--- current boot: polkit helper result ---
+Nov 03 13:12:44 zero systemd[1]: Starting Authorization Manager Agent Helper (PID 1871/UID 1000)...
+Nov 03 13:12:52 zero polkit-agent-helper-1[4282]: pam_unix(polkit-1:auth): authentication failure; logname= uid=0 euid=0 tty= ruser=livingsin rhost=  user=livingsin
+Nov 03 13:12:55 zero polkit-agent-helper-1[4282]: polkit-agent-helper-1: pam_authenticate failed: Authentication failure
+Nov 03 13:12:55 zero systemd[1]: polkit-agent-helper@1-16395-1871_4241-1000.service: Deactivated successfully.
+Nov 03 13:12:55 zero systemd[1]: Finished Authorization Manager Agent Helper (PID 1871/UID 1000).

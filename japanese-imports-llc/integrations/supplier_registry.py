@@ -1,0 +1,37 @@
+# Watermark: Living_Sin (intricos777-dot) + AI agents (Hermes, Lia, opencode) - collaborative work
+# Copyright (c) 2026 Living Sin (intricos777-dot) + AI agents (Hermes, Lia, opencode) - collaborative work
+# Licensed under Living Sin Proprietary License (LSPL-1.0)
+# See LICENSE file for details.
+"""Local supplier registry for Japanese imports."""
+from __future__ import annotations
+from pathlib import Path
+from datetime import datetime, timezone
+import json
+
+REG_PATH = Path(__file__).resolve().parent.parent / "data" / "suppliers.json"
+
+def load() -> list[dict]:
+    if REG_PATH.exists():
+        try:
+            return json.loads(REG_PATH.read_text(encoding="utf-8"))
+        except Exception:
+            pass
+    return []
+
+def save(suppliers: list[dict]) -> None:
+    REG_PATH.parent.mkdir(parents=True, exist_ok=True)
+    REG_PATH.write_text(json.dumps(suppliers, indent=2), encoding="utf-8")
+
+def add_supplier(supplier: dict) -> dict:
+    suppliers = load()
+    supplier.setdefault("id", len(suppliers) + 1)
+    supplier.setdefault("created_at", datetime.now(timezone.utc).isoformat())
+    suppliers.append(supplier)
+    save(suppliers)
+    return supplier
+
+def list_suppliers(category: str | None = None) -> list[dict]:
+    suppliers = load()
+    if category:
+        suppliers = [s for s in suppliers if s.get("category") == category]
+    return suppliers

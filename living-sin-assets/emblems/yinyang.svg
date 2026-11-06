@@ -1,0 +1,25 @@
+<!-- Watermark: Living_Sin (intricos777-dot) + AI agents (Hermes, Lia, opencode) - collaborative work -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400">
+  <defs>
+    <radialGradient id="void" cx="50%" cy="42%" r="60%">
+      <stop offset="0%" stop-color="#1A1418"/>
+      <stop offset="100%" stop-color="#0A0A0C"/>
+    </radialGradient>
+  </defs>
+  <!-- ground disc -->
+  <circle cx="200" cy="200" r="180" fill="url(#void)" stroke="#9AA0A6" stroke-width="3"/>
+  <!-- top light half (bone) -->
+  <path d="M200 20 a180 180 0 0 1 0 360 a90 90 0 0 1 0 -180 a90 90 0 0 0 0 -180 z" fill="#E8E4DD"/>
+  <!-- dark head (void) in light half -->
+  <circle cx="200" cy="110" r="45" fill="#0A0A0C"/>
+  <!-- light head (bone) in dark half -->
+  <circle cx="200" cy="290" r="45" fill="#E8E4DD"/>
+  <!-- blood-red drop eyes -->
+  <circle cx="200" cy="110" r="14" fill="#C8102E"/>
+  <circle cx="200" cy="290" r="14" fill="#C8102E"/>
+  <!-- ultraviolet underglow ring -->
+  <circle cx="200" cy="200" r="180" fill="none" stroke="#B026FF" stroke-width="2" opacity="0.55"/>
+  <!-- acid accent ticks -->
+  <circle cx="200" cy="20" r="5" fill="#39FF14"/>
+  <circle cx="200" cy="380" r="5" fill="#39FF14"/>
+</svg>

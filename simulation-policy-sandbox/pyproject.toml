@@ -1,0 +1,23 @@
+# Watermark: Living_Sin (intricos777-dot) + AI agents (Hermes, Lia, opencode) - collaborative work
+[project]
+name = "simulation-policy-sandbox"
+version = "0.1.0"
+description = "Policy simulation sandbox with full-variable sweeps"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+
+[project.dependencies]
+numpy = ">=1.24"
+scipy = ">=1.10"
+pandas = ">=2.0"
+tomli = ">=2.0"
+pyyaml = ">=6.0"
+rich = ">=13.0"
+
+[project.optional-dependencies]
+viz = ["matplotlib", "plotly"]
+test = ["pytest", "pytest-cov"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"

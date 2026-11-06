@@ -1,0 +1,20 @@
+[Unit]
+Description=Crypto Bot Faucet Daemon (Freebitco / Cointiply)
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=livings
+WorkingDirectory=/home/livings/Projects/crypto-bot
+ExecStart=/usr/bin/env npx tsx src/faucets/cli.ts start
+Restart=always
+RestartSec=60
+StandardOutput=journal
+StandardError=journal
+SyslogIdentifier=faucet-daemon
+EnvironmentFile=/home/livings/Projects/crypto-bot/.env
+Environment=NODE_ENV=production
+
+[Install]
+WantedBy=multi-user.target

@@ -1,0 +1,14 @@
+{
+  "projects": [
+    {"name":"kingdom-hearts-zero","vm":"vm-khz","os":"zen","memory":4096,"cpus":4},
+    {"name":"ringworld-redux","vm":"vm-ring","os":"zen","memory":4096,"cpus":4},
+    {"name":"space-edge-network","vm":"vm-sen","os":"zen","memory":4096,"cpus":4},
+    {"name":"twilight-elysium","vm":"vm-te","os":"zen","memory":8192,"cpus":6},
+    {"name":"market-library","vm":"vm-mkt","os":"zen","memory":2048,"cpus":2},
+    {"name":"japanese-imports-llc","vm":"vm-jil","os":"zen","memory":2048,"cpus":2},
+    {"name":"lin-antimalware-tools","vm":"vm-lam","os":"zen","memory":4096,"cpus":4},
+    {"name":"polsia-cli","vm":"vm-polsia","os":"linux","memory":2048,"cpus":2},
+    {"name":"loz-ocarina-mq","vm":"vm-oot","os":"zen","memory":4096,"cpus":4},
+    {"name":"loz-majoras-mask","vm":"vm-mm","os":"zen","memory":4096,"cpus":4}
+  ]
+}

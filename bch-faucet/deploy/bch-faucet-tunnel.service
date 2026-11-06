@@ -1,0 +1,56 @@
+[Unit]
+Description=BCH Faucet via Cloudflare Tunnel (outbound-only, no inbound ports)
+Documentation=https://developers.cloudflare.com/cloudflare-one/connections/connect-networks/
+After=network-online.target
+Wants=network-online.target
+# The faucet itself must be up before we try to publish it.
+After=bch-faucet.service
+Requires=bch-faucet.service
+
+[Service]
+Type=simple
+
+# Two ways to run this, and the choice matters:
+#
+#  1. NAMED TUNNEL (recommended). `cloudflared tunnel login` once in a browser,
+#     `cloudflared tunnel create bch-faucet` once, then run the tunnel by NAME.
+#     The tunnel ID below is a placeholder — replace it with the real UUID
+#     from `cloudflared tunnel list`. Credentials live in
+#     ~/.cloudflared/<UUID>.json at 0600.
+#
+#  2. QUICK TUNNEL (throwaway). Uncomment the line below instead. No account,
+#     but Cloudflare prints a random trycloudflare.com URL that CHANGES every
+#     time the process restarts. Fine for testing, useless for a real faucet.
+#
+# Named tunnel: replace the UUID and uncomment ExecStart.
+# ExecStart=%h/.local/bin/cloudflared tunnel --no-autoupdate run bch-faucet
+ExecStart=%h/.local/bin/cloudflared tunnel --no-autoupdate --url http://127.0.0.1:3401
+
+Restart=always
+RestartSec=10
+TimeoutStopSec=15
+KillSignal=SIGTERM
+
+# cloudflared needs its credentials and a CA bundle; nothing else.
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=strict
+ProtectHome=read-only
+# Writable: the tunnel writes nothing to disk normally, but cloudflared reads
+# its cert/credentials from here and may touch this for its own state.
+ReadWritePaths=%h/.cloudflared
+ProtectKernelTunables=true
+ProtectKernelModules=true
+ProtectControlGroups=true
+RestrictNamespaces=true
+RestrictSUIDSGID=true
+RestrictAddressFamilies=AF_INET AF_INET6 AF_UNIX
+LockPersonality=true
+MemoryDenyWriteExecute=true
+
+StandardOutput=journal
+StandardError=journal
+SyslogIdentifier=bch-faucet-tunnel
+
+[Install]
+WantedBy=default.target

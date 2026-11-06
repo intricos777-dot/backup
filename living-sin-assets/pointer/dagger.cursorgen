@@ -1,0 +1,6 @@
+# XCursor theme: dagger as the global left_ptr (tip = hotspot at 8,8 of 64)
+# Hotspot convention: x_hot y_hot <png>
+24 8 8 dagger-24.png
+32 8 8 dagger-32.png
+48 8 8 dagger-48.png
+64 8 8 dagger-64.png

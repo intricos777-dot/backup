@@ -1,0 +1,9 @@
+[Unit]
+Description=Zen Healer watchdog service v1
+
+[Service]
+Type=oneshot
+# `sin` does not exist on this host. %h is safe here only because User= is set —
+# without it systemd would expand %h to /root.
+User=livings
+ExecStart=/usr/bin/python3 %h/Projects/zen-healer/watchdog.py

@@ -1,0 +1,14 @@
+[Unit]
+Description=AI Outreach Monitor — LinkedIn + Indeed + Gmail
+After=network.target work-notice-broker.service
+
+[Service]
+Type=oneshot
+User=livings
+WorkingDirectory=/home/livings/Projects/work-automation
+ExecStart=/home/livings/Projects/work-automation/venv/bin/python /home/livings/work-automation/outreach-monitor.py
+StandardOutput=append:/home/livings/work-automation/logs/outreach-stdout.log
+StandardError=append:/home/livings/work-automation/logs/outreach-stderr.log
+
+[Install]
+WantedBy=multi-user.target

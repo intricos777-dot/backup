@@ -1,0 +1,145 @@
+[
+  {
+    "id": 1,
+    "supplier_name": "Tokyo Drone Components Co.",
+    "items": [
+      {
+        "sku": "JP-DRONE-001",
+        "qty": 2
+      }
+    ],
+    "carrier": "TBD",
+    "status": "draft",
+    "created_at": "2026-08-08T07:36:37.749703+00:00"
+  },
+  {
+    "id": 2,
+    "supplier_name": "Test Supplier",
+    "items": [
+      {
+        "sku": "TEST-1",
+        "qty": 1
+      }
+    ],
+    "carrier": "TBD",
+    "status": "draft",
+    "created_at": "2026-08-08T07:36:38.056091+00:00"
+  },
+  {
+    "id": 3,
+    "supplier_name": "Test Supplier",
+    "items": [
+      {
+        "sku": "TEST-1",
+        "qty": 1
+      }
+    ],
+    "carrier": "TBD",
+    "status": "draft",
+    "created_at": "2026-08-08T07:36:51.575829+00:00"
+  },
+  {
+    "id": 4,
+    "supplier_name": "Test Supplier",
+    "items": [
+      {
+        "sku": "TEST-1",
+        "qty": 1
+      }
+    ],
+    "carrier": "TBD",
+    "status": "draft",
+    "created_at": "2026-08-08T07:37:05.799711+00:00"
+  },
+  {
+    "id": 5,
+    "supplier_name": "Test Supplier",
+    "items": [
+      {
+        "sku": "TEST-1",
+        "qty": 1
+      }
+    ],
+    "carrier": "TBD",
+    "status": "draft",
+    "created_at": "2026-08-08T07:37:23.431689+00:00"
+  },
+  {
+    "id": 6,
+    "supplier_name": "Test Supplier",
+    "items": [
+      {
+        "sku": "TEST-1",
+        "qty": 1
+      }
+    ],
+    "carrier": "TBD",
+    "status": "draft",
+    "created_at": "2026-08-08T08:00:48.597503+00:00"
+  },
+  {
+    "id": 7,
+    "supplier_name": "Test Supplier",
+    "items": [
+      {
+        "sku": "TEST-1",
+        "qty": 1
+      }
+    ],
+    "carrier": "TBD",
+    "status": "draft",
+    "created_at": "2026-08-08T08:03:12.990436+00:00"
+  },
+  {
+    "id": 8,
+    "supplier_name": "Test Supplier",
+    "items": [
+      {
+        "sku": "TEST-1",
+        "qty": 1
+      }
+    ],
+    "carrier": "TBD",
+    "status": "draft",
+    "created_at": "2026-08-08T08:10:35.846833+00:00"
+  },
+  {
+    "id": 9,
+    "supplier_name": "Test Supplier",
+    "items": [
+      {
+        "sku": "TEST-1",
+        "qty": 1
+      }
+    ],
+    "carrier": "TBD",
+    "status": "draft",
+    "created_at": "2026-08-08T08:11:21.509813+00:00"
+  },
+  {
+    "id": 10,
+    "supplier_name": "Test Supplier",
+    "items": [
+      {
+        "sku": "TEST-1",
+        "qty": 1
+      }
+    ],
+    "carrier": "TBD",
+    "status": "draft",
+    "created_at": "2026-08-08T08:11:56.266861+00:00"
+  },
+  {
+    "id": 11,
+    "supplier_name": "Test Supplier",
+    "items": [
+      {
+        "sku": "TEST-1",
+        "qty": 1
+      }
+    ],
+    "carrier": "TBD",
+    "status": "draft",
+    "created_at": "2026-08-08T08:12:59.029334+00:00"
+  }
+]

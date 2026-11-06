@@ -1,0 +1,40 @@
+{
+  "models": [
+    {
+      "id": "a1",
+      "name": "Model A1",
+      "form": "handheld",
+      "display_inches": 4.0,
+      "memory_gb": 16,
+      "storage_gb": 1024,
+      "npu_tops": 8,
+      "fpga": false,
+      "battery_wh": 4500,
+      "price_usd": 1299
+    },
+    {
+      "id": "b2",
+      "name": "Model B2",
+      "form": "phablet",
+      "display_inches": 6.7,
+      "memory_gb": 32,
+      "storage_gb": 2048,
+      "npu_tops": 16,
+      "fpga": true,
+      "battery_wh": 6000,
+      "price_usd": 2199
+    },
+    {
+      "id": "c3",
+      "name": "Model C3",
+      "form": "tablet_hybrid",
+      "display_inches": 8.0,
+      "memory_gb": 64,
+      "storage_gb": 4096,
+      "npu_tops": 32,
+      "fpga": true,
+      "battery_wh": 8000,
+      "price_usd": 3499
+    }
+  ]
+}

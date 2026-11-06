@@ -1,0 +1,122 @@
+# Arch-Zen hardened daily-driver package set
+# Official Arch repos only
+# Base
+base
+base-devel
+linux
+linux-firmware
+mkinitcpio
+grub
+efibootmgr
+os-prober
+# Hardened tooling
+audit
+aide
+rkhunter
+chkrootkit
+lynis
+ufw
+firewalld
+apparmor
+apparmor-profiles
+apparmor-utils
+# Privacy / anonymity
+tor
+torsocks
+proxychains-ng
+nyx
+macchanger
+wireguard-tools
+openvpn
+stunnel
+dnscrypt-proxy
+# Crypto / blockchain
+python-pip
+python-virtualenv
+nodejs
+npm
+go
+rust
+dotnet-runtime
+# Monitoring / forensics
+tcpdump
+tcpflow
+wireshark-qt
+wireshark-cli
+gdb
+radare2
+ghidra
+# Network utilities
+netcat
+nmap
+masscan
+zmap
+hping
+ettercap
+bettercap
+responder
+impacket
+# System / admin
+sudo
+openssh
+git
+curl
+wget
+vim
+tmux
+htop
+iotop
+iftop
+jq
+yq
+rsync
+borg
+cryptsetup
+lvm2
+smartmontools
+lm_sensors
+# Privacy-first defaults
+firefox
+torbrowser-launcher
+# Development
+python
+python-pip
+nodejs
+npm
+docker
+git-lfs
+# Anti-malware
+chkrootkit
+rkhunter
+clamav
+lynis
+# Local function guard runtime
+glibc
+systemd
+# Display / desktop (daily-driver)
+xorg-server
+xorg-xinit
+i3-wm
+i3status
+dmenu
+polybar
+feh
+alacritty
+rofi
+picom
+nitrogen
+network-manager-applet
+pavucontrol
+volumeicon
+# Audio
+pipewire
+pipewire-pulse
+pipewire-alsa
+pulseaudio-alsa
+wireplumber
+# Fonts
+ttf-dejavu
+ttf-liberation
+noto-fonts
+noto-fonts-emoji
+ttf-font-awesome

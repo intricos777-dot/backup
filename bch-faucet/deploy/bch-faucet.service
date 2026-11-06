@@ -1,0 +1,38 @@
+[Unit]
+Description=BCH Faucet API and frontend
+Documentation=https://github.com/intricos777-dot/bch-faucet-web
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+# This is a --user unit: it must run as the invoking user, never as root.
+# The node RPC is on loopback and password-protected; the HTTP port binds
+# to 127.0.0.1 only, so put a reverse proxy in front to expose it.
+WorkingDirectory=%h/Projects/bch-faucet
+ExecStart=/usr/bin/env node %h/Projects/bch-faucet/src/server.js
+EnvironmentFile=-%h/Projects/bch-faucet/.env
+Environment=NODE_ENV=production
+Restart=always
+RestartSec=10
+TimeoutStopSec=15
+KillSignal=SIGTERM
+
+# The ledger holds claim history and .env holds the RPC password.
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=strict
+ProtectHome=read-only
+ReadWritePaths=%h/Projects/bch-faucet/data
+ProtectKernelTunables=true
+ProtectControlGroups=true
+RestrictNamespaces=true
+RestrictSUIDSGID=true
+LockPersonality=true
+
+StandardOutput=journal
+StandardError=journal
+SyslogIdentifier=bch-faucet
+
+[Install]
+WantedBy=default.target

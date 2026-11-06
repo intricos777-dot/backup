@@ -1,0 +1,11 @@
+<!-- Watermark: Living_Sin (intricos777-dot) + AI agents (Hermes, Lia, opencode) - collaborative work -->
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="1000" viewBox="0 0 900 1000">
+        <rect width="900" height="1000" fill="#15151a"/>
+        <path d="M270.0,120.0 L378.0,80.0 Q450.0,140.0 522.0,80.0 L630.0,120.0 L738.0,220.0 L666.0,340.0 L612.0,280.0 L612.0,920.0 L288.0,920.0 L288.0,280.0 L234.0,340.0 L162.0,220.0 Z" fill="#0A0A0C" stroke="#C8102E" stroke-width="3"/>
+        
+        <path d="M250,540 A200,200 0 0 1 650,540" fill="none" stroke="#FFD700" stroke-width="14"/>
+        <path d="M250,540 A200,200 0 0 0 650,540" fill="none" stroke="#C8102E" stroke-width="14" stroke-dasharray="6 22"/>
+        <polygon points="490,280 504,304 476,304" fill="#C8102E"/><polygon points="540,240 554,264 526,264" fill="#C8102E"/><polygon points="600,210 614,234 586,234" fill="#C8102E"/>
+        <line x1="450" y1="340" x2="450" y2="740" stroke="#C8102E" stroke-width="3" opacity="0.6"/>
+        <text x="450" y="930.0" fill="#C8102E" font-family="Oswald, sans-serif" font-size="34" font-weight="700" letter-spacing="6" text-anchor="middle">SAINT / PSYCHO</text>
+        </svg>

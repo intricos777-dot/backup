@@ -1,0 +1,25 @@
+# void_bridge.service — Void<->Hermes local control surface (127.0.0.1:8787)
+#
+# Install:
+#   install -Dm644 void_bridge.service ~/.config/systemd/user/void_bridge.service
+#   systemctl --user daemon-reload && systemctl --user enable --now void_bridge.service
+#
+# The bearer token is NOT stored here. It lives in an EnvironmentFile the agent
+# reads: VOID_BRIDGE_TOKEN=... at $HOME/.config/void-bridge.env (mode 0600,
+# outside git). run.sh generates and persists one if the file is absent, so a
+# fresh clone comes up with a working token instead of a placeholder that would
+# strand every consumer on a 401.
+[Unit]
+Description=Void<->Hermes bridge (local control surface)
+After=network.target
+
+[Service]
+Type=simple
+WorkingDirectory=%h/Projects/void-bridge
+EnvironmentFile=%h/.config/void-bridge.env
+ExecStart=%h/Projects/void-bridge/run.sh
+Restart=on-failure
+RestartSec=3
+
+[Install]
+WantedBy=default.target

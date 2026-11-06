@@ -1,0 +1,46 @@
+<!-- Watermark: Living_Sin (intricos777-dot) + AI agents (Hermes, Lia, opencode) - collaborative work -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <!-- Dark Brotherhood dagger, tip at top-left (cursor hotspot ~ x=8 y=8) -->
+  <defs>
+    <linearGradient id="steel" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#3A3440"/>
+      <stop offset="55%" stop-color="#15131A"/>
+      <stop offset="100%" stop-color="#0A0A0C"/>
+    </linearGradient>
+    <linearGradient id="hell" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#B026FF"/>
+      <stop offset="100%" stop-color="#39FF14"/>
+    </linearGradient>
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="1.1" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <g filter="url(#glow)">
+    <!-- blade: from tip (8,8) down to guard -->
+    <polygon points="8,8 17,17 22,30 13,30" fill="url(#steel)" stroke="#9AA0A6" stroke-width="0.6"/>
+    <!-- hellfire edge sheen -->
+    <polyline points="8,8 17,17 13,30" fill="none" stroke="url(#hell)" stroke-width="1" opacity="0.8"/>
+
+    <!-- ricasso -->
+    <rect x="20" y="29" width="4" height="4" fill="#0A0A0C" stroke="#9AA0A6" stroke-width="0.5"/>
+
+    <!-- ornate crossguard -->
+    <path d="M10 33 Q22 28 34 33 Q22 38 10 33 Z" fill="#1A1418" stroke="#9AA0A6" stroke-width="0.8"/>
+    <circle cx="22" cy="33" r="2.2" fill="#C8102E"/>
+    <circle cx="22" cy="33" r="0.9" fill="#B026FF"/>
+
+    <!-- grip (leather wrap) -->
+    <rect x="19.5" y="36" width="5" height="16" rx="1.5" fill="#15131A" stroke="#2A242A" stroke-width="0.6"/>
+    <g stroke="#2A242A" stroke-width="0.5">
+      <line x1="19.5" y1="40" x2="24.5" y2="41"/>
+      <line x1="19.5" y1="44" x2="24.5" y2="45"/>
+      <line x1="19.5" y1="48" x2="24.5" y2="49"/>
+    </g>
+
+    <!-- pommel -->
+    <circle cx="22" cy="54" r="3.2" fill="#1A1418" stroke="#9AA0A6" stroke-width="0.7"/>
+    <circle cx="22" cy="54" r="1.1" fill="#C8102E"/>
+  </g>
+</svg>

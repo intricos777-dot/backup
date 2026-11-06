@@ -1,0 +1,35 @@
+# Low-interaction honeypot examples — bind to 127.0.0.1 only.
+# Requires docker/podman compose. Review images and licenses before use.
+# Start: docker compose -f configs/docker-compose.honeypots.yml --profile endlessh up -d
+# Do NOT publish to 0.0.0.0 or expose publicly without isolation and explicit intent.
+
+services:
+  endlessh:
+    profiles: ["endlessh"]
+    image: shizunge/endlessh-go:latest
+    container_name: kilo-endlessh
+    command: ["-addr=0.0.0.0:2222", "-logtostderr", "-v=1"]
+    ports:
+      - "127.0.0.1:2222:2222"
+    restart: unless-stopped
+
+  # Cowrie (SSH/Telnet honeypot) — higher interaction than Endlessh; review carefully.
+  # cowrie:
+  #   profiles: ["cowrie"]
+  #   image: cowrie/cowrie:latest
+  #   container_name: kilo-cowrie
+  #   ports:
+  #     - "127.0.0.1:2222:2222"
+  #   restart: unless-stopped
+
+  # OpenCanary — multi-service; configure via opencanary.conf before enabling.
+  # opencanary:
+  #   profiles: ["opencanary"]
+  #   image: thinkst/opencanary:latest
+  #   container_name: kilo-opencanary
+  #   volumes:
+  #     - ./opencanary.conf:/root/.opencanary.conf:ro
+  #   ports:
+  #     - "127.0.0.1:21:21"
+  #     - "127.0.0.1:80:80"
+  #   restart: unless-stopped

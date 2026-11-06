@@ -1,0 +1,65 @@
+# White Hat — Defense, Monitoring, Incident Response
+# SIEM / Logging
+splunk-universal-forwarder
+wazuh-agent
+elasticsearch
+kibana
+filebeat
+logstash
+suricata
+snort
+osquery
+zeek
+moloch
+arkime
+
+# EDR / AV
+clamav
+freshclam
+rkhunter
+chkrootkit
+lynis
+falco
+wazuh-manager
+crowdsec
+ufw
+iptables
+nftables
+auditd
+audispd-plugins
+
+# Network Defense
+firewalld
+nftables
+iptables-persistent
+fail2ban
+denyhosts
+sshguard
+portsentry
+tcpwrapper
+
+# Forensics / Incident Response
+autopsy
+sleuthkit
+log2timeline
+plaso
+ volatility
+rekall
+bulk_extractor
+sift
+turbinia
+autopsyp
+
+# Vulnerability Management
+nessus
+openvas
+greenbone-security-assistant
+vulscan
+cve-check-tool
+ grype
+trivy
+clair
+
+# Patch Management
+canonical-livepatch
+yelp

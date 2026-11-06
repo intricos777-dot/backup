@@ -1,0 +1,14 @@
+# nftables snippet — DO NOT replace your full ruleset. Integrate after review.
+# Example patterns: log + rate-limit suspicious inbound attempts. Adjust interface/ports.
+
+# table inet kilo_traps {
+#   set ssh_bruteforce { type ipv4_addr; flags timeout; timeout 1h; }
+#   chain input_trap {
+#     type filter hook input priority 0; policy accept;
+#     # Rate-limit new SSH (only if you run sshd)
+#     # tcp dport 22 ct state new limit rate over 5/minute add @ssh_bruteforce { ip saddr }
+#     # ip saddr @ssh_bruteforce tcp dport 22 drop
+#     # Log unexpected SYNs to a decoy port you intentionally listen on (localhost example)
+#     # iif "lo" tcp dport 2222 ct state new log prefix "KILO_DECOY: " limit rate 5/minute
+#   }
+# }

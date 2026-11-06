@@ -1,0 +1,425 @@
+[2026-09-19T10:21:25.036017] exit=0
+=== Zen Healer Pass === 2026-09-19T10:21:19.103515
+Issues found: 7
+Fixes applied: 3
+  ISSUE: {'type': 'disk', 'detail': {'ok': False, 'usage_pct': 91, 'raw': 'Filesystem                                             Size  Used Avail Use% Mounted on\n/dev/mapper/luks-95b8859e-677e-45c7-9a96-f9c4e836a8b9  468G  421G   46G  91% /'}}
+  ISSUE: {'type': 'service', 'service': 'cronie', 'status': 'inactive'}
+  ISSUE: {'type': 'process_down', 'process': 'CCMini.exe'}
+  ISSUE: {'type': 'process_down', 'process': 'Steam'}
+  ISSUE: {'type': 'process_down', 'process': 'waydroid'}
+  ISSUE: {'type': 'process_down', 'process': 'kdeinit5'}
+  ISSUE: {'type': 'waydroid_down', 'detail': {'running': False, 'raw': 'UNKNOWN'}}
+  FIX: {'action': 'pacman -Sc', 'rc': 0, 'output': 'Packages to keep:\n  All locally installed packages\n\nCache directory: /var/cache/pacman/pkg/\n:: Do you want to remove all other packages from cache? [Y/n] \nremoving old packages from cache...\n\nDatabase'}
+  FIX: {'action': 'journal vacuum', 'rc': 0, 'output': 'Vacuuming done, freed 0B of archived journals from /run/log/journal.\nVacuuming done, freed 0B of archived journals from /var/log/journal.\nVacuuming done, freed 0B of archived journals from /var/log/jo'}
+  FIX: {'action': 'restart cronie', 'rc': 0, 'output': ''}
+Log: /home/livings/zen/ai-healer/logs/heal-20260919-102119.json
+[2026-09-19T10:29:22.740887] exit=0
+=== Zen Healer Pass === 2026-09-19T10:29:15.237038
+Issues found: 7
+Fixes applied: 3
+  ISSUE: {'type': 'disk', 'detail': {'ok': False, 'usage_pct': 91, 'raw': 'Filesystem                                             Size  Used Avail Use% Mounted on\n/dev/mapper/luks-95b8859e-677e-45c7-9a96-f9c4e836a8b9  468G  423G   45G  91% /'}}
+  ISSUE: {'type': 'service', 'service': 'cronie', 'status': 'inactive'}
+  ISSUE: {'type': 'process_down', 'process': 'CCMini.exe'}
+  ISSUE: {'type': 'process_down', 'process': 'Steam'}
+  ISSUE: {'type': 'process_down', 'process': 'waydroid'}
+  ISSUE: {'type': 'process_down', 'process': 'kdeinit5'}
+  ISSUE: {'type': 'waydroid_down', 'detail': {'running': False, 'raw': 'UNKNOWN'}}
+  FIX: {'action': 'pacman -Sc', 'rc': 0, 'output': 'Packages to keep:\n  All locally installed packages\n\nCache directory: /var/cache/pacman/pkg/\n:: Do you want to remove all other packages from cache? [Y/n] \nremoving old packages from cache...\n\nDatabase'}
+  FIX: {'action': 'journal vacuum', 'rc': 0, 'output': 'Vacuuming done, freed 0B of archived journals from /var/log/journal.\nVacuuming done, freed 0B of archived journals from /run/log/journal.\nVacuuming done, freed 0B of archived journals from /var/log/jo'}
+  FIX: {'action': 'restart cronie', 'rc': 0, 'output': ''}
+Log: /home/livings/zen/ai-healer/logs/heal-20260919-102915.json
+[2026-09-19T10:34:29.049297] exit=0
+=== Zen Healer Pass === 2026-09-19T10:34:21.641220
+Issues found: 6
+Fixes applied: 2
+  ISSUE: {'type': 'disk', 'detail': {'ok': False, 'usage_pct': 91, 'raw': 'Filesystem                                             Size  Used Avail Use% Mounted on\n/dev/mapper/luks-95b8859e-677e-45c7-9a96-f9c4e836a8b9  468G  423G   45G  91% /'}}
+  ISSUE: {'type': 'process_down', 'process': 'CCMini.exe'}
+  ISSUE: {'type': 'process_down', 'process': 'Steam'}
+  ISSUE: {'type': 'process_down', 'process': 'waydroid'}
+  ISSUE: {'type': 'process_down', 'process': 'kdeinit5'}
+  ISSUE: {'type': 'waydroid_down', 'detail': {'running': False, 'raw': 'UNKNOWN'}}
+  FIX: {'action': 'pacman -Sc', 'rc': 0, 'output': 'Packages to keep:\n  All locally installed packages\n\nCache directory: /var/cache/pacman/pkg/\n:: Do you want to remove all other packages from cache? [Y/n] \nremoving old packages from cache...\n\nDatabase'}
+  FIX: {'action': 'journal vacuum', 'rc': 0, 'output': 'Vacuuming done, freed 0B of archived journals from /run/log/journal.\nVacuuming done, freed 0B of archived journals from /var/log/journal/2eb5669803624f8bbd50742b5fdc75d0.\nVacuuming done, freed 0B of a'}
+Log: /home/livings/zen/ai-healer/logs/heal-20260919-103421.json
+[2026-09-19T10:39:32.999821] exit=0
+=== Zen Healer Pass === 2026-09-19T10:39:25.892484
+Issues found: 6
+Fixes applied: 2
+  ISSUE: {'type': 'disk', 'detail': {'ok': False, 'usage_pct': 91, 'raw': 'Filesystem                                             Size  Used Avail Use% Mounted on\n/dev/mapper/luks-95b8859e-677e-45c7-9a96-f9c4e836a8b9  468G  423G   45G  91% /'}}
+  ISSUE: {'type': 'process_down', 'process': 'CCMini.exe'}
+  ISSUE: {'type': 'process_down', 'process': 'Steam'}
+  ISSUE: {'type': 'process_down', 'process': 'waydroid'}
+  ISSUE: {'type': 'process_down', 'process': 'kdeinit5'}
+  ISSUE: {'type': 'waydroid_down', 'detail': {'running': False, 'raw': 'UNKNOWN'}}
+  FIX: {'action': 'pacman -Sc', 'rc': 0, 'output': 'Packages to keep:\n  All locally installed packages\n\nCache directory: /var/cache/pacman/pkg/\n:: Do you want to remove all other packages from cache? [Y/n] \nremoving old packages from cache...\n\nDatabase'}
+  FIX: {'action': 'journal vacuum', 'rc': 0, 'output': 'Vacuuming done, freed 0B of archived journals from /var/log/journal/2eb5669803624f8bbd50742b5fdc75d0.\nVacuuming done, freed 0B of archived journals from /run/log/journal.\nVacuuming done, freed 0B of a'}
+Log: /home/livings/zen/ai-healer/logs/heal-20260919-103925.json
+[2026-09-19T10:44:33.182653] exit=0
+=== Zen Healer Pass === 2026-09-19T10:44:25.979840
+Issues found: 6
+Fixes applied: 2
+  ISSUE: {'type': 'disk', 'detail': {'ok': False, 'usage_pct': 91, 'raw': 'Filesystem                                             Size  Used Avail Use% Mounted on\n/dev/mapper/luks-95b8859e-677e-45c7-9a96-f9c4e836a8b9  468G  423G   45G  91% /'}}
+  ISSUE: {'type': 'process_down', 'process': 'CCMini.exe'}
+  ISSUE: {'type': 'process_down', 'process': 'Steam'}
+  ISSUE: {'type': 'process_down', 'process': 'waydroid'}
+  ISSUE: {'type': 'process_down', 'process': 'kdeinit5'}
+  ISSUE: {'type': 'waydroid_down', 'detail': {'running': False, 'raw': 'UNKNOWN'}}
+  FIX: {'action': 'pacman -Sc', 'rc': 0, 'output': 'Packages to keep:\n  All locally installed packages\n\nCache directory: /var/cache/pacman/pkg/\n:: Do you want to remove all other packages from cache? [Y/n] \nremoving old packages from cache...\n\nDatabase'}
+  FIX: {'action': 'journal vacuum', 'rc': 0, 'output': 'Vacuuming done, freed 0B of archived journals from /run/log/journal.\nVacuuming done, freed 0B of archived journals from /var/log/journal/2eb5669803624f8bbd50742b5fdc75d0.\nVacuuming done, freed 0B of a'}
+Log: /home/livings/zen/ai-healer/logs/heal-20260919-104425.json
+[2026-09-19T10:49:38.139822] exit=0
+=== Zen Healer Pass === 2026-09-19T10:49:30.636831
+Issues found: 6
+Fixes applied: 2
+  ISSUE: {'type': 'disk', 'detail': {'ok': False, 'usage_pct': 91, 'raw': 'Filesystem                                             Size  Used Avail Use% Mounted on\n/dev/mapper/luks-95b8859e-677e-45c7-9a96-f9c4e836a8b9  468G  423G   45G  91% /'}}
+  ISSUE: {'type': 'process_down', 'process': 'CCMini.exe'}
+  ISSUE: {'type': 'process_down', 'process': 'Steam'}
+  ISSUE: {'type': 'process_down', 'process': 'waydroid'}
+  ISSUE: {'type': 'process_down', 'process': 'kdeinit5'}
+  ISSUE: {'type': 'waydroid_down', 'detail': {'running': False, 'raw': 'UNKNOWN'}}
+  FIX: {'action': 'pacman -Sc', 'rc': 0, 'output': 'Packages to keep:\n  All locally installed packages\n\nCache directory: /var/cache/pacman/pkg/\n:: Do you want to remove all other packages from cache? [Y/n] \nremoving old packages from cache...\n\nDatabase'}
+  FIX: {'action': 'journal vacuum', 'rc': 0, 'output': 'Vacuuming done, freed 0B of archived journals from /run/log/journal.\nVacuuming done, freed 0B of archived journals from /var/log/journal.\nVacuuming done, freed 0B of archived journals from /var/log/jo'}
+Log: /home/livings/zen/ai-healer/logs/heal-20260919-104930.json
+[2026-09-19T10:54:40.669696] exit=0
+=== Zen Healer Pass === 2026-09-19T10:54:33.179993
+Issues found: 6
+Fixes applied: 2
+  ISSUE: {'type': 'disk', 'detail': {'ok': False, 'usage_pct': 91, 'raw': 'Filesystem                                             Size  Used Avail Use% Mounted on\n/dev/mapper/luks-95b8859e-677e-45c7-9a96-f9c4e836a8b9  468G  423G   45G  91% /'}}
+  ISSUE: {'type': 'process_down', 'process': 'CCMini.exe'}
+  ISSUE: {'type': 'process_down', 'process': 'Steam'}
+  ISSUE: {'type': 'process_down', 'process': 'waydroid'}
+  ISSUE: {'type': 'process_down', 'process': 'kdeinit5'}
+  ISSUE: {'type': 'waydroid_down', 'detail': {'running': False, 'raw': 'UNKNOWN'}}
+  FIX: {'action': 'pacman -Sc', 'rc': 0, 'output': 'Packages to keep:\n  All locally installed packages\n\nCache directory: /var/cache/pacman/pkg/\n:: Do you want to remove all other packages from cache? [Y/n] \nremoving old packages from cache...\n\nDatabase'}
+  FIX: {'action': 'journal vacuum', 'rc': 0, 'output': 'Vacuuming done, freed 0B of archived journals from /var/log/journal.\nVacuuming done, freed 0B of archived journals from /run/log/journal.\nVacuuming done, freed 0B of archived journals from /var/log/jo'}
+Log: /home/livings/zen/ai-healer/logs/heal-20260919-105433.json
+[2026-09-19T10:59:42.817181] exit=0
+=== Zen Healer Pass === 2026-09-19T10:59:35.692286
+Issues found: 6
+Fixes applied: 2
+  ISSUE: {'type': 'disk', 'detail': {'ok': False, 'usage_pct': 91, 'raw': 'Filesystem                                             Size  Used Avail Use% Mounted on\n/dev/mapper/luks-95b8859e-677e-45c7-9a96-f9c4e836a8b9  468G  423G   45G  91% /'}}
+  ISSUE: {'type': 'process_down', 'process': 'CCMini.exe'}
+  ISSUE: {'type': 'process_down', 'process': 'Steam'}
+  ISSUE: {'type': 'process_down', 'process': 'waydroid'}
+  ISSUE: {'type': 'process_down', 'process': 'kdeinit5'}
+  ISSUE: {'type': 'waydroid_down', 'detail': {'running': False, 'raw': 'UNKNOWN'}}
+  FIX: {'action': 'pacman -Sc', 'rc': 0, 'output': 'Packages to keep:\n  All locally installed packages\n\nCache directory: /var/cache/pacman/pkg/\n:: Do you want to remove all other packages from cache? [Y/n] \nremoving old packages from cache...\n\nDatabase'}
+  FIX: {'action': 'journal vacuum', 'rc': 0, 'output': 'Vacuuming done, freed 0B of archived journals from /run/log/journal.\nVacuuming done, freed 0B of archived journals from /var/log/journal/2eb5669803624f8bbd50742b5fdc75d0.\nVacuuming done, freed 0B of a'}
+Log: /home/livings/zen/ai-healer/logs/heal-20260919-105935.json
+[2026-09-19T11:04:45.518997] exit=0
+=== Zen Healer Pass === 2026-09-19T11:04:37.990130
+Issues found: 6
+Fixes applied: 2
+  ISSUE: {'type': 'disk', 'detail': {'ok': False, 'usage_pct': 91, 'raw': 'Filesystem                                             Size  Used Avail Use% Mounted on\n/dev/mapper/luks-95b8859e-677e-45c7-9a96-f9c4e836a8b9  468G  423G   45G  91% /'}}
+  ISSUE: {'type': 'process_down', 'process': 'CCMini.exe'}
+  ISSUE: {'type': 'process_down', 'process': 'Steam'}
+  ISSUE: {'type': 'process_down', 'process': 'waydroid'}
+  ISSUE: {'type': 'process_down', 'process': 'kdeinit5'}
+  ISSUE: {'type': 'waydroid_down', 'detail': {'running': False, 'raw': 'UNKNOWN'}}
+  FIX: {'action': 'pacman -Sc', 'rc': 0, 'output': 'Packages to keep:\n  All locally installed packages\n\nCache directory: /var/cache/pacman/pkg/\n:: Do you want to remove all other packages from cache? [Y/n] \nremoving old packages from cache...\n\nDatabase'}
+  FIX: {'action': 'journal vacuum', 'rc': 0, 'output': 'Vacuuming done, freed 0B of archived journals from /run/log/journal.\nVacuuming done, freed 0B of archived journals from /var/log/journal/2eb5669803624f8bbd50742b5fdc75d0.\nVacuuming done, freed 0B of a'}
+Log: /home/livings/zen/ai-healer/logs/heal-20260919-110437.json
+[2026-09-19T11:09:45.522575] exit=0
+=== Zen Healer Pass === 2026-09-19T11:09:37.992359
+Issues found: 6
+Fixes applied: 2
+  ISSUE: {'type': 'disk', 'detail': {'ok': False, 'usage_pct': 91, 'raw': 'Filesystem                                             Size  Used Avail Use% Mounted on\n/dev/mapper/luks-95b8859e-677e-45c7-9a96-f9c4e836a8b9  468G  423G   45G  91% /'}}
+  ISSUE: {'type': 'process_down', 'process': 'CCMini.exe'}
+  ISSUE: {'type': 'process_down', 'process': 'Steam'}
+  ISSUE: {'type': 'process_down', 'process': 'waydroid'}
+  ISSUE: {'type': 'process_down', 'process': 'kdeinit5'}
+  ISSUE: {'type': 'waydroid_down', 'detail': {'running': False, 'raw': 'UNKNOWN'}}
+  FIX: {'action': 'pacman -Sc', 'rc': 0, 'output': 'Packages to keep:\n  All locally installed packages\n\nCache directory: /var/cache/pacman/pkg/\n:: Do you want to remove all other packages from cache? [Y/n] \nremoving old packages from cache...\n\nDatabase'}
+  FIX: {'action': 'journal vacuum', 'rc': 0, 'output': 'Vacuuming done, freed 0B of archived journals from /var/log/journal.\nVacuuming done, freed 0B of archived journals from /run/log/journal.\nVacuuming done, freed 0B of archived journals from /var/log/jo'}
+Log: /home/livings/zen/ai-healer/logs/heal-20260919-110937.json
+[2026-09-19T11:14:46.621987] exit=0
+=== Zen Healer Pass === 2026-09-19T11:14:38.889391
+Issues found: 6
+Fixes applied: 2
+  ISSUE: {'type': 'disk', 'detail': {'ok': False, 'usage_pct': 91, 'raw': 'Filesystem                                             Size  Used Avail Use% Mounted on\n/dev/mapper/luks-95b8859e-677e-45c7-9a96-f9c4e836a8b9  468G  423G   45G  91% /'}}
+  ISSUE: {'type': 'process_down', 'process': 'CCMini.exe'}
+  ISSUE: {'type': 'process_down', 'process': 'Steam'}
+  ISSUE: {'type': 'process_down', 'process': 'waydroid'}
+  ISSUE: {'type': 'process_down', 'process': 'kdeinit5'}
+  ISSUE: {'type': 'waydroid_down', 'detail': {'running': False, 'raw': 'UNKNOWN'}}
+  FIX: {'action': 'pacman -Sc', 'rc': 0, 'output': 'Packages to keep:\n  All locally installed packages\n\nCache directory: /var/cache/pacman/pkg/\n:: Do you want to remove all other packages from cache? [Y/n] \nremoving old packages from cache...\n\nDatabase'}
+  FIX: {'action': 'journal vacuum', 'rc': 0, 'output': 'Vacuuming done, freed 0B of archived journals from /var/log/journal.\nVacuuming done, freed 0B of archived journals from /var/log/journal/2eb5669803624f8bbd50742b5fdc75d0.\nVacuuming done, freed 0B of a'}
+Log: /home/livings/zen/ai-healer/logs/heal-20260919-111438.json
+[2026-09-19T11:19:49.404475] exit=0
+=== Zen Healer Pass === 2026-09-19T11:19:41.868144
+Issues found: 6
+Fixes applied: 2
+  ISSUE: {'type': 'disk', 'detail': {'ok': False, 'usage_pct': 91, 'raw': 'Filesystem                                             Size  Used Avail Use% Mounted on\n/dev/mapper/luks-95b8859e-677e-45c7-9a96-f9c4e836a8b9  468G  423G   45G  91% /'}}
+  ISSUE: {'type': 'process_down', 'process': 'CCMini.exe'}
+  ISSUE: {'type': 'process_down', 'process': 'Steam'}
+  ISSUE: {'type': 'process_down', 'process': 'waydroid'}
+  ISSUE: {'type': 'process_down', 'process': 'kdeinit5'}
+  ISSUE: {'type': 'waydroid_down', 'detail': {'running': False, 'raw': 'UNKNOWN'}}
+  FIX: {'action': 'pacman -Sc', 'rc': 0, 'output': 'Packages to keep:\n  All locally installed packages\n\nCache directory: /var/cache/pacman/pkg/\n:: Do you want to remove all other packages from cache? [Y/n] \nremoving old packages from cache...\n\nDatabase'}
+  FIX: {'action': 'journal vacuum', 'rc': 0, 'output': 'Vacuuming done, freed 0B of archived journals from /var/log/journal/2eb5669803624f8bbd50742b5fdc75d0.\nVacuuming done, freed 0B of archived journals from /var/log/journal.\nVacuuming done, freed 0B of a'}
+Log: /home/livings/zen/ai-healer/logs/heal-20260919-111941.json
+[2026-09-19T11:24:49.927851] exit=0
+=== Zen Healer Pass === 2026-09-19T11:24:42.533944
+Issues found: 6
+Fixes applied: 2
+  ISSUE: {'type': 'disk', 'detail': {'ok': False, 'usage_pct': 91, 'raw': 'Filesystem                                             Size  Used Avail Use% Mounted on\n/dev/mapper/luks-95b8859e-677e-45c7-9a96-f9c4e836a8b9  468G  423G   45G  91% /'}}
+  ISSUE: {'type': 'process_down', 'process': 'CCMini.exe'}
+  ISSUE: {'type': 'process_down', 'process': 'Steam'}
+  ISSUE: {'type': 'process_down', 'process': 'waydroid'}
+  ISSUE: {'type': 'process_down', 'process': 'kdeinit5'}
+  ISSUE: {'type': 'waydroid_down', 'detail': {'running': False, 'raw': 'UNKNOWN'}}
+  FIX: {'action': 'pacman -Sc', 'rc': 0, 'output': 'Packages to keep:\n  All locally installed packages\n\nCache directory: /var/cache/pacman/pkg/\n:: Do you want to remove all other packages from cache? [Y/n] \nremoving old packages from cache...\n\nDatabase'}
+  FIX: {'action': 'journal vacuum', 'rc': 0, 'output': 'Vacuuming done, freed 0B of archived journals from /run/log/journal.\nVacuuming done, freed 0B of archived journals from /var/log/journal/2eb5669803624f8bbd50742b5fdc75d0.\nVacuuming done, freed 0B of a'}
+Log: /home/livings/zen/ai-healer/logs/heal-20260919-112442.json
+[2026-09-19T11:29:52.625709] exit=0
+=== Zen Healer Pass === 2026-09-19T11:29:45.213515
+Issues found: 6
+Fixes applied: 2
+  ISSUE: {'type': 'disk', 'detail': {'ok': False, 'usage_pct': 91, 'raw': 'Filesystem                                             Size  Used Avail Use% Mounted on\n/dev/mapper/luks-95b8859e-677e-45c7-9a96-f9c4e836a8b9  468G  423G   45G  91% /'}}
+  ISSUE: {'type': 'process_down', 'process': 'CCMini.exe'}
+  ISSUE: {'type': 'process_down', 'process': 'Steam'}
+  ISSUE: {'type': 'process_down', 'process': 'waydroid'}
+  ISSUE: {'type': 'process_down', 'process': 'kdeinit5'}
+  ISSUE: {'type': 'waydroid_down', 'detail': {'running': False, 'raw': 'UNKNOWN'}}
+  FIX: {'action': 'pacman -Sc', 'rc': 0, 'output': 'Packages to keep:\n  All locally installed packages\n\nCache directory: /var/cache/pacman/pkg/\n:: Do you want to remove all other packages from cache? [Y/n] \nremoving old packages from cache...\n\nDatabase'}
+  FIX: {'action': 'journal vacuum', 'rc': 0, 'output': 'Vacuuming done, freed 0B of archived journals from /run/log/journal.\nVacuuming done, freed 0B of archived journals from /var/log/journal.\nVacuuming done, freed 0B of archived journals from /var/log/jo'}
+Log: /home/livings/zen/ai-healer/logs/heal-20260919-112945.json
+[2026-09-19T11:35:00.049692] exit=0
+=== Zen Healer Pass === 2026-09-19T11:34:52.891255
+Issues found: 6
+Fixes applied: 2
+  ISSUE: {'type': 'disk', 'detail': {'ok': False, 'usage_pct': 91, 'raw': 'Filesystem                                             Size  Used Avail Use% Mounted on\n/dev/mapper/luks-95b8859e-677e-45c7-9a96-f9c4e836a8b9  468G  423G   45G  91% /'}}
+  ISSUE: {'type': 'process_down', 'process': 'CCMini.exe'}
+  ISSUE: {'type': 'process_down', 'process': 'Steam'}
+  ISSUE: {'type': 'process_down', 'process': 'waydroid'}
+  ISSUE: {'type': 'process_down', 'process': 'kdeinit5'}
+  ISSUE: {'type': 'waydroid_down', 'detail': {'running': False, 'raw': 'UNKNOWN'}}
+  FIX: {'action': 'pacman -Sc', 'rc': 0, 'output': 'Packages to keep:\n  All locally installed packages\n\nCache directory: /var/cache/pacman/pkg/\n:: Do you want to remove all other packages from cache? [Y/n] \nremoving old packages from cache...\n\nDatabase'}
+  FIX: {'action': 'journal vacuum', 'rc': 0, 'output': 'Vacuuming done, freed 0B of archived journals from /run/log/journal.\nVacuuming done, freed 0B of archived journals from /var/log/journal.\nVacuuming done, freed 0B of archived journals from /var/log/jo'}
+Log: /home/livings/zen/ai-healer/logs/heal-20260919-113452.json
+[2026-09-19T11:40:01.099821] exit=0
+=== Zen Healer Pass === 2026-09-19T11:39:54.103460
+Issues found: 6
+Fixes applied: 2
+  ISSUE: {'type': 'disk', 'detail': {'ok': False, 'usage_pct': 91, 'raw': 'Filesystem                                             Size  Used Avail Use% Mounted on\n/dev/mapper/luks-95b8859e-677e-45c7-9a96-f9c4e836a8b9  468G  423G   45G  91% /'}}
+  ISSUE: {'type': 'process_down', 'process': 'CCMini.exe'}
+  ISSUE: {'type': 'process_down', 'process': 'Steam'}
+  ISSUE: {'type': 'process_down', 'process': 'waydroid'}
+  ISSUE: {'type': 'process_down', 'process': 'kdeinit5'}
+  ISSUE: {'type': 'waydroid_down', 'detail': {'running': False, 'raw': 'UNKNOWN'}}
+  FIX: {'action': 'pacman -Sc', 'rc': 0, 'output': 'Packages to keep:\n  All locally installed packages\n\nCache directory: /var/cache/pacman/pkg/\n:: Do you want to remove all other packages from cache? [Y/n] \nremoving old packages from cache...\n\nDatabase'}
+  FIX: {'action': 'journal vacuum', 'rc': 0, 'output': 'Vacuuming done, freed 0B of archived journals from /var/log/journal/2eb5669803624f8bbd50742b5fdc75d0.\nVacuuming done, freed 0B of archived journals from /var/log/journal.\nVacuuming done, freed 0B of a'}
+Log: /home/livings/zen/ai-healer/logs/heal-20260919-113954.json
+[2026-09-19T11:45:03.388047] exit=0
+=== Zen Healer Pass === 2026-09-19T11:44:55.667462
+Issues found: 6
+Fixes applied: 2
+  ISSUE: {'type': 'disk', 'detail': {'ok': False, 'usage_pct': 91, 'raw': 'Filesystem                                             Size  Used Avail Use% Mounted on\n/dev/mapper/luks-95b8859e-677e-45c7-9a96-f9c4e836a8b9  468G  423G   45G  91% /'}}
+  ISSUE: {'type': 'process_down', 'process': 'CCMini.exe'}
+  ISSUE: {'type': 'process_down', 'process': 'Steam'}
+  ISSUE: {'type': 'process_down', 'process': 'waydroid'}
+  ISSUE: {'type': 'process_down', 'process': 'kdeinit5'}
+  ISSUE: {'type': 'waydroid_down', 'detail': {'running': False, 'raw': 'UNKNOWN'}}
+  FIX: {'action': 'pacman -Sc', 'rc': 0, 'output': 'Packages to keep:\n  All locally installed packages\n\nCache directory: /var/cache/pacman/pkg/\n:: Do you want to remove all other packages from cache? [Y/n] \nremoving old packages from cache...\n\nDatabase'}
+  FIX: {'action': 'journal vacuum', 'rc': 0, 'output': 'Vacuuming done, freed 0B of archived journals from /var/log/journal.\nVacuuming done, freed 0B of archived journals from /run/log/journal.\nVacuuming done, freed 0B of archived journals from /var/log/jo'}
+Log: /home/livings/zen/ai-healer/logs/heal-20260919-114455.json
+[2026-09-19T11:50:07.827274] exit=0
+=== Zen Healer Pass === 2026-09-19T11:50:00.386607
+Issues found: 6
+Fixes applied: 2
+  ISSUE: {'type': 'disk', 'detail': {'ok': False, 'usage_pct': 91, 'raw': 'Filesystem                                             Size  Used Avail Use% Mounted on\n/dev/mapper/luks-95b8859e-677e-45c7-9a96-f9c4e836a8b9  468G  423G   45G  91% /'}}
+  ISSUE: {'type': 'process_down', 'process': 'CCMini.exe'}
+  ISSUE: {'type': 'process_down', 'process': 'Steam'}
+  ISSUE: {'type': 'process_down', 'process': 'waydroid'}
+  ISSUE: {'type': 'process_down', 'process': 'kdeinit5'}
+  ISSUE: {'type': 'waydroid_down', 'detail': {'running': False, 'raw': 'UNKNOWN'}}
+  FIX: {'action': 'pacman -Sc', 'rc': 0, 'output': 'Packages to keep:\n  All locally installed packages\n\nCache directory: /var/cache/pacman/pkg/\n:: Do you want to remove all other packages from cache? [Y/n] \nremoving old packages from cache...\n\nDatabase'}
+  FIX: {'action': 'journal vacuum', 'rc': 0, 'output': 'Vacuuming done, freed 0B of archived journals from /var/log/journal.\nVacuuming done, freed 0B of archived journals from /run/log/journal.\nVacuuming done, freed 0B of archived journals from /var/log/jo'}
+Log: /home/livings/zen/ai-healer/logs/heal-20260919-115000.json
+[2026-09-19T11:55:10.451742] exit=0
+=== Zen Healer Pass === 2026-09-19T11:55:02.916266
+Issues found: 6
+Fixes applied: 2
+  ISSUE: {'type': 'disk', 'detail': {'ok': False, 'usage_pct': 91, 'raw': 'Filesystem                                             Size  Used Avail Use% Mounted on\n/dev/mapper/luks-95b8859e-677e-45c7-9a96-f9c4e836a8b9  468G  423G   45G  91% /'}}
+  ISSUE: {'type': 'process_down', 'process': 'CCMini.exe'}
+  ISSUE: {'type': 'process_down', 'process': 'Steam'}
+  ISSUE: {'type': 'process_down', 'process': 'waydroid'}
+  ISSUE: {'type': 'process_down', 'process': 'kdeinit5'}
+  ISSUE: {'type': 'waydroid_down', 'detail': {'running': False, 'raw': 'UNKNOWN'}}
+  FIX: {'action': 'pacman -Sc', 'rc': 0, 'output': 'Packages to keep:\n  All locally installed packages\n\nCache directory: /var/cache/pacman/pkg/\n:: Do you want to remove all other packages from cache? [Y/n] \nremoving old packages from cache...\n\nDatabase'}
+  FIX: {'action': 'journal vacuum', 'rc': 0, 'output': 'Vacuuming done, freed 0B of archived journals from /var/log/journal/2eb5669803624f8bbd50742b5fdc75d0.\nVacuuming done, freed 0B of archived journals from /var/log/journal.\nVacuuming done, freed 0B of a'}
+Log: /home/livings/zen/ai-healer/logs/heal-20260919-115502.json
+[2026-09-19T12:00:12.088887] exit=0
+=== Zen Healer Pass === 2026-09-19T12:00:05.351829
+Issues found: 6
+Fixes applied: 2
+  ISSUE: {'type': 'disk', 'detail': {'ok': False, 'usage_pct': 91, 'raw': 'Filesystem                                             Size  Used Avail Use% Mounted on\n/dev/mapper/luks-95b8859e-677e-45c7-9a96-f9c4e836a8b9  468G  423G   45G  91% /'}}
+  ISSUE: {'type': 'process_down', 'process': 'CCMini.exe'}
+  ISSUE: {'type': 'process_down', 'process': 'Steam'}
+  ISSUE: {'type': 'process_down', 'process': 'waydroid'}
+  ISSUE: {'type': 'process_down', 'process': 'kdeinit5'}
+  ISSUE: {'type': 'waydroid_down', 'detail': {'running': False, 'raw': 'UNKNOWN'}}
+  FIX: {'action': 'pacman -Sc', 'rc': 0, 'output': 'Packages to keep:\n  All locally installed packages\n\nCache directory: /var/cache/pacman/pkg/\n:: Do you want to remove all other packages from cache? [Y/n] \nremoving old packages from cache...\n\nDatabase'}
+  FIX: {'action': 'journal vacuum', 'rc': 0, 'output': 'Vacuuming done, freed 0B of archived journals from /var/log/journal.\nVacuuming done, freed 0B of archived journals from /run/log/journal.\nVacuuming done, freed 0B of archived journals from /var/log/jo'}
+Log: /home/livings/zen/ai-healer/logs/heal-20260919-120005.json
+[2026-09-19T12:30:14.582486] exit=0
+=== Zen Healer Pass === 2026-09-19T12:30:07.364204
+Issues found: 6
+Fixes applied: 2
+  ISSUE: {'type': 'disk', 'detail': {'ok': False, 'usage_pct': 91, 'raw': 'Filesystem                                             Size  Used Avail Use% Mounted on\n/dev/mapper/luks-95b8859e-677e-45c7-9a96-f9c4e836a8b9  468G  423G   45G  91% /'}}
+  ISSUE: {'type': 'process_down', 'process': 'CCMini.exe'}
+  ISSUE: {'type': 'process_down', 'process': 'Steam'}
+  ISSUE: {'type': 'process_down', 'process': 'waydroid'}
+  ISSUE: {'type': 'process_down', 'process': 'kdeinit5'}
+  ISSUE: {'type': 'waydroid_down', 'detail': {'running': False, 'raw': 'UNKNOWN'}}
+  FIX: {'action': 'pacman -Sc', 'rc': 0, 'output': 'Packages to keep:\n  All locally installed packages\n\nCache directory: /var/cache/pacman/pkg/\n:: Do you want to remove all other packages from cache? [Y/n] \nremoving old packages from cache...\n\nDatabase'}
+  FIX: {'action': 'journal vacuum', 'rc': 0, 'output': 'Vacuuming done, freed 0B of archived journals from /run/log/journal.\nVacuuming done, freed 0B of archived journals from /var/log/journal.\nVacuuming done, freed 0B of archived journals from /var/log/jo'}
+Log: /home/livings/zen/ai-healer/logs/heal-20260919-123007.json
+[2026-09-19T12:35:13.292030] exit=0
+=== Zen Healer Pass === 2026-09-19T12:35:12.186979
+Issues found: 6
+Fixes applied: 2
+  ISSUE: {'type': 'disk', 'detail': {'ok': False, 'usage_pct': 91, 'raw': 'Filesystem                                             Size  Used Avail Use% Mounted on\n/dev/mapper/luks-95b8859e-677e-45c7-9a96-f9c4e836a8b9  468G  423G   44G  91% /'}}
+  ISSUE: {'type': 'process_down', 'process': 'CCMini.exe'}
+  ISSUE: {'type': 'process_down', 'process': 'Steam'}
+  ISSUE: {'type': 'process_down', 'process': 'waydroid'}
+  ISSUE: {'type': 'process_down', 'process': 'kdeinit5'}
+  ISSUE: {'type': 'waydroid_down', 'detail': {'running': False, 'raw': 'UNKNOWN'}}
+  FIX: {'action': 'pacman -Sc', 'rc': 1, 'output': "error: failed to init transaction (unable to lock database)\nerror: could not lock database: File exists\n  if you're sure a package manager is not already\n  running, you can remove /var/lib/pacman/db.l"}
+  FIX: {'action': 'journal vacuum', 'rc': 0, 'output': 'Vacuuming done, freed 0B of archived journals from /run/log/journal.\nVacuuming done, freed 0B of archived journals from /var/log/journal.\nVacuuming done, freed 0B of archived journals from /var/log/jo'}
+Log: /home/livings/zen/ai-healer/logs/heal-20260919-123512.json
+[2026-09-19T12:40:22.234092] exit=0
+=== Zen Healer Pass === 2026-09-19T12:40:13.638467
+Issues found: 6
+Fixes applied: 2
+  ISSUE: {'type': 'disk', 'detail': {'ok': False, 'usage_pct': 91, 'raw': 'Filesystem                                             Size  Used Avail Use% Mounted on\n/dev/mapper/luks-95b8859e-677e-45c7-9a96-f9c4e836a8b9  468G  425G   43G  91% /'}}
+  ISSUE: {'type': 'process_down', 'process': 'CCMini.exe'}
+  ISSUE: {'type': 'process_down', 'process': 'Steam'}
+  ISSUE: {'type': 'process_down', 'process': 'waydroid'}
+  ISSUE: {'type': 'process_down', 'process': 'kdeinit5'}
+  ISSUE: {'type': 'waydroid_down', 'detail': {'running': False, 'raw': 'UNKNOWN'}}
+  FIX: {'action': 'pacman -Sc', 'rc': 0, 'output': 'Packages to keep:\n  All locally installed packages\n\nCache directory: /var/cache/pacman/pkg/\n:: Do you want to remove all other packages from cache? [Y/n] \nremoving old packages from cache...\n\nDatabase'}
+  FIX: {'action': 'journal vacuum', 'rc': 0, 'output': 'Vacuuming done, freed 0B of archived journals from /var/log/journal/2eb5669803624f8bbd50742b5fdc75d0.\nVacuuming done, freed 0B of archived journals from /run/log/journal.\nVacuuming done, freed 0B of a'}
+Log: /home/livings/zen/ai-healer/logs/heal-20260919-124013.json
+[2026-09-19T12:45:21.892102] exit=0
+=== Zen Healer Pass === 2026-09-19T12:45:13.858951
+Issues found: 6
+Fixes applied: 2
+  ISSUE: {'type': 'disk', 'detail': {'ok': False, 'usage_pct': 91, 'raw': 'Filesystem                                             Size  Used Avail Use% Mounted on\n/dev/mapper/luks-95b8859e-677e-45c7-9a96-f9c4e836a8b9  468G  425G   43G  91% /'}}
+  ISSUE: {'type': 'process_down', 'process': 'CCMini.exe'}
+  ISSUE: {'type': 'process_down', 'process': 'Steam'}
+  ISSUE: {'type': 'process_down', 'process': 'waydroid'}
+  ISSUE: {'type': 'process_down', 'process': 'kdeinit5'}
+  ISSUE: {'type': 'waydroid_down', 'detail': {'running': False, 'raw': 'UNKNOWN'}}
+  FIX: {'action': 'pacman -Sc', 'rc': 0, 'output': 'Packages to keep:\n  All locally installed packages\n\nCache directory: /var/cache/pacman/pkg/\n:: Do you want to remove all other packages from cache? [Y/n] \nremoving old packages from cache...\n\nDatabase'}
+  FIX: {'action': 'journal vacuum', 'rc': 0, 'output': 'Vacuuming done, freed 0B of archived journals from /var/log/journal/2eb5669803624f8bbd50742b5fdc75d0.\nVacuuming done, freed 0B of archived journals from /var/log/journal.\nVacuuming done, freed 0B of a'}
+Log: /home/livings/zen/ai-healer/logs/heal-20260919-124513.json
+[2026-09-19T12:50:24.541077] exit=0
+=== Zen Healer Pass === 2026-09-19T12:50:17.002046
+Issues found: 6
+Fixes applied: 2
+  ISSUE: {'type': 'disk', 'detail': {'ok': False, 'usage_pct': 91, 'raw': 'Filesystem                                             Size  Used Avail Use% Mounted on\n/dev/mapper/luks-95b8859e-677e-45c7-9a96-f9c4e836a8b9  468G  425G   43G  91% /'}}
+  ISSUE: {'type': 'process_down', 'process': 'CCMini.exe'}
+  ISSUE: {'type': 'process_down', 'process': 'Steam'}
+  ISSUE: {'type': 'process_down', 'process': 'waydroid'}
+  ISSUE: {'type': 'process_down', 'process': 'kdeinit5'}
+  ISSUE: {'type': 'waydroid_down', 'detail': {'running': False, 'raw': 'UNKNOWN'}}
+  FIX: {'action': 'pacman -Sc', 'rc': 0, 'output': 'Packages to keep:\n  All locally installed packages\n\nCache directory: /var/cache/pacman/pkg/\n:: Do you want to remove all other packages from cache? [Y/n] \nremoving old packages from cache...\n\nDatabase'}
+  FIX: {'action': 'journal vacuum', 'rc': 0, 'output': 'Vacuuming done, freed 0B of archived journals from /run/log/journal.\nVacuuming done, freed 0B of archived journals from /var/log/journal.\nVacuuming done, freed 0B of archived journals from /var/log/jo'}
+Log: /home/livings/zen/ai-healer/logs/heal-20260919-125017.json
+[2026-09-19T12:55:23.329809] exit=0
+=== Zen Healer Pass === 2026-09-19T12:55:17.053238
+Issues found: 5
+Fixes applied: 2
+  ISSUE: {'type': 'disk', 'detail': {'ok': False, 'usage_pct': 92, 'raw': 'Filesystem                                             Size  Used Avail Use% Mounted on\n/dev/mapper/luks-95b8859e-677e-45c7-9a96-f9c4e836a8b9  468G  425G   42G  92% /'}}
+  ISSUE: {'type': 'process_down', 'process': 'CCMini.exe'}
+  ISSUE: {'type': 'process_down', 'process': 'waydroid'}
+  ISSUE: {'type': 'process_down', 'process': 'kdeinit5'}
+  ISSUE: {'type': 'waydroid_down', 'detail': {'running': False, 'raw': 'UNKNOWN'}}
+  FIX: {'action': 'pacman -Sc', 'rc': 0, 'output': 'Packages to keep:\n  All locally installed packages\n\nCache directory: /var/cache/pacman/pkg/\n:: Do you want to remove all other packages from cache? [Y/n] \nremoving old packages from cache...\n\nDatabase'}
+  FIX: {'action': 'journal vacuum', 'rc': 0, 'output': 'Vacuuming done, freed 0B of archived journals from /var/log/journal/2eb5669803624f8bbd50742b5fdc75d0.\nVacuuming done, freed 0B of archived journals from /run/log/journal.\nVacuuming done, freed 0B of a'}
+Log: /home/livings/zen/ai-healer/logs/heal-20260919-125517.json
+[2026-09-19T13:00:23.277620] exit=0
+=== Zen Healer Pass === 2026-09-19T13:00:18.049714
+Issues found: 5
+Fixes applied: 2
+  ISSUE: {'type': 'disk', 'detail': {'ok': False, 'usage_pct': 94, 'raw': 'Filesystem                                             Size  Used Avail Use% Mounted on\n/dev/mapper/luks-95b8859e-677e-45c7-9a96-f9c4e836a8b9  468G  438G   29G  94% /'}}
+  ISSUE: {'type': 'process_down', 'process': 'CCMini.exe'}
+  ISSUE: {'type': 'process_down', 'process': 'waydroid'}
+  ISSUE: {'type': 'process_down', 'process': 'kdeinit5'}
+  ISSUE: {'type': 'waydroid_down', 'detail': {'running': False, 'raw': 'UNKNOWN'}}
+  FIX: {'action': 'pacman -Sc', 'rc': 0, 'output': 'Packages to keep:\n  All locally installed packages\n\nCache directory: /var/cache/pacman/pkg/\n:: Do you want to remove all other packages from cache? [Y/n] \nremoving old packages from cache...\n\nDatabase'}
+  FIX: {'action': 'journal vacuum', 'rc': 0, 'output': 'Vacuuming done, freed 0B of archived journals from /var/log/journal/2eb5669803624f8bbd50742b5fdc75d0.\nVacuuming done, freed 0B of archived journals from /run/log/journal.\nVacuuming done, freed 0B of a'}
+Log: /home/livings/zen/ai-healer/logs/heal-20260919-130018.json
+[2026-09-19T13:05:28.359741] exit=0
+=== Zen Healer Pass === 2026-09-19T13:05:20.833487
+Issues found: 5
+Fixes applied: 2
+  ISSUE: {'type': 'disk', 'detail': {'ok': False, 'usage_pct': 97, 'raw': 'Filesystem                                             Size  Used Avail Use% Mounted on\n/dev/mapper/luks-95b8859e-677e-45c7-9a96-f9c4e836a8b9  468G  452G   15G  97% /'}}
+  ISSUE: {'type': 'process_down', 'process': 'CCMini.exe'}
+  ISSUE: {'type': 'process_down', 'process': 'waydroid'}
+  ISSUE: {'type': 'process_down', 'process': 'kdeinit5'}
+  ISSUE: {'type': 'waydroid_down', 'detail': {'running': False, 'raw': 'UNKNOWN'}}
+  FIX: {'action': 'pacman -Sc', 'rc': 0, 'output': 'Packages to keep:\n  All locally installed packages\n\nCache directory: /var/cache/pacman/pkg/\n:: Do you want to remove all other packages from cache? [Y/n] \nremoving old packages from cache...\n\nDatabase'}
+  FIX: {'action': 'journal vacuum', 'rc': 0, 'output': 'Vacuuming done, freed 0B of archived journals from /var/log/journal.\nVacuuming done, freed 0B of archived journals from /run/log/journal.\nVacuuming done, freed 0B of archived journals from /var/log/jo'}
+Log: /home/livings/zen/ai-healer/logs/heal-20260919-130520.json
+[2026-09-19T13:10:34.530502] exit=0
+=== Zen Healer Pass === 2026-09-19T13:10:29.662095
+Issues found: 5
+Fixes applied: 2
+  ISSUE: {'type': 'disk', 'detail': {'ok': False, 'usage_pct': 100, 'raw': 'Filesystem                                             Size  Used Avail Use% Mounted on\n/dev/mapper/luks-95b8859e-677e-45c7-9a96-f9c4e836a8b9  468G  464G  3.3G 100% /'}}
+  ISSUE: {'type': 'process_down', 'process': 'CCMini.exe'}
+  ISSUE: {'type': 'process_down', 'process': 'waydroid'}
+  ISSUE: {'type': 'process_down', 'process': 'kdeinit5'}
+  ISSUE: {'type': 'waydroid_down', 'detail': {'running': False, 'raw': 'UNKNOWN'}}
+  FIX: {'action': 'pacman -Sc', 'rc': 0, 'output': 'Packages to keep:\n  All locally installed packages\n\nCache directory: /var/cache/pacman/pkg/\n:: Do you want to remove all other packages from cache? [Y/n] \nremoving old packages from cache...\n\nDatabase'}
+  FIX: {'action': 'journal vacuum', 'rc': 0, 'output': 'Vacuuming done, freed 0B of archived journals from /var/log/journal/2eb5669803624f8bbd50742b5fdc75d0.\nVacuuming done, freed 0B of archived journals from /run/log/journal.\nVacuuming done, freed 0B of a'}
+Log: /home/livings/zen/ai-healer/logs/heal-20260919-131029.json
+[2026-09-19T13:15:37.123892] exit=0
+=== Zen Healer Pass === 2026-09-19T13:15:32.159377
+Issues found: 5
+Fixes applied: 2
+  ISSUE: {'type': 'disk', 'detail': {'ok': False, 'usage_pct': 100, 'raw': 'Filesystem                                             Size  Used Avail Use% Mounted on\n/dev/mapper/luks-95b8859e-677e-45c7-9a96-f9c4e836a8b9  468G  464G  3.3G 100% /'}}
+  ISSUE: {'type': 'process_down', 'process': 'CCMini.exe'}
+  ISSUE: {'type': 'process_down', 'process': 'waydroid'}
+  ISSUE: {'type': 'process_down', 'process': 'kdeinit5'}
+  ISSUE: {'type': 'waydroid_down', 'detail': {'running': False, 'raw': 'UNKNOWN'}}
+  FIX: {'action': 'pacman -Sc', 'rc': 0, 'output': 'Packages to keep:\n  All locally installed packages\n\nCache directory: /var/cache/pacman/pkg/\n:: Do you want to remove all other packages from cache? [Y/n] \nremoving old packages from cache...\n\nDatabase'}
+  FIX: {'action': 'journal vacuum', 'rc': 0, 'output': 'Vacuuming done, freed 0B of archived journals from /run/log/journal.\nVacuuming done, freed 0B of archived journals from /var/log/journal.\nVacuuming done, freed 0B of archived journals from /var/log/jo'}
+Log: /home/livings/zen/ai-healer/logs/heal-20260919-131532.json
+[2026-09-19T13:20:38.663918] exit=0
+=== Zen Healer Pass === 2026-09-19T13:20:32.593085
+Issues found: 5
+Fixes applied: 2
+  ISSUE: {'type': 'disk', 'detail': {'ok': False, 'usage_pct': 100, 'raw': 'Filesystem                                             Size  Used Avail Use% Mounted on\n/dev/mapper/luks-95b8859e-677e-45c7-9a96-f9c4e836a8b9  468G  464G  3.3G 100% /'}}
+  ISSUE: {'type': 'process_down', 'process': 'CCMini.exe'}
+  ISSUE: {'type': 'process_down', 'process': 'waydroid'}
+  ISSUE: {'type': 'process_down', 'process': 'kdeinit5'}
+  ISSUE: {'type': 'waydroid_down', 'detail': {'running': False, 'raw': 'UNKNOWN'}}
+  FIX: {'action': 'pacman -Sc', 'rc': 0, 'output': 'Packages to keep:\n  All locally installed packages\n\nCache directory: /var/cache/pacman/pkg/\n:: Do you want to remove all other packages from cache? [Y/n] \nremoving old packages from cache...\n\nDatabase'}
+  FIX: {'action': 'journal vacuum', 'rc': 0, 'output': 'Vacuuming done, freed 0B of archived journals from /var/log/journal/2eb5669803624f8bbd50742b5fdc75d0.\nVacuuming done, freed 0B of archived journals from /var/log/journal.\nVacuuming done, freed 0B of a'}
+Log: /home/livings/zen/ai-healer/logs/heal-20260919-132032.json
+[2026-09-19T13:25:44.641273] exit=0
+=== Zen Healer Pass === 2026-09-19T13:25:37.180080
+Issues found: 5
+Fixes applied: 2
+  ISSUE: {'type': 'disk', 'detail': {'ok': False, 'usage_pct': 100, 'raw': 'Filesystem                                             Size  Used Avail Use% Mounted on\n/dev/mapper/luks-95b8859e-677e-45c7-9a96-f9c4e836a8b9  468G  464G  3.3G 100% /'}}
+  ISSUE: {'type': 'process_down', 'process': 'CCMini.exe'}
+  ISSUE: {'type': 'process_down', 'process': 'waydroid'}
+  ISSUE: {'type': 'process_down', 'process': 'kdeinit5'}
+  ISSUE: {'type': 'waydroid_down', 'detail': {'running': False, 'raw': 'UNKNOWN'}}
+  FIX: {'action': 'pacman -Sc', 'rc': 0, 'output': 'Packages to keep:\n  All locally installed packages\n\nCache directory: /var/cache/pacman/pkg/\n:: Do you want to remove all other packages from cache? [Y/n] \nremoving old packages from cache...\n\nDatabase'}
+  FIX: {'action': 'journal vacuum', 'rc': 0, 'output': 'Vacuuming done, freed 0B of archived journals from /run/log/journal.\nVacuuming done, freed 0B of archived journals from /var/log/journal/2eb5669803624f8bbd50742b5fdc75d0.\nVacuuming done, freed 0B of a'}
+Log: /home/livings/zen/ai-healer/logs/heal-20260919-132537.json
+[2026-09-19T13:30:44.342524] exit=0
+=== Zen Healer Pass === 2026-09-19T13:30:39.160924
+Issues found: 5
+Fixes applied: 2
+  ISSUE: {'type': 'disk', 'detail': {'ok': False, 'usage_pct': 100, 'raw': 'Filesystem                                             Size  Used Avail Use% Mounted on\n/dev/mapper/luks-95b8859e-677e-45c7-9a96-f9c4e836a8b9  468G  464G  3.3G 100% /'}}
+  ISSUE: {'type': 'process_down', 'process': 'CCMini.exe'}
+  ISSUE: {'type': 'process_down', 'process': 'waydroid'}
+  ISSUE: {'type': 'process_down', 'process': 'kdeinit5'}
+  ISSUE: {'type': 'waydroid_down', 'detail': {'running': False, 'raw': 'UNKNOWN'}}
+  FIX: {'action': 'pacman -Sc', 'rc': 0, 'output': 'Packages to keep:\n  All locally installed packages\n\nCache directory: /var/cache/pacman/pkg/\n:: Do you want to remove all other packages from cache? [Y/n] \nremoving old packages from cache...\n\nDatabase'}
+  FIX: {'action': 'journal vacuum', 'rc': 0, 'output': 'Vacuuming done, freed 0B of archived journals from /run/log/journal.\nVacuuming done, freed 0B of archived journals from /var/log/journal.\nVacuuming done, freed 0B of archived journals from /var/log/jo'}
+Log: /home/livings/zen/ai-healer/logs/heal-20260919-133039.json

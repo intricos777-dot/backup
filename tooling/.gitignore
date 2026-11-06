@@ -1,0 +1,8 @@
+# Generated/local noise (optional — remove lines if you want these committed)
+# security-traps/canaries/manifest.sha256
+# security-traps/canaries/.canary-stamp
+
+# OS/editor
+.DS_Store
+*.swp
+*~

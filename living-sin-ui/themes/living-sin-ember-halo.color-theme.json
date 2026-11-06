@@ -1,0 +1,180 @@
+{
+  "name": "Living Sin Ember Halo",
+  "type": "dark",
+  "colors": {
+    "foreground": "#E8E4DD",
+    "background": "#0A0A0C",
+    "editor.background": "#0A0A0C",
+    "editor.foreground": "#E8E4DD",
+    "editorCursor.foreground": "#FF3D00",
+    "editor.lineHighlightBackground": "#1A1418",
+    "editor.selectionBackground": "#C8102E55",
+    "editorLineNumber.foreground": "#9AA0A6",
+    "editorLineNumber.activeForeground": "#FF3D00",
+    "editorGutter.background": "#0A0A0C",
+    "activityBar.background": "#1A1418",
+    "activityBar.foreground": "#FF3D00",
+    "activityBarBadge.background": "#C8102E",
+    "activityBarBadge.foreground": "#E8E4DD",
+    "sideBar.background": "#1A1418",
+    "sideBar.foreground": "#E8E4DD",
+    "sideBarSectionHeader.background": "#0A0A0C",
+    "statusBar.background": "#1A1418",
+    "statusBar.foreground": "#E8E4DD",
+    "statusBarItem.hoverBackground": "#FF3D00",
+    "titleBar.activeBackground": "#1A1418",
+    "titleBar.activeForeground": "#E8E4DD",
+    "tab.activeBackground": "#0A0A0C",
+    "tab.activeForeground": "#FF3D00",
+    "tab.inactiveBackground": "#1A1418",
+    "tab.inactiveForeground": "#9AA0A6",
+    "tab.border": "#FF3D00",
+    "editorWidget.background": "#1A1418",
+    "editorWidget.border": "#FF3D00",
+    "input.background": "#1A1418",
+    "input.foreground": "#E8E4DD",
+    "input.border": "#FF3D00",
+    "focusBorder": "#FF3D00",
+    "button.background": "#C8102E",
+    "button.foreground": "#E8E4DD",
+    "button.hoverBackground": "#C8102E",
+    "badge.background": "#C8102E",
+    "badge.foreground": "#E8E4DD",
+    "panel.background": "#1A1418",
+    "panel.border": "#FF3D00",
+    "terminal.background": "#0A0A0C",
+    "terminal.foreground": "#E8E4DD",
+    "terminalCursor.foreground": "#FF3D00",
+    "terminal.ansiBlack": "#0A0A0C",
+    "terminal.ansiRed": "#C8102E",
+    "terminal.ansiGreen": "#39FF14",
+    "terminal.ansiYellow": "#FFD700",
+    "terminal.ansiBlue": "#FF3D00",
+    "terminal.ansiMagenta": "#C8102E",
+    "terminal.ansiCyan": "#9AA0A6",
+    "terminal.ansiWhite": "#E8E4DD",
+    "terminal.ansiBrightBlack": "#2A242A",
+    "terminal.ansiBrightRed": "#C8102E",
+    "terminal.ansiBrightGreen": "#39FF14",
+    "terminal.ansiBrightYellow": "#FFD700",
+    "terminal.ansiBrightBlue": "#FF3D00",
+    "terminal.ansiBrightMagenta": "#C8102E",
+    "terminal.ansiBrightCyan": "#C8C4BD",
+    "terminal.ansiBrightWhite": "#FFFFFF",
+    "scrollbarSlider.background": "#FF3D0066",
+    "editorOverviewRuler.border": "#FF3D00",
+    "widget.shadow": "#000000"
+  },
+  "tokenColors": [
+    {
+      "settings": {
+        "foreground": "#E8E4DD",
+        "background": "#0A0A0C"
+      }
+    },
+    {
+      "scope": [
+        "comment",
+        "punctuation.definition.comment"
+      ],
+      "settings": {
+        "foreground": "#5A5560",
+        "fontStyle": "italic"
+      }
+    },
+    {
+      "scope": [
+        "keyword",
+        "storage.type",
+        "storage.modifier"
+      ],
+      "settings": {
+        "foreground": "#FF3D00"
+      }
+    },
+    {
+      "scope": [
+        "string",
+        "string.quoted",
+        "constant.other.symbol"
+      ],
+      "settings": {
+        "foreground": "#C8102E"
+      }
+    },
+    {
+      "scope": [
+        "constant.numeric",
+        "constant.language"
+      ],
+      "settings": {
+        "foreground": "#FFD700"
+      }
+    },
+    {
+      "scope": [
+        "entity.name.function",
+        "support.function",
+        "meta.function-call"
+      ],
+      "settings": {
+        "foreground": "#E8E4DD"
+      }
+    },
+    {
+      "scope": [
+        "entity.name.type",
+        "entity.name.class",
+        "support.type",
+        "support.class"
+      ],
+      "settings": {
+        "foreground": "#C8102E"
+      }
+    },
+    {
+      "scope": [
+        "variable",
+        "meta.definition.variable"
+      ],
+      "settings": {
+        "foreground": "#9AA0A6"
+      }
+    },
+    {
+      "scope": [
+        "variable.parameter"
+      ],
+      "settings": {
+        "foreground": "#FF3D00"
+      }
+    },
+    {
+      "scope": [
+        "entity.name.tag",
+        "punctuation.definition.tag"
+      ],
+      "settings": {
+        "foreground": "#FF3D00"
+      }
+    },
+    {
+      "scope": [
+        "invalid",
+        "invalid.illegal"
+      ],
+      "settings": {
+        "foreground": "#C8102E"
+      }
+    },
+    {
+      "scope": [
+        "markup.heading"
+      ],
+      "settings": {
+        "foreground": "#FF3D00",
+        "fontStyle": "bold"
+      }
+    }
+  ]
+}

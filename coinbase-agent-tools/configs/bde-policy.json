@@ -1,0 +1,10 @@
+{
+  "project": "service",
+  "roles": {
+    "viewer": ["read"],
+    "operator": ["read", "run", "logs.read"],
+    "admin": ["*"]
+  },
+  "default_role": "viewer",
+  "audit_log": "logs/bde-audit.log"
+}

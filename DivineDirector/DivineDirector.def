@@ -1,0 +1,4 @@
+LIBRARY "DivineDirector"
+EXPORTS
+    OBSEPlugin_Query @1
+    OBSEPlugin_Load @2

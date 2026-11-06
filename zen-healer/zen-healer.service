@@ -1,0 +1,20 @@
+[Unit]
+Description=Zen Healer — autonomous self-healing daemon v1
+After=network.target multi-user.target
+Wants=network.target
+
+[Service]
+Type=simple
+# This account does not exist on this host. The old value was `sin`, paired with
+# a /home/livings ExecStart, so the unit could never have started here.
+User=livings
+# %h expands to THIS user's home because User= is set above. Without User=,
+# systemd expands %h to /root — which is the same dead-path bug in disguise.
+ExecStart=/usr/bin/python3 %h/Projects/zen-healer/healer.py
+Restart=on-failure
+RestartSec=60
+StandardOutput=journal
+StandardError=journal
+
+[Install]
+WantedBy=multi-user.target

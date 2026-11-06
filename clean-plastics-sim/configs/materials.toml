@@ -1,0 +1,54 @@
+# Watermark: Living_Sin (intricos777-dot) + AI agents (Hermes, Lia, opencode) - collaborative work
+[materials]
+name = "clean_plastics"
+model = "domains.materials.model:simulate"
+
+[experiment]
+method = "monte_carlo"
+trials = 200
+steps = 120
+
+[[variable]]
+name = "base_polymer"
+low = 0.0
+high = 1.0
+
+[[variable]]
+name = "porosity"
+low = 0.1
+high = 0.8
+
+[[variable]]
+name = "membrane_thickness"
+low = 0.1
+high = 1.0
+
+[[variable]]
+name = "channel_density"
+low = 0.1
+high = 1.0
+
+[[variable]]
+name = "trigger_sensitivity"
+low = 0.0
+high = 1.0
+
+[[variable]]
+name = "salinity"
+low = 0.0
+high = 0.6
+
+[[variable]]
+name = "temperature"
+low = 10.0
+high = 40.0
+
+[[variable]]
+name = "uv_exposure"
+low = 0.0
+high = 1.0
+
+[[variable]]
+name = "microbial_presence"
+low = 0.0
+high = 1.0

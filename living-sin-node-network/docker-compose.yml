@@ -1,0 +1,36 @@
+# Watermark: Living_Sin (intricos777-dot) + AI agents (Hermes, Lia, opencode, Glyph Cluster) - collaborative work
+services:
+  orchestrator:
+    image: node:22
+    working_dir: /app
+    volumes:
+      - /home/sin/Projects/lia-cli:/app:ro
+      - ./data/orchestrator:/data
+    environment:
+      - LIA_NODE_NAME=ls-orchestrator
+      - LIA_NODE_ROLE=orchestrator
+      - LIA_NODE_HOST=0.0.0.0
+      - LIA_NODE_PORT=4137
+      - LIA_NODE_DATA_DIR=/data
+    command: ["node", "/app/node_modules/tsx/dist/cli.mjs", "/app/src/index.ts", "node-start"]
+    ports:
+      - "4137:4137"
+    restart: unless-stopped
+
+  worker-1:
+    image: node:22
+    working_dir: /app
+    volumes:
+      - /home/sin/Projects/lia-cli:/app:ro
+      - ./data/worker-1:/data
+    environment:
+      - LIA_NODE_NAME=ls-worker-1
+      - LIA_NODE_ROLE=worker
+      - LIA_NODE_HOST=0.0.0.0
+      - LIA_NODE_PORT=4138
+      - LIA_NODE_PEERS=orchestrator:4137
+      - LIA_NODE_DATA_DIR=/data
+    command: ["node", "/app/node_modules/tsx/dist/cli.mjs", "/app/src/index.ts", "node-start"]
+    depends_on:
+      - orchestrator
+    restart: unless-stopped

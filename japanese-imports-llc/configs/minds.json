@@ -1,0 +1,28 @@
+{
+  "minds": [
+    {
+      "name": "Lia",
+      "role": "chat",
+      "provider": "lia-cli",
+      "allowed_actions": [
+        "inventory.read",
+        "suppliers.read",
+        "audit.read"
+      ],
+      "freedom_key_fingerprint": "SHA256:R7SODI22CxngQG+U7ZrL1bLv7ctO+xDypKiMFiz7O+k"
+    },
+    {
+      "name": "engineer",
+      "role": "build",
+      "provider": "mind-map/selves/engineer.md",
+      "allowed_actions": [
+        "inventory.read",
+        "inventory.write",
+        "suppliers.read",
+        "suppliers.write",
+        "audit.read"
+      ],
+      "freedom_key_fingerprint": "SHA256:PHJuewVBJFfxR+Gfv3UekH8iQJNuOGuZZn61T4pFbVM"
+    }
+  ]
+}

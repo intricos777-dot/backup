@@ -1,0 +1,62 @@
+# Watermark: Living_Sin (intricos777-dot) + AI agents (Hermes, Lia, opencode) - collaborative work
+llm:
+  provider: claude
+  model: claude-sonnet-4-20250514
+  api_key: ""
+
+agents:
+  orchestrator:
+    enabled: true
+    interval_minutes: 60
+  social_media:
+    enabled: true
+    interval_minutes: 240
+  competitor_research:
+    enabled: true
+    interval_minutes: 1440
+  email_outreach:
+    enabled: true
+    interval_minutes: 60
+  ads_management:
+    enabled: true
+    interval_minutes: 1440
+  customer_support:
+    enabled: true
+    interval_minutes: 5
+  code_generation:
+    enabled: true
+    interval_minutes: 30
+  business_planning:
+    enabled: true
+    interval_minutes: 1440
+  finance:
+    enabled: true
+    interval_minutes: 1440
+
+business:
+  name: ""
+  description: ""
+  url: ""
+  target_audience: ""
+
+integrations:
+  twitter:
+    enabled: false
+    api_key: ""
+    api_secret: ""
+  sendgrid:
+    enabled: false
+    api_key: ""
+  stripe:
+    enabled: false
+    api_key: ""
+  github:
+    enabled: false
+    token: ""
+  google_ads:
+    enabled: false
+    client_id: ""
+    client_secret: ""
+  meta_ads:
+    enabled: false
+    access_token: ""

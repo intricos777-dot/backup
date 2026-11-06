@@ -1,0 +1,43 @@
+#!/usr/bin/env bash
+set -euo pipefail
+echo "== living-sin-ui: scanning staged files for secrets =="
+PATTERNS=(
+  'sk-[A-Za-z0-9]{20,}'
+  'xai-[A-Za-z0-9]{20,}'
+  'gsk_[A-Za-z0-9]{20,}'
+  'sk_live_[A-Za-z0-9]+'
+  'sk_test_[A-Za-z0-9]+'
+  'AKIA[0-9A-Z]{16}'
+  'AIza[0-9A-Za-z_-]{35}'
+  '-----BEGIN (RSA|EC|OPENSSH) PRIVATE KEY-----'
+  'Bearer [A-Za-z0-9._-]{16,}'
+  '(password|passwd|secret|token)\s*[=:]\s*["'\''][^"'\'' ]{8,}["'\'']'
+)
+BAD_PATHS=(
+  'A\.I\.\ stuffs' 'mcp\.json' '\.env$' '\.pem$' '\.key$'
+  'id_rsa' 'id_ed25519' 'agent-node-venv' 'opencodeAPI'
+  'GrokAPI' 'xAI\ APi' 'anothergooglestudio'
+)
+fail=0
+while IFS= read -r f; do
+  [ -z "$f" ] && continue
+  content=$(git show ":$f" 2>/dev/null || true)
+  [ -z "$content" ] && continue
+  for p in "${PATTERNS[@]}"; do
+    if printf '%s' "$content" | grep -Pq "$p" 2>/dev/null; then
+      echo "BLOCKED: secret pattern '$p' in: $f"; fail=1
+    fi
+  done
+done < <(git diff --cached --name-only --diff-filter=ACM)
+while IFS= read -r f; do
+  [ -z "$f" ] && continue
+  for bp in "${BAD_PATHS[@]}"; do
+    if printf '%s' "$f" | grep -Pq "$bp" 2>/dev/null; then
+      echo "BLOCKED: sensitive path: $f"; fail=1
+    fi
+  done
+  case "$f" in /home/*|/root/*|~/*) echo "BLOCKED: home path: $f"; fail=1;; esac
+done < <(git diff --cached --name-only --diff-filter=ACM)
+[ "$fail" -ne 0 ] && { echo "== REJECTED: sensitive info. =="; exit 1; }
+echo "== clean. =="
+exit 0

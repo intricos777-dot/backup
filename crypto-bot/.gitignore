@@ -1,0 +1,17 @@
+# Secrets — never commit
+.env
+.env.*
+!.env.example
+start-bot.sh.bak-*
+
+# Runtime / build
+node_modules/
+dist/
+build/
+*.log.faucet-credentials
+node_modules
+.venv
+coinbase-wallets.json
+
+# unit-file backups from the /home/livings -> livings rewrite
+.bak-*

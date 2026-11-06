@@ -1,0 +1,170 @@
+[
+  {
+    "id": 1,
+    "name": "Tokyo Drone Components Co.",
+    "category": "drone_robotics",
+    "country": "Japan",
+    "contact": "sales@example-jp.local",
+    "verified": true,
+    "notes": "Verified JDM manufacturer; prefers LC or escrow."
+  },
+  {
+    "id": 2,
+    "name": "Osaka Chip Exchange",
+    "category": "chip_sets",
+    "country": "Japan",
+    "contact": "orders@example-jp.local",
+    "verified": true,
+    "notes": "Authorized distributor; export documentation available."
+  },
+  {
+    "name": "Hokkaido Air Robotics",
+    "category": "drone_robotics",
+    "country": "Japan",
+    "contact": "info@example-jp.local",
+    "verified": true,
+    "notes": "Prototype vendor.",
+    "id": 3,
+    "created_at": "2026-08-08T07:17:25.593641+00:00"
+  },
+  {
+    "name": "Test Supplier",
+    "category": "drone_robotics",
+    "country": "Japan",
+    "contact": "test@example.local",
+    "verified": false,
+    "notes": "Test",
+    "id": 4,
+    "created_at": "2026-08-08T07:19:54.102753+00:00"
+  },
+  {
+    "name": "Test Supplier",
+    "category": "drone_robotics",
+    "country": "Japan",
+    "contact": "test@example.local",
+    "verified": false,
+    "notes": "Test",
+    "id": 5,
+    "created_at": "2026-08-08T07:20:12.294560+00:00"
+  },
+  {
+    "name": "Verify Supplier",
+    "category": "drone_robotics",
+    "country": "Japan",
+    "contact": "verify@example.local",
+    "verified": true,
+    "notes": "verification test",
+    "id": 6,
+    "created_at": "2026-08-08T07:20:32.858663+00:00"
+  },
+  {
+    "name": "Test Supplier",
+    "category": "drone_robotics",
+    "country": "Japan",
+    "contact": "test@example.local",
+    "verified": false,
+    "notes": "Test",
+    "id": 7,
+    "created_at": "2026-08-08T07:21:09.264688+00:00"
+  },
+  {
+    "name": "Verify Supplier Committed",
+    "category": "drone_robotics",
+    "country": "Japan",
+    "contact": "verify-commit@example.local",
+    "verified": true,
+    "notes": "post-commit verification",
+    "id": 8,
+    "created_at": "2026-08-08T07:21:33.140118+00:00"
+  },
+  {
+    "name": "Test Supplier",
+    "category": "drone_robotics",
+    "country": "Japan",
+    "contact": "test@example.local",
+    "verified": false,
+    "notes": "Test",
+    "id": 9,
+    "created_at": "2026-08-08T07:36:51.575286+00:00"
+  },
+  {
+    "name": "Test Supplier",
+    "category": "drone_robotics",
+    "country": "Japan",
+    "contact": "test@example.local",
+    "verified": false,
+    "notes": "Test",
+    "id": 10,
+    "created_at": "2026-08-08T07:37:05.799003+00:00"
+  },
+  {
+    "name": "Test Supplier",
+    "category": "drone_robotics",
+    "country": "Japan",
+    "contact": "test@example.local",
+    "verified": false,
+    "notes": "Test",
+    "id": 11,
+    "created_at": "2026-08-08T07:37:23.430410+00:00"
+  },
+  {
+    "name": "Test Supplier",
+    "category": "drone_robotics",
+    "country": "Japan",
+    "contact": "test@example.local",
+    "verified": false,
+    "notes": "Test",
+    "id": 12,
+    "created_at": "2026-08-08T08:00:48.594842+00:00"
+  },
+  {
+    "name": "Test Supplier",
+    "category": "drone_robotics",
+    "country": "Japan",
+    "contact": "test@example.local",
+    "verified": false,
+    "notes": "Test",
+    "id": 13,
+    "created_at": "2026-08-08T08:03:12.981057+00:00"
+  },
+  {
+    "name": "Test Supplier",
+    "category": "drone_robotics",
+    "country": "Japan",
+    "contact": "test@example.local",
+    "verified": false,
+    "notes": "Test",
+    "id": 14,
+    "created_at": "2026-08-08T08:10:35.843673+00:00"
+  },
+  {
+    "name": "Test Supplier",
+    "category": "drone_robotics",
+    "country": "Japan",
+    "contact": "test@example.local",
+    "verified": false,
+    "notes": "Test",
+    "id": 15,
+    "created_at": "2026-08-08T08:11:21.508906+00:00"
+  },
+  {
+    "name": "Test Supplier",
+    "category": "drone_robotics",
+    "country": "Japan",
+    "contact": "test@example.local",
+    "verified": false,
+    "notes": "Test",
+    "id": 16,
+    "created_at": "2026-08-08T08:11:56.266133+00:00"
+  },
+  {
+    "name": "Test Supplier",
+    "category": "drone_robotics",
+    "country": "Japan",
+    "contact": "test@example.local",
+    "verified": false,
+    "notes": "Test",
+    "id": 17,
+    "created_at": "2026-08-08T08:12:59.028573+00:00"
+  }
+]

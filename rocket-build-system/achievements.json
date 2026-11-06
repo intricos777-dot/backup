@@ -1,0 +1,102 @@
+[
+  {
+    "timestamp": "2026-08-06T02:50:04.756230+00:00",
+    "category": "fleet",
+    "title": "Fleet excellence",
+    "detail": "5/5 rockets passed ranking",
+    "blueprint": {
+      "name": "Rocket-12",
+      "parts": [
+        {
+          "name": "Merlin 1D",
+          "type": "engine",
+          "mass_kg": 470,
+          "thrust_n": 845000,
+          "cost_musd": 1.0,
+          "reliability": 0.95
+        },
+        {
+          "name": "Aluminum body",
+          "type": "body",
+          "mass_kg": 1200,
+          "thrust_n": 0,
+          "cost_musd": 0.2,
+          "reliability": 0.95
+        },
+        {
+          "name": "Helix tank",
+          "type": "tank",
+          "mass_kg": 300,
+          "thrust_n": 0,
+          "cost_musd": 0.4,
+          "reliability": 0.97
+        },
+        {
+          "name": "Basic avionics",
+          "type": "avionics",
+          "mass_kg": 30,
+          "thrust_n": 0,
+          "cost_musd": 0.3,
+          "reliability": 0.9
+        }
+      ],
+      "total_mass_kg": 2000,
+      "total_thrust_n": 845000,
+      "total_cost_musd": 1.9,
+      "avg_reliability": 0.9425,
+      "twr": 43.07,
+      "score": 73.9,
+      "status": "PASS"
+    }
+  },
+  {
+    "timestamp": "2026-08-06T02:50:06.035161+00:00",
+    "category": "fleet",
+    "title": "Perfect fleet validation",
+    "detail": "All 5 ranked rockets passed",
+    "blueprint": {
+      "name": "Rocket-12",
+      "parts": [
+        {
+          "name": "Merlin 1D",
+          "type": "engine",
+          "mass_kg": 470,
+          "thrust_n": 845000,
+          "cost_musd": 1.0,
+          "reliability": 0.95
+        },
+        {
+          "name": "Aluminum body",
+          "type": "body",
+          "mass_kg": 1200,
+          "thrust_n": 0,
+          "cost_musd": 0.2,
+          "reliability": 0.95
+        },
+        {
+          "name": "Helix tank",
+          "type": "tank",
+          "mass_kg": 300,
+          "thrust_n": 0,
+          "cost_musd": 0.4,
+          "reliability": 0.97
+        },
+        {
+          "name": "Basic avionics",
+          "type": "avionics",
+          "mass_kg": 30,
+          "thrust_n": 0,
+          "cost_musd": 0.3,
+          "reliability": 0.9
+        }
+      ],
+      "total_mass_kg": 2000,
+      "total_thrust_n": 845000,
+      "total_cost_musd": 1.9,
+      "avg_reliability": 0.9425,
+      "twr": 43.07,
+      "score": 73.9,
+      "status": "PASS"
+    }
+  }
+]

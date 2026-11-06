@@ -1,0 +1,7 @@
+<!-- Watermark: Living_Sin (intricos777-dot) + AI agents (Hermes, Lia, opencode) - collaborative work -->
+<Root>
+    <File Name="object_gi_magicpot" Segment="6">
+        <DList Name="gGiMagicJarSmallDL" Offset="0x0580"/>
+        <DList Name="gGiMagicJarLargeDL" Offset="0x0EE0"/>
+    </File>
+</Root>

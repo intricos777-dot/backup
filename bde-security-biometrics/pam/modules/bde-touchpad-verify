@@ -1,0 +1,108 @@
+#!/usr/bin/env python3
+# Watermark: Living_Sin (intricos777-dot) + AI agents (Hermes, Lia, opencode, kilo) - collaborative work
+# Copyright (c) 2026 Living Sin (intricos777-dot) + AI agents (Hermes, Lia, opencode, kilo) - collaborative work
+# Licensed under Living Sin Proprietary License (LSPL-1.0)
+# See LICENSE file for details.
+"""
+BDE Touchpad Behavioural Verification Tool
+Tests live touchpad signature against enrolled profile.
+Usage: bde-touchpad-verify [username] [--threshold 0.85] [--device /dev/input/eventX]
+"""
+import argparse
+import json
+import os
+import struct
+import sys
+from pathlib import Path
+
+STATE_DIR = Path(os.environ.get("BDE_STATE_DIR", "/var/lib/bde-daemon"))
+
+import importlib.util
+
+_TOUCHPAD_PATH = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", "daemon", "bde-touchpad.py"))
+_tp_spec = importlib.util.spec_from_file_location("bde_touchpad", _TOUCHPAD_PATH)
+_tp_mod = importlib.util.module_from_spec(_tp_spec)
+_tp_spec.loader.exec_module(_tp_mod)
+capture_touchpad_signature = _tp_mod.capture_touchpad_signature
+TOUCHPAD_DEV = _tp_mod.TOUCHPAD_DEV
+
+
+def verify(username: str, threshold: float = 0.85, device: str | None = None):
+    if device:
+        os.environ["BDE_TOUCHPAD_DEV"] = device
+
+    print(f"=== BDE Touchpad Verification ===")
+    print(f"User: {username}")
+    print(f"Threshold: {threshold}")
+    print()
+
+    profile_path = STATE_DIR / f"{username}.profile"
+    if not profile_path.exists():
+        print(f"ERROR: No profile found for '{username}'")
+        print(f"  Run: bde-touchpad-enroll {username}")
+        sys.exit(1)
+
+    stored_bytes = profile_path.read_bytes()
+    print(f"Profile loaded ({len(stored_bytes)} bytes)")
+    print("Touch the touchpad...")
+    print()
+
+    try:
+        sig = capture_touchpad_signature(num_samples=1)
+        if not sig:
+            print("ERROR: No touch data captured")
+            sys.exit(1)
+        live_bytes = bytes.fromhex(sig.get("raw_bytes", ""))
+        if not live_bytes:
+            print("ERROR: No signature data captured")
+            sys.exit(1)
+    except Exception as e:
+        print(f"ERROR: {e}")
+        sys.exit(1)
+
+    if len(stored_bytes) != len(live_bytes):
+        print(f"ERROR: Feature mismatch (stored={len(stored_bytes)}, live={len(live_bytes)})")
+        sys.exit(1)
+
+    n = len(stored_bytes) // 8
+    stored_arr = list(struct.unpack(f"{n}d", stored_bytes))
+    live_arr = list(struct.unpack(f"{n}d", live_bytes))
+
+    mean_s = sum(stored_arr) / n
+    mean_l = sum(live_arr) / n
+    cov = sum((s - mean_s) * (l - mean_l) for s, l in zip(stored_arr, live_arr)) / n
+    std_s = (sum((s - mean_s) ** 2 for s in stored_arr) / n) ** 0.5
+    std_l = (sum((l - mean_l) ** 2 for l in live_arr) / n) ** 0.5
+
+    if std_s == 0 or std_l == 0:
+        print("ERROR: Zero variance in features")
+        sys.exit(1)
+
+    corr = cov / (std_s * std_l)
+    granted = corr >= threshold
+
+    print(f"Correlation: {corr:.4f}")
+    print(f"Threshold:   {threshold}")
+    print(f"Result:      {'GRANTED' if granted else 'DENIED'}")
+
+    if granted:
+        print()
+        print("Touchpad signature verified.")
+        sys.exit(0)
+    else:
+        print()
+        print("Touchpad signature does not match.")
+        sys.exit(1)
+
+
+def main():
+    parser = argparse.ArgumentParser(description="BDE Touchpad Verification")
+    parser.add_argument("username", nargs="?", default=os.environ.get("USER", "user"))
+    parser.add_argument("--threshold", type=float, default=0.80)
+    parser.add_argument("--device", default=None, help="Input event device")
+    args = parser.parse_args()
+    verify(args.username, args.threshold, args.device)
+
+
+if __name__ == "__main__":
+    main()

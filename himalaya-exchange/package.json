@@ -1,0 +1,26 @@
+{
+  "name": "himalaya-exchange",
+  "version": "1.0.0",
+  "description": "Self-hosted, fully unlocked Himalaya Exchange clone - no KYC, no rate limits, no restrictions",
+  "type": "module",
+  "scripts": {
+    "start": "tsx src/index.ts",
+    "dev": "tsx watch src/index.ts",
+    "lint": "tsc --noEmit"
+  },
+  "dependencies": {
+    "express": "^5.1.0",
+    "ws": "^8.18.0",
+    "uuid": "^10.0.0",
+    "dotenv": "^16.4.0",
+    "winston": "^3.17.0"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.0",
+    "@types/node": "^22.0.0",
+    "@types/ws": "^8.5.0",
+    "@types/uuid": "^10.0.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.6.0"
+  }
+}

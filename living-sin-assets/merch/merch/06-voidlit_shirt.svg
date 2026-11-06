@@ -1,0 +1,11 @@
+<!-- Watermark: Living_Sin (intricos777-dot) + AI agents (Hermes, Lia, opencode) - collaborative work -->
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="1000" viewBox="0 0 900 1000">
+        <rect width="900" height="1000" fill="#15151a"/>
+        <path d="M270.0,120.0 L378.0,80.0 Q450.0,140.0 522.0,80.0 L630.0,120.0 L738.0,220.0 L666.0,340.0 L612.0,280.0 L612.0,920.0 L288.0,920.0 L288.0,280.0 L234.0,340.0 L162.0,220.0 Z" fill="#050507" stroke="#B026FF" stroke-width="3"/>
+        
+        <circle cx="450" cy="540" r="200" fill="none" stroke="#B026FF" stroke-width="2" opacity="0.3"/>
+        <path d="M450,360 L600,660 L300,660 Z" fill="none" stroke="#B026FF" stroke-width="8"/>
+        <circle cx="450" cy="580" r="70" fill="none" stroke="#3D5AFE" stroke-width="5" opacity="0.8"/>
+        <line x1="450" y1="360" x2="450" y2="660" stroke="#B026FF" stroke-width="2" opacity="0.5"/>
+        <text x="450" y="930.0" fill="#B026FF" font-family="Oswald, sans-serif" font-size="34" font-weight="700" letter-spacing="6" text-anchor="middle">VOIDLIT</text>
+        </svg>

@@ -1,0 +1,37 @@
+{
+  "company": {
+    "name": "Polsia Global Trade",
+    "legal_structure": "LLC (Wyoming/Delaware hybrid)",
+    "founded": "2026",
+    "website": "polsiaglobaltrade.com",
+    "description": "Autonomous AI import/export company sourcing overseas goods for international resale",
+    "ceo": "Trade-Orch",
+    "employees": {
+      "ai_agents": 14,
+      "robotic_agents": 0,
+      "human_oversight": 1
+    }
+  },
+  "operations": {
+    "cycle_hours": 24,
+    "days_per_week": 7,
+    "decision_autonomy_pct": 85,
+    "human_escalation_pct": 2
+  },
+  "currencies": {
+    "default_fiat": "USD",
+    "default_crypto": "USDC",
+    "supported_fiat": ["USD", "EUR", "GBP", "JPY", "AUD", "CAD"],
+    "supported_crypto": ["USDC", "USDT", "ETH", "SOL", "BTC"],
+    "settlement_chain": "ethereum",
+    "liquidity_sources": ["binance", "coinbase"]
+  },
+  "trade": {
+    "primary_source_regions": ["CN", "VN", "IN", "TR", "DE", "JP", "KR"],
+    "primary_market_regions": ["US", "EU", "GB", "AU", "CA", "JP", "SG"],
+    "default_incoterms": "FOB",
+    "customs_clearance_mode": "automated",
+    "preferred_carriers": ["DHL", "FedEx", "UPS", "Maersk", "SF Express"],
+    "warehouse_locations": ["US", "EU", "SG"]
+  }
+}

@@ -1,0 +1,20 @@
+# Bitcoin Cash Node configuration
+# RPC settings
+rpcuser=bch
+rpcpassword=<REDACTED>
+rpcport=8333
+rpcbind=127.0.0.1
+rpcallowip=127.0.0.1
+
+# BCH is the default chain, no network= option needed
+
+# Pruned mode
+prune=10000
+
+# Performance
+dbcache=512
+maxconnections=40
+maxuploadtarget=5000
+
+# Wallet
+walletdir=/home/livings/.bitcoin-cash/wallets

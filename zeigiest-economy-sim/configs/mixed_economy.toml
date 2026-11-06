@@ -1,0 +1,44 @@
+# Watermark: Living_Sin (intricos777-dot) + AI agents (Hermes, Lia, opencode) - collaborative work
+[domain]
+name = "mixed_economy"
+model = "domains.mixed_economy.model:simulate"
+
+[experiment]
+method = "monte_carlo"
+trials = 60
+steps = 120
+
+[[variable]]
+name = "n_households"
+low = 10
+high = 60
+
+[[variable]]
+name = "n_firms"
+low = 5
+high = 30
+
+[[variable]]
+name = "n_miners"
+low = 2
+high = 12
+
+[[variable]]
+name = "n_holders"
+low = 10
+high = 60
+
+[[variable]]
+name = "block_reward"
+low = 3.125
+high = 6.25
+
+[[variable]]
+name = "base_btc_price"
+low = 20000
+high = 80000
+
+[[variable]]
+name = "btc_supply"
+low = 19600000
+high = 20000000

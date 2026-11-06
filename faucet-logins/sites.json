@@ -1,0 +1,585 @@
+{
+  "$comment": "Faucet signup ledger. Statuses: pending | attempted | email_pending | captcha_blocked | success | blocked_skip. No plaintext passwords ever live here \u2014 password variant index maps to the LulzSec@ wheel, actual password lives in the encrypted store (store.enc). 'recon' hash holds live form anatomy verified 2026-09-08 by Playwright/Chromium.",
+  "passwordWheel": [
+    "LulzSec@777",
+    "LulzSec@696",
+    "LulzSec@1121",
+    "LulzSec@1991",
+    "LulzSec@1420"
+  ],
+  "email": "intricos777@gmail.com",
+  "payoutWalletBtc": "33oBrFCtn7SvqULsERymwtwmM8mXSrgcd9",
+  "referrer": "intricos777",
+  "updatedAt": "2026-09-08T20:30:00Z",
+  "sites": [
+    {
+      "id": "cointiply",
+      "name": "Cointiply",
+      "url": "https://cointiply.com",
+      "signupPath": null,
+      "coins": [
+        "BTC",
+        "DOGE",
+        "LTC",
+        "DASH"
+      ],
+      "captchaType": "hcaptcha",
+      "status": "attempted",
+      "variantIndex": 0,
+      "note": "Existing account. Automated login blocked by hCaptcha. Already in crypto-bot store.",
+      "recon": {
+        "verified": "2026-09-08",
+        "registerReachable": false,
+        "loginGated": true,
+        "note": "Landing page only; login at /login, hCaptcha wall confirmed"
+      }
+    },
+    {
+      "id": "firefaucet",
+      "name": "FireFaucet",
+      "url": "https://firefaucet.win",
+      "signupPath": "/register",
+      "coins": [
+        "BTC",
+        "ETH",
+        "DOGE",
+        "LTC",
+        "TRX",
+        "BCH",
+        "DGB",
+        "DASH",
+        "ZEC",
+        "XMR",
+        "BNB",
+        "USDT",
+        "ADA"
+      ],
+      "captchaType": "recaptcha_v3",
+      "status": "captcha_blocked",
+      "variantIndex": 1,
+      "recon": {
+        "verified": "2026-09-08",
+        "formMethod": "POST",
+        "route": "/register/",
+        "fields": [
+          {
+            "sel": "#au-email",
+            "type": "email",
+            "key": "email"
+          },
+          {
+            "sel": "#au-username",
+            "type": "text",
+            "key": "username",
+            "min": 4,
+            "max": 22
+          },
+          {
+            "sel": "#au-password",
+            "type": "password",
+            "key": "password",
+            "min": 4,
+            "max": 64
+          },
+          {
+            "sel": "select#au-country",
+            "type": "select",
+            "key": "country"
+          }
+        ],
+        "termsCheckbox": "#terms-checkbox",
+        "captcha": {
+          "provider": "google",
+          "version": "v3",
+          "siteKey": "6LeKl_ArAAAAALUwFiLDVmXxOa3fkPMtFcsVTabD",
+          "stepUpV2": "6LcLRHMUAAAAAImKcp7V9dcmD3ILWPEBJjlFnnrB",
+          "tokenField": "#recaptcha-v3-token",
+          "note": "v3 auto-token on submit via JS; server may step-up to v2 widget"
+        },
+        "antiBot": {
+          "csrfField": "input[name=csrf_token]",
+          "honeypotsHiddenInputs": true,
+          "note": "Obfuscated JS populates honeypot fields on mousemove; AJAX POST /register/ returns JSON {status: success|step_up|error}"
+        }
+      },
+      "note": "reCAPTCHA v3 step-up wall; needs paid solver or headed manual."
+    },
+    {
+      "id": "faucetpay",
+      "name": "FaucetPay",
+      "url": "https://faucetpay.io",
+      "signupPath": "/signup",
+      "coins": [
+        "BTC",
+        "LTC",
+        "DOGE",
+        "30+"
+      ],
+      "captchaType": "unknown",
+      "status": "blocked_skip",
+      "variantIndex": 2,
+      "note": "Geo-wall: server refused registration (POST /app-api/session/register -> {\"ok\":false,\"message\":\"We are currently not accepting registrations from your country.\"}). Needs allowed-region proxy or operator to attempt from another IP.",
+      "recon": {
+        "verified": "2026-09-08",
+        "formMethod": "POST",
+        "route": "/signup",
+        "fields": [
+          {
+            "sel": "#email",
+            "type": "email",
+            "key": "email"
+          },
+          {
+            "sel": "#username",
+            "type": "text",
+            "key": "username"
+          },
+          {
+            "sel": "#password",
+            "type": "password",
+            "key": "password"
+          }
+        ],
+        "captcha": {
+          "provider": null,
+          "version": null,
+          "note": "No captcha iframe on first load; may appear on submit"
+        },
+        "title": "Create account \u00b7 FaucetPay"
+      }
+    },
+    {
+      "id": "faucetcrypto",
+      "name": "FaucetCrypto",
+      "url": "https://faucetcrypto.com",
+      "signupPath": null,
+      "coins": [
+        "24+ coins"
+      ],
+      "captchaType": "recaptcha",
+      "status": "pending",
+      "variantIndex": 3,
+      "recon": {
+        "verified": "2026-09-08",
+        "registerReachable": false,
+        "note": "Root loads but no register form found in static scan; register likely modal/JS-gated"
+      }
+    },
+    {
+      "id": "dutchycorp",
+      "name": "DutchyCorp",
+      "url": "https://autofaucet.dutchycorp.space",
+      "signupPath": null,
+      "coins": [
+        "30+ coins"
+      ],
+      "captchaType": "recaptcha",
+      "status": "captcha_blocked",
+      "variantIndex": 4,
+      "note": "Cloudflare \"Just a moment\" challenge; needs CF token solver or headed pass.",
+      "recon": {
+        "verified": "2026-09-08",
+        "registerReachable": false,
+        "statusNote": "CLOUDFLARE_CHALLENGE"
+      }
+    },
+    {
+      "id": "viefaucet",
+      "name": "Vie Faucet",
+      "url": "https://viefaucet.com",
+      "signupPath": null,
+      "coins": [
+        "multi"
+      ],
+      "captchaType": "hcaptcha",
+      "status": "pending",
+      "variantIndex": 0,
+      "recon": {
+        "verified": "2026-09-08",
+        "registerModal": true,
+        "fields": [
+          {
+            "sel": "#el-id-1115-8",
+            "type": "text",
+            "key": "email",
+            "ph": "Email"
+          },
+          {
+            "sel": "#el-id-1115-9",
+            "type": "text",
+            "key": "username",
+            "ph": "Username"
+          },
+          {
+            "sel": "#el-id-1115-10",
+            "type": "password",
+            "key": "password",
+            "ph": "Password"
+          },
+          {
+            "sel": "#el-id-1115-11",
+            "type": "password",
+            "key": "password_confirm",
+            "ph": "Confirm Password"
+          }
+        ],
+        "note": "Modal IDs look stable but suspiciously sequential; verify at runtime, fall back to label/order heuristic"
+      }
+    },
+    {
+      "id": "onlyfaucet",
+      "name": "OnlyFaucet",
+      "url": "https://onlyfaucet.com",
+      "signupPath": null,
+      "coins": [
+        "multi"
+      ],
+      "captchaType": "hcaptcha",
+      "status": "pending",
+      "variantIndex": 1,
+      "note": "Email-first signup: #walletInput (FaucetPay email) + 'Continue' \u2014 likely email-OTP flow, no traditional password.",
+      "recon": {
+        "verified": "2026-09-08",
+        "registerReachable": true,
+        "fields": [
+          {
+            "sel": "#walletInput",
+            "type": "email",
+            "key": "wallet",
+            "ph": "FaucetPay Email Address"
+          }
+        ],
+        "note": "Register = single email field + Continue; OTP flow"
+      }
+    },
+    {
+      "id": "faucetpayz",
+      "name": "FaucetPayz",
+      "url": "https://faucetpayz.com",
+      "signupPath": "/register",
+      "coins": [
+        "multi"
+      ],
+      "captchaType": "hcaptcha",
+      "status": "attempted",
+      "variantIndex": 2,
+      "recon": {
+        "verified": "2026-09-08",
+        "route": "/register",
+        "fields": [
+          {
+            "sel": "#username",
+            "type": "text",
+            "key": "username",
+            "ph": "Username"
+          },
+          {
+            "sel": "#email",
+            "type": "email",
+            "key": "email",
+            "ph": "Email"
+          },
+          {
+            "sel": "#password",
+            "type": "password",
+            "key": "password",
+            "ph": "Password"
+          },
+          {
+            "sel": "#password_confirm",
+            "type": "password",
+            "key": "password_confirm",
+            "ph": "Password confirmation"
+          }
+        ],
+        "note": "Also has 'Is Multiple Account Allowed?' in FAQ \u2014 may flag multi-accounting"
+      },
+      "note": "Anti-bot overlay (div[data-format=3].cc-*) intercepts submit click. Force-click retry added to engine; needs re-run."
+    },
+    {
+      "id": "earnbitmoon",
+      "name": "EarnBitmoon",
+      "url": "https://earnbitmoon.club",
+      "signupPath": null,
+      "coins": [
+        "multi"
+      ],
+      "captchaType": "hcaptcha",
+      "status": "pending",
+      "variantIndex": 3,
+      "note": "Modal register; captcha type is a select (hCaptcha/Cloudflare). Has 2FA (optional). hCaptcha iframes present.",
+      "recon": {
+        "verified": "2026-09-08",
+        "registerModal": true,
+        "fields": [
+          {
+            "sel": "input[placeholder='Username']",
+            "type": "text",
+            "key": "username",
+            "ph": "Username"
+          },
+          {
+            "sel": "input[placeholder='Email Address']",
+            "type": "email",
+            "key": "email",
+            "ph": "Email Address"
+          },
+          {
+            "sel": "input[id='6fhqnrhd7pu3i']",
+            "type": "password",
+            "key": "password",
+            "ph": "Password"
+          }
+        ],
+        "captcha": {
+          "provider": "hcaptcha",
+          "version": "checkbox",
+          "note": "hCaptcha iframe checkbox"
+        }
+      }
+    },
+    {
+      "id": "aruble",
+      "name": "Aruble",
+      "url": "https://aruble.net",
+      "signupPath": null,
+      "coins": [
+        "BTC",
+        "multi"
+      ],
+      "captchaType": "hcaptcha",
+      "status": "pending",
+      "variantIndex": 4,
+      "recon": {
+        "verified": "2026-09-08",
+        "registerOnPage": true,
+        "fields": [
+          {
+            "sel": "input[name='name']",
+            "type": "text",
+            "key": "username",
+            "ph": "Your username"
+          },
+          {
+            "sel": "input[name='email'][placeholder='player@email.com']",
+            "type": "email",
+            "key": "email",
+            "ph": "player@email.com"
+          },
+          {
+            "sel": "#regPass",
+            "type": "password",
+            "key": "password",
+            "ph": "Min 6 chars"
+          },
+          {
+            "sel": "input[name='password_confirm']",
+            "type": "password",
+            "key": "password_confirm",
+            "ph": "Repeat password"
+          }
+        ],
+        "note": "Register form in page; newsletter nlEmail is separate"
+      }
+    },
+    {
+      "id": "rewardjoy",
+      "name": "RewardJoy (ex-CoinPayu)",
+      "url": "https://rewardjoy.com",
+      "signupPath": null,
+      "coins": [
+        "multi"
+      ],
+      "captchaType": "hcaptcha",
+      "status": "pending",
+      "variantIndex": 0,
+      "note": "Email-first flow: single 'Email address' field \u2192 sign-in/OTP. No password form found.",
+      "recon": {
+        "verified": "2026-09-08",
+        "registerReachable": true,
+        "fields": [
+          {
+            "sel": "input[placeholder='Email address']",
+            "type": "text",
+            "key": "email",
+            "ph": "Email address"
+          }
+        ],
+        "note": "Email-first OTP flow"
+      }
+    },
+    {
+      "id": "adbtc",
+      "name": "AdBTC",
+      "url": "https://adbtc.top",
+      "signupPath": null,
+      "coins": [
+        "BTC"
+      ],
+      "captchaType": "solvemedia",
+      "status": "pending",
+      "variantIndex": 1,
+      "note": "Google OAuth button + Google Sign-In iframe present; no password form in static scan. Ad-BTC PTC with Google login.",
+      "recon": {
+        "verified": "2026-09-08",
+        "registerReachable": false,
+        "googleSignIn": true,
+        "note": "Primary signup via Google; needs OAuth flow"
+      }
+    },
+    {
+      "id": "litepick",
+      "name": "LitePick",
+      "url": "https://litepick.io",
+      "signupPath": "/signup.php",
+      "coins": [
+        "LTC"
+      ],
+      "captchaType": "hcaptcha",
+      "status": "captcha_blocked",
+      "variantIndex": 2,
+      "recon": {
+        "verified": "2026-09-08",
+        "route": "/signup.php",
+        "fields": [
+          {
+            "sel": "#username",
+            "type": "text",
+            "key": "username",
+            "ph": "Type your user name"
+          },
+          {
+            "sel": "#user_email",
+            "type": "email",
+            "key": "email",
+            "ph": "Type your email"
+          },
+          {
+            "sel": "#password",
+            "type": "password",
+            "key": "password",
+            "ph": "Type your password"
+          },
+          {
+            "sel": "#rpassword",
+            "type": "password",
+            "key": "password_confirm",
+            "ph": "Repeat your password"
+          },
+          {
+            "sel": "#referrer",
+            "type": "text",
+            "key": "referrer",
+            "ph": "Referrer",
+            "optional": true
+          }
+        ],
+        "note": "Sibling of tronpick/dogepick \u2014 identical template"
+      },
+      "note": "hCaptcha checkbox wall; needs paid solver key or headed manual."
+    },
+    {
+      "id": "tronpick",
+      "name": "TronPick",
+      "url": "https://tronpick.io",
+      "signupPath": "/signup.php",
+      "coins": [
+        "TRX"
+      ],
+      "captchaType": "hcaptcha",
+      "status": "captcha_blocked",
+      "variantIndex": 3,
+      "recon": {
+        "verified": "2026-09-08",
+        "route": "/signup.php",
+        "fields": [
+          {
+            "sel": "#username",
+            "type": "text",
+            "key": "username"
+          },
+          {
+            "sel": "#user_email",
+            "type": "email",
+            "key": "email"
+          },
+          {
+            "sel": "#password",
+            "type": "password",
+            "key": "password"
+          },
+          {
+            "sel": "#rpassword",
+            "type": "password",
+            "key": "password_confirm"
+          },
+          {
+            "sel": "#referrer",
+            "type": "text",
+            "key": "referrer",
+            "optional": true
+          }
+        ]
+      },
+      "note": "hCaptcha checkbox wall; needs paid solver key or headed manual."
+    },
+    {
+      "id": "dogepick",
+      "name": "DogePick",
+      "url": "https://dogepick.io",
+      "signupPath": "/signup.php",
+      "coins": [
+        "DOGE"
+      ],
+      "captchaType": "hcaptcha",
+      "status": "captcha_blocked",
+      "variantIndex": 4,
+      "recon": {
+        "verified": "2026-09-08",
+        "route": "/signup.php",
+        "fields": [
+          {
+            "sel": "#username",
+            "type": "text",
+            "key": "username"
+          },
+          {
+            "sel": "#user_email",
+            "type": "email",
+            "key": "email"
+          },
+          {
+            "sel": "#password",
+            "type": "password",
+            "key": "password"
+          },
+          {
+            "sel": "#rpassword",
+            "type": "password",
+            "key": "password_confirm"
+          },
+          {
+            "sel": "#referrer",
+            "type": "text",
+            "key": "referrer",
+            "optional": true
+          }
+        ]
+      },
+      "note": "hCaptcha checkbox wall; needs paid solver key or headed manual."
+    },
+    {
+      "id": "freebitco",
+      "name": "FreeBitco.in",
+      "url": "https://freebitco.in",
+      "signupPath": null,
+      "coins": [
+        "BTC"
+      ],
+      "captchaType": "recaptcha",
+      "status": "blocked_skip",
+      "variantIndex": 0,
+      "note": "Reported exit-scam (withdrawals frozen since 2025, closed Feb 2026). Cloudflare 502 from this IP. DO NOT SIGN UP."
+    }
+  ]
+}

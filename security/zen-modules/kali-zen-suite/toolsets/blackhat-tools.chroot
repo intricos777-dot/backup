@@ -1,0 +1,26 @@
+# Black Hat — Exploitation, Malware, Persistent Access
+# Droppers / Payloads
+msfvenom
+shellter
+veil
+unicorn
+backdoor-factory
+ps1encode
+encode4es
+invoke-obfuscation
+pupy
+zeus
+spyeye
+carberp
+spynote
+
+# Rootkits / Persistence
+kbeast
+azazel
+userland
+diamorphine
+hidepid
+suterusu
+phrack
+beurk
+rootkit

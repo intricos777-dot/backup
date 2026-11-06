@@ -1,0 +1,7 @@
+<!-- Watermark: Living_Sin (intricos777-dot) + AI agents (Hermes, Lia, opencode) - collaborative work -->
+<Root>
+    <File Name="object_light_ring" Segment="6">
+        <DList Name="gGoldenGoddessLightRingDL" Offset="0x0190"/>
+        <Texture Name="gGoldenGoddessLightRingTex" OutName="goddess_light_ring" Format="i8" Width="32" Height="128" Offset="0x0278"/>
+    </File>
+</Root>

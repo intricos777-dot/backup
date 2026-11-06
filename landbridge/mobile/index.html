@@ -1,0 +1,77 @@
+<!-- Watermark: Living_Sin (intricos777-dot) + AI agents (Hermes, Lia, opencode) - collaborative work -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0b3d2e">
+<title>LandBridge</title>
+<link rel="manifest" href="/manifest.json">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<header>
+  <h1>🌉 LandBridge</h1>
+  <div id="session"></div>
+</header>
+
+<section id="login-view" class="view">
+  <h2>Driver login</h2>
+  <input id="login-name" placeholder="name">
+  <input id="login-pin" type="password" placeholder="PIN" inputmode="numeric">
+  <button id="login-btn">Login</button>
+  <details><summary>register</summary>
+    <input id="reg-name" placeholder="new name">
+    <input id="reg-pin" type="password" placeholder="PIN (4-8)">
+    <button id="reg-btn">Register</button>
+  </details>
+</section>
+
+<section id="board-view" class="view hidden">
+  <div class="tabs">
+    <button data-tab="loads" class="active">Loads</button>
+    <button data-tab="gps">GPS</button>
+    <button data-tab="receive">Receive</button>
+    <button data-tab="log">Log</button>
+  </div>
+
+  <div id="tab-loads">
+    <h3>Load board</h3>
+    <details><summary>post a load</summary>
+      <input id="l-title" placeholder="title">
+      <input id="l-origin" placeholder="origin">
+      <input id="l-dest" placeholder="destination">
+      <input id="l-weight" type="number" placeholder="weight kg" inputmode="decimal">
+      <input id="l-rate" type="number" placeholder="rate $">
+      <button id="l-post">Post</button>
+    </details>
+    <div id="loads"></div>
+  </div>
+
+  <div id="tab-gps" class="hidden">
+    <h3>GPS broadcast</h3>
+    <p id="fix-status">not broadcasting</p>
+    <button id="gps-toggle">Start GPS</button>
+    <h4>Live fleet</h4>
+    <div id="fleet"></div>
+    <div id="map"></div>
+  </div>
+
+  <div id="tab-receive" class="hidden">
+    <h3>Receiving check-in</h3>
+    <input id="r-load" placeholder="load id">
+    <input id="r-code" placeholder="pickup code">
+    <input id="r-note" placeholder="note">
+    <button id="r-go">Check in</button>
+    <div id="r-result"></div>
+  </div>
+
+  <div id="tab-log" class="hidden">
+    <h3>Trip log</h3>
+    <div id="log"></div>
+  </div>
+</section>
+
+<script src="/app.js"></script>
+</body>
+</html>

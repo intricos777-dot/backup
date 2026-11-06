@@ -1,0 +1,11 @@
+<!-- Watermark: Living_Sin (intricos777-dot) + AI agents (Hermes, Lia, opencode) - collaborative work -->
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="400" viewBox="0 0 1200 400">
+<rect width="1200" height="400" fill="#0A0A0C"/>
+<g transform="translate(200,200)">
+<circle r="120" fill="none" stroke="#B026FF" stroke-width="8"/>
+<path d="M0,-120 L104,69 L-104,69 Z" fill="none" stroke="#C8102E" stroke-width="7"/>
+<circle cy="20" r="34" fill="none" stroke="#39FF14" stroke-width="5"/>
+</g>
+<text x="380" y="180" fill="#E8E4DD" font-family="Oswald, sans-serif" font-size="110" font-weight="700" letter-spacing="10">LIVING SIN</text>
+<text x="384" y="240" fill="#C8102E" font-family="Rajdhani, sans-serif" font-size="34" font-weight="700" letter-spacing="16">@LIVING_SIN</text>
+</svg>

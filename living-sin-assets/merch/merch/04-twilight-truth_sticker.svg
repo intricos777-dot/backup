@@ -1,0 +1,15 @@
+<!-- Watermark: Living_Sin (intricos777-dot) + AI agents (Hermes, Lia, opencode) - collaborative work -->
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="600" viewBox="0 0 600 600">
+        <rect width="600" height="600" rx="40" fill="#0A0A0C"/>
+        <rect x="14" y="14" width="572" height="572" rx="30" fill="none" stroke="#B026FF" stroke-width="4"/>
+        
+        <defs><linearGradient id="dg" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0" stop-color="#B026FF"/><stop offset="0.55" stop-color="#39FF14"/></linearGradient></defs>
+        <rect x="0" y="0" width="600" height="300" fill="url(#dg)" opacity="0.25"/>
+        <line x1="0" y1="300" x2="600" y2="300" stroke="#39FF14" stroke-width="4"/>
+        <g fill="#39FF14">
+        <circle cx="80" cy="280" r="5"/><circle cx="120" cy="320" r="5"/><circle cx="160" cy="280" r="5"/><circle cx="200" cy="320" r="5"/><circle cx="240" cy="280" r="5"/><circle cx="280" cy="320" r="5"/><circle cx="320" cy="280" r="5"/><circle cx="360" cy="320" r="5"/><circle cx="400" cy="280" r="5"/><circle cx="440" cy="320" r="5"/><circle cx="480" cy="280" r="5"/><circle cx="520" cy="320" r="5"/>
+        </g>
+        <text x="300" y="180" fill="#39FF14" font-family="Metal Mania, serif" font-size="120" text-anchor="middle" opacity="0.9">✶</text>
+        <text x="300" y="570" fill="#B026FF" font-family="Oswald, sans-serif" font-size="26" font-weight="700" letter-spacing="4" text-anchor="middle">TWILIGHT TRUTH</text>
+        </svg>

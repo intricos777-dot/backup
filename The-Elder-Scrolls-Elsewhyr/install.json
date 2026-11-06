@@ -1,0 +1,71 @@
+{
+  "name": "The Elder Scrolls Elsewhyr",
+  "version": "0.1.0-dev",
+  "author": "Living_Sin",
+  "description": "Elsweyr and Black Marsh worldspaces for Skyrim SE",
+  "requirements": [
+    "Skyrim Special Edition 1.6+",
+    "SKSE64 2.1+",
+    "Address Library for SKSE",
+    "Creation Kit (for building)"
+  ],
+  "installOrder": [
+    "worldspaces",
+    "navmesh",
+    "lods",
+    "assets",
+    "scripts"
+  ],
+  "worldspaces": [
+    {
+      "name": "Elsweyr",
+      "editorID": "ElsweyrWorld",
+      "file": "Elsweyr.esp",
+      "size": "450x380km",
+      "cells": 10000
+    },
+    {
+      "name": "Black Marsh",
+      "editorID": "BlackMarshWorld",
+      "file": "BlackMarsh.esp",
+      "size": "520x480km",
+      "cells": 14000
+    },
+    {
+      "name": "Travel System",
+      "editorID": "BoatTravelSystem",
+      "file": "BoatTravel.esp",
+      "type": "master"
+    }
+  ],
+  "assets": {
+    "khajiit": {
+      "styles": ["anequina", "pellitine", "riverhold"],
+      "buildingTypes": ["house", "temple", "market", "palace", "ruin"],
+      "lodLevels": 3
+    },
+    "argonian": {
+      "styles": ["xanmeer", "swamp_village", "hist_grove"],
+      "buildingTypes": ["pyramid", "hut", "shrine", "village_center", "ruin"],
+      "lodLevels": 3
+    },
+    "shared": {
+      "flora": 45,
+      "clutter": 120,
+      "textures": "4K BC7"
+    }
+  },
+  "scripts": [
+    "BoatTravelManager.psc",
+    "BoatMarker.psc",
+    "BoatTravelQuest.psc"
+  ],
+  "conflicts": [],
+  "loadAfter": [
+    "Skyrim.esm",
+    "Update.esm",
+    "Dawnguard.esm",
+    "HearthFires.esm",
+    "Dragonborn.esm"
+  ]
+}

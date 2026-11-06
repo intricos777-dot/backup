@@ -1,0 +1,57 @@
+# Generated worldspaces (use Git LFS for large files)
+worldspaces/*/*.npy
+worldspaces/*/*.png
+worldspaces/*/terrain_lod_*/
+worldspaces/*/object_lod_*/
+
+# Extracted vanilla assets (copyrighted)
+extracted_assets/
+
+# Generated custom assets (use Git LFS)
+generated_assets/
+*.nif
+*.dds
+*.wav
+*.fuz
+
+# LOD output
+lods/
+*.lod
+*.bnv
+
+# Navmesh
+navmesh/
+*.nav
+navmesh_index.json
+
+# Build output
+build/
+release/
+*.esp
+*.esm
+*.pex
+
+# Blender
+*.blend1
+*.blend2
+__pycache__/
+*.pyc
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+ai-resource-optimizer.log
+
+# Temp
+tmp/
+temp/
+*.tmp

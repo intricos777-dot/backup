@@ -1,0 +1,43 @@
+<!-- Watermark: Living_Sin (intricos777-dot) + AI agents (Hermes, Lia, opencode) - collaborative work -->
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Polsia Global Trade</title>
+  <style>
+    body { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; background: #0b0f13; color: #e6e6e6; margin: 0; padding: 24px; }
+    h1 { font-size: 18px; margin: 0 0 12px 0; color: #fff; }
+    .grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; }
+    .card { background: #11161d; border: 1px solid #1f2937; border-radius: 8px; padding: 14px; }
+    .label { color: #9ca3af; font-size: 12px; }
+    .value { color: #e5e7eb; font-size: 22px; font-weight: 700; margin-top: 6px; }
+    a { color: #93c5fd; }
+    .links { margin-top: 14px; }
+  </style>
+</head>
+<body>
+  <h1>Polsia Global Trade</h1>
+  <div class="grid">
+    <div class="card"><div class="label">Products</div><div class="value" id="products">--</div></div>
+    <div class="card"><div class="label">Suppliers</div><div class="value" id="suppliers">--</div></div>
+    <div class="card"><div class="label">Open Shipments</div><div class="value" id="shipments">--</div></div>
+    <div class="card"><div class="label">Open Orders</div><div class="value" id="orders">--</div></div>
+  </div>
+  <div class="links">
+    <a href="/docs">API docs</a> &middot;
+    <a href="/api/status">Status</a> &middot;
+    <a href="/api/products">Products</a> &middot;
+    <a href="/api/suppliers">Suppliers</a>
+  </div>
+  <script>
+    async function load(){
+      const s = await (await fetch('/api/status')).json();
+      document.getElementById('products').textContent = s.active_products ?? '--';
+      document.getElementById('suppliers').textContent = s.active_suppliers ?? '--';
+      document.getElementById('shipments').textContent = s.open_shipments ?? '--';
+      document.getElementById('orders').textContent = s.open_orders ?? '--';
+    }
+    load();
+  </script>
+</body>
+</html>

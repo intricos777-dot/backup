@@ -1,0 +1,6 @@
+<!-- Watermark: Living_Sin (intricos777-dot) + AI agents (Hermes, Lia, opencode) - collaborative work -->
+<Root>
+    <File Name="object_gi_grass" Segment="6">
+        <DList Name="gGiGrassDL" Offset="0x08E0"/>
+    </File>
+</Root>

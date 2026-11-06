@@ -1,0 +1,15 @@
+# Secrets — never commit plaintext
+.env
+*.local
+node_modules/
+
+# Encrypted store mirror — committed per README plan (next-steps #4); only ciphertext lives here
+# (store.enc/salt.bin are small, contain no plaintext; any other files under this dir are ignored)
+
+# Browser session cookies (session tokens ≈ credentials) — keep local
+sessions/
+storage-state*
+
+# OS junk
+.DS_Store
+*.log

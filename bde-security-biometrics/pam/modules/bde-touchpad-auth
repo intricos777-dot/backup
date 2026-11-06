@@ -1,0 +1,96 @@
+#!/usr/bin/env python3
+# Watermark: Living_Sin (intricos777-dot) + AI agents (Hermes, Lia, opencode, kilo) - collaborative work
+# Copyright (c) 2026 Living Sin (intricos777-dot) + AI agents (Hermes, Lia, opencode, kilo) - collaborative work
+# Licensed under Living Sin Proprietary License (LSPL-1.0)
+# See LICENSE file for details.
+"""
+BDE Touchpad PAM Helper
+Captures a live touchpad behavioural signature and verifies against the enrolled profile.
+Exit 0 = granted, Exit 1 = denied, Exit 2 = unavailable (no verdict).
+
+Touchpad behavioural = contact pressure, position, timing. NOT true bioelectrical
+frequency. Treat as convenience signal; always pair with password fallback.
+
+PAM wiring (e.g. /etc/pam.d/sudo):
+  auth required pam_faillock.so preauth
+  auth sufficient /usr/local/bin/bde-touchpad-auth
+  auth required pam_faillock.so authfail
+  auth include system-auth          # password fallback
+
+With "sufficient", a successful touchpad auth skips the password. A failure
+falls through to `pam_unix.so` (password). pam_faillock locks after 3 failures.
+"""
+import json
+import os
+import struct
+import sys
+
+STATE_DIR = os.environ.get("BDE_STATE_DIR", "/var/lib/bde-daemon")
+DEFAULT_DEVICE = os.environ.get("BDE_TOUCHPAD_DEV", "/dev/input/event10")
+
+EXIT_GRANTED = 0
+EXIT_DENIED = 1
+EXIT_UNAVAILABLE = 2
+
+FAILMODE = os.environ.get("BDE_FAILMODE", "open").lower()
+
+import importlib.util
+
+_TOUCHPAD_PATH = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", "daemon", "bde-touchpad.py"))
+_tp_spec = importlib.util.spec_from_file_location("bde_touchpad", _TOUCHPAD_PATH)
+_tp_mod = importlib.util.module_from_spec(_tp_spec)
+_tp_spec.loader.exec_module(_tp_mod)
+capture_touchpad_signature = _tp_mod.capture_touchpad_signature
+
+
+def verify_against_profile(identity: str, live_bytes: bytes) -> dict:
+    profile_path = os.path.join(STATE_DIR, f"{identity}.profile")
+    if not os.path.exists(profile_path):
+        return {"status": "denied", "reason": "no_profile"}
+    with open(profile_path, "rb") as f:
+        stored_bytes = f.read()
+    if len(stored_bytes) != len(live_bytes):
+        return {"status": "denied", "reason": "feature_mismatch",
+                "stored_len": len(stored_bytes), "live_len": len(live_bytes)}
+    n = len(stored_bytes) // 8
+    if n == 0:
+        return {"status": "denied", "reason": "empty_profile"}
+    stored_arr = list(struct.unpack(f"{n}d", stored_bytes))
+    live_arr = list(struct.unpack(f"{n}d", live_bytes))
+    mean_s = sum(stored_arr) / n
+    mean_l = sum(live_arr) / n
+    cov = sum((s - mean_s) * (l - mean_l) for s, l in zip(stored_arr, live_arr)) / n
+    std_s = (sum((s - mean_s) ** 2 for s in stored_arr) / n) ** 0.5
+    std_l = (sum((l - mean_l) ** 2 for l in live_arr) / n) ** 0.5
+    if std_s == 0 or std_l == 0:
+        return {"status": "denied", "reason": "zero_variance"}
+    corr = cov / (std_s * std_l)
+    return {"status": "granted" if corr >= 0.80 else "denied", "correlation": round(corr, 4)}
+
+
+def main():
+    identity = os.environ.get("PAM_USER", "user")
+    device = os.environ.get("BDE_TOUCHPAD_DEV", DEFAULT_DEVICE)
+    try:
+        sig = capture_touchpad_signature(num_samples=1)
+    except Exception as exc:
+        print(f"bde-touchpad-auth: capture unavailable ({exc}); failmode={FAILMODE}", file=sys.stderr)
+        return EXIT_GRANTED if FAILMODE == "open" else EXIT_DENIED
+
+    if not sig:
+        print(f"bde-touchpad-auth: no touch data; failmode={FAILMODE}", file=sys.stderr)
+        return EXIT_GRANTED if FAILMODE == "open" else EXIT_DENIED
+
+    live_bytes = bytes.fromhex(sig.get("raw_bytes", ""))
+    if not live_bytes:
+        return EXIT_DENIED
+
+    result = verify_against_profile(identity, live_bytes)
+    if result.get("status") == "granted":
+        return EXIT_GRANTED
+    print(f"bde-touchpad-auth: denied ({result.get('reason')})", file=sys.stderr)
+    return EXIT_DENIED
+
+
+if __name__ == "__main__":
+    sys.exit(main())

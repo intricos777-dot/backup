@@ -1,0 +1,12 @@
+{
+  "vm_name": "vm-mkt",
+  "os": "zen",
+  "memory_mb": 2048,
+  "cpus": 2,
+  "shared_workspace": "/home/livings/Projects/market-library",
+  "guest_tools": [
+    "self-heal.sh",
+    "self-debug.sh",
+    "bde-patrol.sh"
+  ]
+}

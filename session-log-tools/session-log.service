@@ -1,0 +1,34 @@
+[Unit]
+Description=Capture the day's agent sessions into the session-log repo
+Documentation=file://%h/Projects/session-log/README.md
+After=network-online.target
+
+[Service]
+Type=oneshot
+WorkingDirectory=%h/Projects/session-log
+ExecStart=/usr/bin/python3 %h/Projects/session-log-tools/capture-day.py
+# Push over HTTPS: the SSH key is not registered with GitHub. gh's keyring
+# credential is the one that works, wired up by `gh auth setup-git`.
+ExecStartPost=/usr/bin/git add -A
+# %% is systemd's escape for a literal %. The date is supplied by a small
+# helper rather than by specifier because %Y/%m/%d inside a commit message
+# are expanded by systemd as credential specifiers, not as dates.
+ExecStartPost=/usr/bin/sh -c 'git commit -q -m "log: capture $(date +%%F) agent sessions" || true'
+ExecStartPost=-/usr/bin/git push -q origin HEAD
+
+# The repo holds session text. Nothing here should reach the network except
+# the push itself.
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=strict
+ProtectHome=read-only
+ReadWritePaths=%h/Projects/session-log
+ProtectKernelTunables=true
+ProtectControlGroups=true
+RestrictNamespaces=true
+RestrictSUIDSGID=true
+LockPersonality=true
+
+StandardOutput=journal
+StandardError=journal
+SyslogIdentifier=session-log

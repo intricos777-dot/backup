@@ -1,0 +1,16 @@
+# Watermark: Living_Sin (intricos777-dot) + AI agents (Hermes, Lia, opencode, Glyph Cluster) - collaborative work
+[Unit]
+Description=Living Sin Offline Node (Lia)
+After=network.target
+
+[Service]
+Type=simple
+Environment=LIA_NODE_NAME=ls-node-%H
+Environment=LIA_NODE_ROLE=worker
+Environment=LIA_NODE_PORT=4137
+ExecStart=/home/sin/.local/bin/lia node-start
+Restart=always
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target

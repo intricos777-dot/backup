@@ -1,0 +1,26 @@
+{
+  "_watermark": "Living_Sin (intricos777-dot) + AI agents (Hermes, Lia, opencode) - collaborative work",
+  "stripe_account": {
+    "email": "intricos777@gmail.com",
+    "mode": "test",
+    "publishable_key": "pk_test_placeholder",
+    "secret_key": "sk_test_placeholder_see_dotenv",
+    "webhook_secret": "whsec_placeholder_see_dotenv",
+    "payout_destination": {
+      "type": "bank_account",
+      "account_holder_name": "YOUR NAME ON BANK ACCOUNT",
+      "account_holder_type": "individual",
+      "routing_number": "YOUR_ROUTING_NUMBER_FROM_PAYPAL_BANK",
+      "account_number": "YOUR_ACCOUNT_NUMBER_FROM_PAYPAL_BANK",
+      "allocation_pct": 100,
+      "schedule": "daily_automatic"
+    },
+    "products": [
+      { "sku": "PWP-FINDER", "name": "Wholesale Deal Finder", "price_cents": 29700, "price_id": "price_1XXXXXXXXXXXXXXXX", "type": "subscription", "interval": "month" },
+      { "sku": "PWP-BUYERS", "name": "Cash Buyer List Access", "price_cents": 19700, "price_id": "price_1XXXXXXXXXXXXXXXX", "type": "subscription", "interval": "month" },
+      { "sku": "PWP-CONTRACTS", "name": "Contract Generator Pro", "price_cents": 9700, "price_id": "price_1XXXXXXXXXXXXXXXX", "type": "subscription", "interval": "month" },
+      { "sku": "PWP-COMPLETE", "name": "Complete Wholesaling System", "price_cents": 49700, "price_id": "price_1XXXXXXXXXXXXXXXX", "type": "subscription", "interval": "month" },
+      { "sku": "PWP-COACHING", "name": "1-on-1 Wholesaling Coaching", "price_cents": 150000, "price_id": "price_1XXXXXXXXXXXXXXXX", "type": "subscription", "interval": "month" }
+    ]
+  }
+}

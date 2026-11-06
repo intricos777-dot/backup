@@ -1,0 +1,14 @@
+# /etc/pam.d/bde-hardlock
+# BDE HardLock biometrics PAM stack
+# Enforces bioelectrical biometrics for all system access
+#
+# The pam_deny.so line that used to sit here made this stack fail CLOSED:
+# bde-auth returning non-zero for any reason at all -- daemon down, socket
+# missing, a timeout -- was treated as a failed login. Combined with an
+# installer that hooked login, sudo and sshd, that is a lockout.
+#
+# bde-auth now distinguishes "denied" (exit 1, a real biometric mismatch) from
+# "unavailable" (exit 2, no verdict because the daemon is not running), and
+# honours BDE_FAILMODE, which defaults to "open". Omit pam_deny.so so that
+# `default=ignore` hands control back to the normal password module.
+auth [success=1 default=ignore] /usr/local/bin/bde-auth

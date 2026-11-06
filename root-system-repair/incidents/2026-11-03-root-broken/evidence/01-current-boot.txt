@@ -1,0 +1,90 @@
+2026-11-03T13:16:31-08:00
+Linux zero 7.2.11-zen1-1-zen #1 ZEN SMP PREEMPT_DYNAMIC Fri, 16 Oct 2026 00:28:42 +0000 x86_64 GNU/Linux
+2026-11-03 13:08:07
+--- /proc/cmdline ---
+BOOT_IMAGE=/@/.snapshots/74/snapshot/boot/vmlinuz-linux-zen root=UUID=8c351024-9d7a-40fe-b1fe-1742285ff430 quiet rd.luks.uuid=fa71b567-8be7-41c8-bd12-23873e022fc2 loglevel=3 loglevel=7 verbose systemd.show_status=1 rootflags=defaults,noatime,compress=zstd,subvol=@/.snapshots/74/snapshot
+--- findmnt / ---
+/dev/mapper/luks-fa71b567-8be7-41c8-bd12-23873e022fc2[/@/.snapshots/74/snapshot] btrfs rw,noatime,compress=zstd:3,ssd,space_cache=v2,subvolid=337,subvol=/@/.snapshots/74/snapshot /
+--- findmnt /home/livingsin ---
+/dev/mapper/luks-fa71b567-8be7-41c8-bd12-23873e022fc2[/@home] /home btrfs rw,noatime,compress=zstd:3,ssd,space_cache=v2,subvolid=257,subvol=/@home
+--- btrfs ro property ---
+ro=true
+--- failed units ---
+● fail2ban.service                            loaded failed failed Fail2Ban Service
+● fprintd.service                             loaded failed failed Fingerprint Authentication Daemon
+● garuda-pacman-lock.service                  loaded failed failed Pacman lock cleaner
+● ldconfig.service                            loaded failed failed Rebuild Dynamic Linker Cache
+● systemd-journal-catalog-update.service      loaded failed failed Rebuild Journal Catalog
+● systemd-sysusers.service                    loaded failed failed Create System Users
+● dirmngr@etc-pacman.d-gnupg.socket           loaded failed failed GnuPG network certificate management daemon for /etc/pacman.d/gnupg
+● gpg-agent-browser@etc-pacman.d-gnupg.socket loaded failed failed GnuPG cryptographic agent and passphrase cache (access for web browsers) for /etc/pacman.d/gnupg
+● gpg-agent-extra@etc-pacman.d-gnupg.socket   loaded failed failed GnuPG cryptographic agent and passphrase cache (restricted) for /etc/pacman.d/gnupg
+● gpg-agent-ssh@etc-pacman.d-gnupg.socket     loaded failed failed GnuPG cryptographic agent (ssh-agent emulation) for /etc/pacman.d/gnupg
+● gpg-agent@etc-pacman.d-gnupg.socket         loaded failed failed GnuPG cryptographic agent and passphrase cache for /etc/pacman.d/gnupg
+● keyboxd@etc-pacman.d-gnupg.socket           loaded failed failed GnuPG public key management service for /etc/pacman.d/gnupg
+--- boot 0 err (tail 300) ---
+Nov 03 13:08:10 archlinux kernel: virt/tdx: TDX not supported by the host platform
+Nov 03 13:08:11 archlinux kernel: 
+Nov 03 13:08:12 archlinux kernel: hid-multitouch 0018:2808:0104.0004: Returned feature report did not match the request
+Nov 03 13:08:16 zero systemd-sysusers[749]: Failed to take /etc/passwd lock: Read-only file system
+Nov 03 13:08:16 zero systemd[1]: Failed to start Create System Users.
+Nov 03 13:08:16 zero systemd-udevd[758]: /etc/udev/rules.d/52-airspy.rules:1 Failed to resolve group 'plugdev', ignoring: Unknown group
+Nov 03 13:08:16 zero systemd-udevd[758]: /etc/udev/rules.d/52-airspyhf.rules:1 Failed to resolve group 'plugdev', ignoring: Unknown group
+Nov 03 13:08:16 zero systemd-sysusers[859]: Failed to take /etc/passwd lock: Read-only file system
+Nov 03 13:08:16 zero systemd[1]: Failed to start Create System Users.
+Nov 03 13:08:16 zero systemd-sysusers[990]: Failed to take /etc/passwd lock: Read-only file system
+Nov 03 13:08:16 zero systemd[1]: Failed to start Create System Users.
+Nov 03 13:08:17 zero systemd-tmpfiles[1043]: Setting default ACL "u::rwx,g::rwx,g:tss:rwx,m::rwx,o::r-x" on /var/lib/tpm2-tss/system/keystore failed: Read-only file system
+Nov 03 13:08:17 zero journalctl[1050]: Failed to open database for writing: /var/lib/systemd/catalog/database: Read-only file system
+Nov 03 13:08:17 zero journalctl[1050]: Failed to write /var/lib/systemd/catalog/database: Read-only file system
+Nov 03 13:08:17 zero journalctl[1050]: Failed to update catalog: Read-only file system
+Nov 03 13:08:17 zero systemd[1]: Failed to start Rebuild Journal Catalog.
+Nov 03 13:08:18 zero systemd[1]: Failed to start Rebuild Dynamic Linker Cache.
+Nov 03 13:08:18 zero systemd[1]: dirmngr@etc-pacman.d-gnupg.socket: Failed to create listening socket (/etc/pacman.d/gnupg/S.dirmngr): Address already in use
+Nov 03 13:08:18 zero systemd[1]: dirmngr@etc-pacman.d-gnupg.socket: Failed to listen on sockets: Address already in use
+Nov 03 13:08:18 zero systemd[1]: Failed to listen on GnuPG network certificate management daemon for /etc/pacman.d/gnupg.
+Nov 03 13:08:18 zero systemd[1]: gpg-agent-browser@etc-pacman.d-gnupg.socket: Failed to create listening socket (/etc/pacman.d/gnupg/S.gpg-agent.browser): Address already in use
+Nov 03 13:08:18 zero systemd[1]: gpg-agent-browser@etc-pacman.d-gnupg.socket: Failed to listen on sockets: Address already in use
+Nov 03 13:08:18 zero systemd[1]: Failed to listen on GnuPG cryptographic agent and passphrase cache (access for web browsers) for /etc/pacman.d/gnupg.
+Nov 03 13:08:18 zero systemd[1]: gpg-agent-extra@etc-pacman.d-gnupg.socket: Failed to create listening socket (/etc/pacman.d/gnupg/S.gpg-agent.extra): Address already in use
+Nov 03 13:08:18 zero systemd[1]: gpg-agent-extra@etc-pacman.d-gnupg.socket: Failed to listen on sockets: Address already in use
+Nov 03 13:08:18 zero systemd[1]: Failed to listen on GnuPG cryptographic agent and passphrase cache (restricted) for /etc/pacman.d/gnupg.
+Nov 03 13:08:18 zero systemd[1]: gpg-agent-ssh@etc-pacman.d-gnupg.socket: Failed to create listening socket (/etc/pacman.d/gnupg/S.gpg-agent.ssh): Address already in use
+Nov 03 13:08:18 zero systemd[1]: gpg-agent-ssh@etc-pacman.d-gnupg.socket: Failed to listen on sockets: Address already in use
+Nov 03 13:08:18 zero systemd[1]: Failed to listen on GnuPG cryptographic agent (ssh-agent emulation) for /etc/pacman.d/gnupg.
+Nov 03 13:08:18 zero systemd[1]: gpg-agent@etc-pacman.d-gnupg.socket: Failed to create listening socket (/etc/pacman.d/gnupg/S.gpg-agent): Address already in use
+Nov 03 13:08:18 zero systemd[1]: gpg-agent@etc-pacman.d-gnupg.socket: Failed to listen on sockets: Address already in use
+Nov 03 13:08:18 zero systemd[1]: Failed to listen on GnuPG cryptographic agent and passphrase cache for /etc/pacman.d/gnupg.
+Nov 03 13:08:18 zero systemd[1]: keyboxd@etc-pacman.d-gnupg.socket: Failed to create listening socket (/etc/pacman.d/gnupg/S.keyboxd): Address already in use
+Nov 03 13:08:18 zero systemd[1]: keyboxd@etc-pacman.d-gnupg.socket: Failed to listen on sockets: Address already in use
+Nov 03 13:08:18 zero systemd[1]: Failed to listen on GnuPG public key management service for /etc/pacman.d/gnupg.
+Nov 03 13:08:18 zero systemd[1]: Failed to start Pacman lock cleaner.
+Nov 03 13:08:19 zero wpa_supplicant[1290]: wlo1: nl80211: kernel reports: multicast RX registrations are not supported
+Nov 03 13:08:19 zero wpa_supplicant[1290]: p2p-dev-wlo1: nl80211: kernel reports: multicast RX registrations are not supported
+Nov 03 13:08:19 zero dbus-broker-launch[1365]: Ignoring duplicate name 'org.kde.kdeconnect' in service file '/usr/share/dbus-1/services/org.kde.kdeconnect.service'
+Nov 03 13:08:19 zero dbus-broker-launch[1365]: Ignoring duplicate name 'org.kde.kdeconnect' in service file '/usr/share/dbus-1/services/org.kde.kdeconnect.service'
+Nov 03 13:08:21 zero kdialog[1483]: This application failed to start because no Qt platform plugin could be initialized. Reinstalling the application may fix this problem.
+                                    
+                                    Available platform plugins are: eglfs, linuxfb, minimal, minimalegl, offscreen, vkkhrdisplay, vnc, wayland-brcm, wayland-egl, wayland, xcb.
+Nov 03 13:08:21 zero systemd-coredump[1487]: Failed to create temporary file for coredump /var/lib/systemd/coredump/core.kdialog.952.3190b18dc7b540f5b0fc001d90c62eac.1483.1793740101000000: Read-only file system
+Nov 03 13:08:21 zero systemd-coredump[1487]: Process 1483 (kdialog) of user 952 terminated abnormally without generating a coredump.
+Nov 03 13:08:28 zero plasmalogin-helper[1665]: pam_lastlog2(plasmalogin:session): Write entry did not return SQLITE_DONE: 8
+Nov 03 13:08:28 zero kwin_wayland[1482]: Applying output configuration failed: EACCESS
+Nov 03 13:08:36 zero plasmashell[1769]: python3 '/usr/share/plasma/plasmoids/luisbocanegra.panel.colorizer/contents/ui/tools/service.py' 61 69 1 0  Traceback (most recent call last):
+                                          File "/usr/share/plasma/plasmoids/luisbocanegra.panel.colorizer/contents/ui/tools/service.py", line 6, in <module>
+                                            import dbus
+                                        ModuleNotFoundError: No module named 'dbus'
+Nov 03 13:08:36 zero plasmashell[1769]: python3 '/usr/share/plasma/plasmoids/luisbocanegra.panel.colorizer/contents/ui/tools/service.py' 86 87 1 0  Traceback (most recent call last):
+                                          File "/usr/share/plasma/plasmoids/luisbocanegra.panel.colorizer/contents/ui/tools/service.py", line 6, in <module>
+                                            import dbus
+                                        ModuleNotFoundError: No module named 'dbus'
+Nov 03 13:08:46 zero (fprintd)[2858]: fprintd.service: Failed to set up special execution directory in /var/lib: Read-only file system
+Nov 03 13:08:46 zero (fprintd)[2858]: fprintd.service: Failed at step STATE_DIRECTORY spawning /usr/lib/fprintd: Read-only file system
+Nov 03 13:08:46 zero systemd[1]: Failed to start Fingerprint Authentication Daemon.
+Nov 03 13:10:03 zero sudo[3140]: livingsin : a password is required ; PWD=/home/livingsin ; USER=root ; COMMAND=/usr/bin/snapper list
+Nov 03 13:10:03 zero sudo[3142]: livingsin : a password is required ; PWD=/home/livingsin ; USER=root ; COMMAND=/usr/bin/btrfs subvolume list /
+Nov 03 13:10:08 zero arpwatch[1619]: creat(/var/lib/arpwatch/arp.dat.new): Read-only file system
+Nov 03 13:12:18 zero arpwatch[1619]: creat(/var/lib/arpwatch/arp.dat.new): Read-only file system
+Nov 03 13:12:32 zero steam-runtime-steam-remote[3553]: E: Steam is not running: No such device or address
+Nov 03 13:14:19 zero arpwatch[1619]: creat(/var/lib/arpwatch/arp.dat.new): Read-only file system
+Nov 03 13:16:28 zero arpwatch[1619]: creat(/var/lib/arpwatch/arp.dat.new): Read-only file system

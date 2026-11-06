@@ -1,0 +1,108 @@
+<!-- Watermark: Living_Sin (intricos777-dot) + AI agents (Hermes, Lia, opencode) - collaborative work -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Living Sin — Animated Dagger Pointer</title>
+<style>
+  :root { --blood:#C8102E; --uv:#B026FF; --acid:#39FF14; --void:#050507; --bone:#E8E4DD; }
+  * { cursor: none; }                 /* hide native cursor everywhere */
+  html,body { margin:0; height:100%; background:
+      radial-gradient(circle at 50% 40%, #1A1418, var(--void));
+      color:var(--bone); font-family: Rajdhani, sans-serif; }
+  .hint { position:fixed; inset:0; display:grid; place-items:center;
+          text-align:center; letter-spacing:.22em; text-transform:uppercase; opacity:.7; }
+  .hint b { color:var(--blood); }
+
+  /* ---- the dagger cursor ---- */
+  #dagger {
+    position: fixed; top:0; left:0; width:48px; height:48px;
+    pointer-events:none; z-index:99999;
+    transform: translate(-8px,-8px) rotate(0deg);   /* hotspot at tip */
+    transform-origin: 8px 8px;                       /* the blade tip */
+    transition: transform 90ms ease-out;             /* idle follow smoothing */
+    will-change: transform;
+    filter: drop-shadow(0 0 6px rgba(176,38,255,.55));
+  }
+  /* stab: drive the tip forward + jab + recoil */
+  #dagger.stab {
+    animation: stab .26s cubic-bezier(.3,1.4,.5,1);
+  }
+  @keyframes stab {
+    0%   { transform: translate(-8px,-8px) rotate(0deg) scale(1); }
+    35%  { transform: translate(2px,2px) rotate(14deg) scale(1.28); }   /* thrust forward */
+    60%  { transform: translate(-2px,-2px) rotate(-6deg) scale(.96); }/* recoil */
+    100% { transform: translate(-8px,-8px) rotate(0deg) scale(1); }
+  }
+  /* dragging: held thrust pose */
+  #dagger.drag { transform: translate(0px,0px) rotate(10deg) scale(1.18); }
+
+  /* blood impact flash at the strike point */
+  #impact {
+    position:fixed; width:26px; height:26px; margin:-13px 0 0 -13px;
+    border-radius:50%; pointer-events:none; z-index:99998; opacity:0;
+    background: radial-gradient(circle, var(--blood) 0%, rgba(200,16,46,0) 70%);
+  }
+  #impact.flash { animation: flash .3s ease-out; }
+  @keyframes flash {
+    0% { opacity:.9; transform:scale(.4); }
+    100% { opacity:0; transform:scale(1.4); }
+  }
+</style>
+</head>
+<body>
+  <div class="hint">Living Sin &mdash; <b>click</b> or <b>drag</b> to stab</div>
+
+  <!-- dagger follows pointer; tip = hotspot -->
+  <svg id="dagger" viewBox="0 0 64 64" aria-hidden="true">
+    <defs>
+      <linearGradient id="steel" x1="0" y1="0" x2="1" y2="1">
+        <stop offset="0%" stop-color="#3A3440"/><stop offset="55%" stop-color="#15131A"/>
+        <stop offset="100%" stop-color="#0A0A0C"/>
+      </linearGradient>
+      <linearGradient id="hell" x1="0" y1="0" x2="1" y2="1">
+        <stop offset="0%" stop-color="#B026FF"/><stop offset="100%" stop-color="#39FF14"/>
+      </linearGradient>
+    </defs>
+    <polygon points="8,8 17,17 22,30 13,30" fill="url(#steel)" stroke="#9AA0A6" stroke-width="0.6"/>
+    <polyline points="8,8 17,17 13,30" fill="none" stroke="url(#hell)" stroke-width="1" opacity="0.8"/>
+    <rect x="20" y="29" width="4" height="4" fill="#0A0A0C" stroke="#9AA0A6" stroke-width="0.5"/>
+    <path d="M10 33 Q22 28 34 33 Q22 38 10 33 Z" fill="#1A1418" stroke="#9AA0A6" stroke-width="0.8"/>
+    <circle cx="22" cy="33" r="2.2" fill="#C8102E"/><circle cx="22" cy="33" r="0.9" fill="#B026FF"/>
+    <rect x="19.5" y="36" width="5" height="16" rx="1.5" fill="#15131A" stroke="#2A242A" stroke-width="0.6"/>
+    <circle cx="22" cy="54" r="3.2" fill="#1A1418" stroke="#9AA0A6" stroke-width="0.7"/>
+    <circle cx="22" cy="54" r="1.1" fill="#C8102E"/>
+  </svg>
+  <div id="impact"></div>
+
+<script>
+const dagger = document.getElementById('dagger');
+const impact = document.getElementById('impact');
+let down = false, last = 0;
+
+function move(x, y){
+  // tip hotspot is at (8,8) in a 64-box; we offset so the tip sits on the pointer
+  dagger.style.transform = `translate(${x-8}px, ${y-8}px) rotate(${down?10:0}deg) scale(${down?1.18:1})`;
+}
+function strike(x, y){
+  dagger.classList.remove('stab'); void dagger.offsetWidth; dagger.classList.add('stab');
+  impact.style.left = x+'px'; impact.style.top = y+'px';
+  impact.classList.remove('flash'); void impact.offsetWidth; impact.classList.add('flash');
+}
+
+window.addEventListener('pointermove', e => move(e.clientX, e.clientY), {passive:true});
+window.addEventListener('pointerdown', e => {
+  down = true; move(e.clientX, e.clientY);
+  dagger.classList.add('drag'); strike(e.clientX, e.clientY);
+});
+window.addEventListener('pointerup', e => {
+  down = false; dagger.classList.remove('drag'); move(e.clientX, e.clientY);
+});
+// re-stab periodically while dragging (stabbing motion during drag)
+window.addEventListener('pointermove', e => {
+  if (down && performance.now() - last > 140){ last = performance.now(); strike(e.clientX, e.clientY); }
+}, {passive:true});
+</script>
+</body>
+</html>

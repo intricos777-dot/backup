@@ -1,0 +1,34 @@
+{
+  "mission_id": "deep_field",
+  "name": "Deep Field",
+  "description": "The ringworld's outer rim has been torn open to vacuum. The operative must cross the deep-field maintenance platforms while maintaining oxygen integrity. Alien snipers and seeker bots occupy the catwalks.",
+  "map": "maps/deep_field.json",
+  "spawn": {"x": 0.0, "y": -10.0, "z": 0.0},
+  "objectives": [
+    {"id": 1, "description": "Seal the hull breach", "completed": false},
+    {"id": 2, "description": "Cross the maintenance platforms", "completed": false},
+    {"id": 3, "description": "Eliminate the alien snipers", "completed": false},
+    {"id": 4, "description": "Reach the interior airlock", "completed": false}
+  ],
+  "waypoints": [
+    {"id": 1, "position": {"x": 10.0, "y": -10.0, "z": 0.0}, "radius": 2.0},
+    {"id": 2, "position": {"x": 22.0, "y": -10.0, "z": 2.0}, "radius": 3.0},
+    {"id": 3, "position": {"x": 34.0, "y": -10.0, "z": -2.0}, "radius": 2.5},
+    {"id": 4, "position": {"x": 46.0, "y": -10.0, "z": 0.0}, "radius": 2.0}
+  ],
+  "dialogue": [
+    {"trigger": "on_spawn", "speaker": "Lia", "line": "Hull breach detected. Outer rim is exposed to vacuum. Your suit can handle six minutes. Don't waste them."},
+    {"trigger": "objective_1_complete", "speaker": "Oracle Prime", "line": "Seal confirmed. The ring's atmosphere is stable in this sector. The aliens are using the breach as a hunting ground."},
+    {"trigger": "objective_2_complete", "speaker": "Lia", "line": "Platforms clear. I'm reading three sniper signatures on the catwalks ahead."},
+    {"trigger": "objective_3_complete", "speaker": "Oracle Prime", "line": "Snipers eliminated. Their targeting data is being uploaded to the spire. We need to move before the next wave arrives."},
+    {"trigger": "objective_4_complete", "speaker": "Lia", "line": "Airlock reached. Atmosphere restored. Welcome back inside the ring."}
+  ],
+  "easter_eggs": [
+    {"trigger": "ce_release_bug", "name": "CE Release Bug", "description": "Fourth-wall break: the game acknowledges it is a build with known issues."}
+  ],
+  "enemies": [
+    {"type": "alien_grunt", "count": 3, "position": {"x": 12.0, "y": -10.0, "z": 0.0}},
+    {"type": "alien_elite", "count": 2, "position": {"x": 24.0, "y": -10.0, "z": 2.0}},
+    {"type": "seeker_bot", "count": 2, "position": {"x": 36.0, "y": -10.0, "z": -2.0}}
+  ]
+}

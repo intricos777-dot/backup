@@ -1,0 +1,16 @@
+# Watermark: Living_Sin (intricos777-dot) + AI agents (Hermes, Lia, opencode) - collaborative work
+[project]
+name = "zeigiest-economy-sim"
+version = "0.1.0"
+requires-python = ">=3.10"
+description = "Agent-based mixed fiat/crypto economy with Zeigiest AI policy"
+license = {text = "MIT"}
+
+[project.dependencies]
+numpy = ">=1.24"
+pandas = ">=2.0"
+requests = ">=2.31"
+
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.backends.legacy:build"

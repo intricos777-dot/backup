@@ -1,0 +1,48 @@
+{
+  "ts": "2026-09-19T12:35:12.186979",
+  "fixes_applied": [
+    {
+      "action": "pacman -Sc",
+      "rc": 1,
+      "output": "error: failed to init transaction (unable to lock database)\nerror: could not lock database: File exists\n  if you're sure a package manager is not already\n  running, you can remove /var/lib/pacman/db.l"
+    },
+    {
+      "action": "journal vacuum",
+      "rc": 0,
+      "output": "Vacuuming done, freed 0B of archived journals from /run/log/journal.\nVacuuming done, freed 0B of archived journals from /var/log/journal.\nVacuuming done, freed 0B of archived journals from /var/log/jo"
+    }
+  ],
+  "issues": [
+    {
+      "type": "disk",
+      "detail": {
+        "ok": false,
+        "usage_pct": 91,
+        "raw": "Filesystem                                             Size  Used Avail Use% Mounted on\n/dev/mapper/luks-95b8859e-677e-45c7-9a96-f9c4e836a8b9  468G  423G   44G  91% /"
+      }
+    },
+    {
+      "type": "process_down",
+      "process": "CCMini.exe"
+    },
+    {
+      "type": "process_down",
+      "process": "Steam"
+    },
+    {
+      "type": "process_down",
+      "process": "waydroid"
+    },
+    {
+      "type": "process_down",
+      "process": "kdeinit5"
+    },
+    {
+      "type": "waydroid_down",
+      "detail": {
+        "running": false,
+        "raw": "UNKNOWN"
+      }
+    }
+  ]
+}

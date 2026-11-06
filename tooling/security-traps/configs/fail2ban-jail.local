@@ -1,0 +1,23 @@
+# /etc/fail2ban/jail.d/kilo.local (template) — enable only for services you actually run.
+# Install: sudo cp configs/fail2ban-jail.local /etc/fail2ban/jail.d/kilo.local
+#          sudo systemctl enable --now fail2ban && sudo fail2ban-client status
+
+[DEFAULT]
+bantime = 1h
+findtime = 10m
+maxretry = 5
+backend = systemd
+
+# Enable only if sshd is running and exposed appropriately.
+[sshd]
+enabled = false
+port = ssh
+maxretry = 3
+
+# Example for Endlessh logs if you run it and configure a matching filter/logpath.
+# [endlessh]
+# enabled = false
+# port = 2222
+# logpath = /var/log/endlessh/endlessh.log
+# maxretry = 1
+# bantime = 24h

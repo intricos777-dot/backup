@@ -1,0 +1,13 @@
+[Unit]
+Description=Living Sin Search indexer
+After=network.target
+
+[Service]
+Type=simple
+Environment=LSS_INDEX_ROOT=%h/.local/share/lss-index
+ExecStart=%h/Projects/living-sin-search/cli/lss.py --daemon
+Restart=on-failure
+RestartSec=5
+
+[Install]
+WantedBy=default.target

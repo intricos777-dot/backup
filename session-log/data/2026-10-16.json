@@ -1,0 +1,318 @@
+{
+  "date": "2026-10-16",
+  "generated": "2026-10-16T13:02:18-07:00",
+  "totals": {
+    "sessions": 0,
+    "messages": 0,
+    "tool_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0
+  },
+  "redactions": {},
+  "sessions": [],
+  "dirty_repos": [
+    {
+      "repo": "A.I.-bridge-skills",
+      "branch": "main",
+      "modified": 2,
+      "untracked": 0,
+      "unpushed_commits": "0",
+      "files": [
+        "KILLS_MANIFEST.md",
+        "bridges/fleet-deployment.md"
+      ]
+    },
+    {
+      "repo": "business-health-monitor",
+      "branch": "master",
+      "modified": 2,
+      "untracked": 0,
+      "unpushed_commits": "0",
+      "files": [
+        "usiness_health_monitor.py",
+        "self_heal_wrappers/bhm_watchdog.sh"
+      ]
+    },
+    {
+      "repo": "code-theft-evidence",
+      "branch": "master",
+      "modified": 1,
+      "untracked": 0,
+      "unpushed_commits": "0",
+      "files": [
+        "evidence/port-8000-incident-20261006.md"
+      ]
+    },
+    {
+      "repo": "component-resource-director",
+      "branch": "master",
+      "modified": 1,
+      "untracked": 0,
+      "unpushed_commits": "0",
+      "files": [
+        "rd/sampler.py"
+      ]
+    },
+    {
+      "repo": "coordination-server",
+      "branch": "master",
+      "modified": 1,
+      "untracked": 0,
+      "unpushed_commits": "0",
+      "files": [
+        "src/__pycache__/"
+      ]
+    },
+    {
+      "repo": "crypto-bot",
+      "branch": "master",
+      "modified": 3,
+      "untracked": 0,
+      "unpushed_commits": "0",
+      "files": [
+        "__pycache__/",
+        "src/__pycache__/",
+        "tests/__pycache__/"
+      ]
+    },
+    {
+      "repo": "dot-hack-remake",
+      "branch": "master",
+      "modified": 1,
+      "untracked": 0,
+      "unpushed_commits": "0",
+      "files": [
+        "scripts/__pycache__/"
+      ]
+    },
+    {
+      "repo": "fleet-deployment-build",
+      "branch": "main",
+      "modified": 3,
+      "untracked": 0,
+      "unpushed_commits": "0",
+      "files": [
+        "leet-deployment-plan.json",
+        "FLEET-DEPLOYMENT.md",
+        "__pycache__/"
+      ]
+    },
+    {
+      "repo": "gaming-unified",
+      "branch": "master",
+      "modified": 2,
+      "untracked": 0,
+      "unpushed_commits": "0",
+      "files": [
+        "emakes/loz-majoras-mask/.agent-coordination/torch.json",
+        "remakes/loz-majoras-mask/.agent-coordination/torch.json.bak.20261013-121601"
+      ]
+    },
+    {
+      "repo": "helldivers2-bugfixes",
+      "branch": "master",
+      "modified": 1,
+      "untracked": 0,
+      "unpushed_commits": "0",
+      "files": [
+        "tools/__pycache__/"
+      ]
+    },
+    {
+      "repo": "kali-zen-suite",
+      "branch": "master",
+      "modified": 1,
+      "untracked": 0,
+      "unpushed_commits": "0",
+      "files": [
+        "testbed/vuln-app/__pycache__/"
+      ]
+    },
+    {
+      "repo": "lead-gen-system",
+      "branch": "master",
+      "modified": 1,
+      "untracked": 0,
+      "unpushed_commits": "0",
+      "files": [
+        "__pycache__/"
+      ]
+    },
+    {
+      "repo": "lifsea-security-suite",
+      "branch": "main",
+      "modified": 2,
+      "untracked": 0,
+      "unpushed_commits": "0",
+      "files": [
+        "en-hardening/sentinel.py",
+        "zen-hardening/test_sentinel_bugs.py"
+      ]
+    },
+    {
+      "repo": "lin-antimalware-tools",
+      "branch": "master",
+      "modified": 4,
+      "untracked": 0,
+      "unpushed_commits": "0",
+      "files": [
+        "cripts/generate-freedom-keys.sh",
+        "ISOLATION.md",
+        "scripts/freedom-key-broker.py",
+        "tests/broker_acl_test.py"
+      ]
+    },
+    {
+      "repo": "linkedin-cli",
+      "branch": "master",
+      "modified": 1,
+      "untracked": 0,
+      "unpushed_commits": "0",
+      "files": [
+        "__pycache__/"
+      ]
+    },
+    {
+      "repo": "linux-zen-build",
+      "branch": "main",
+      "modified": 13,
+      "untracked": 0,
+      "unpushed_commits": "0",
+      "files": [
+        "EADME.md",
+        "miners/README.md",
+        "miners/install-solo-miners.sh",
+        "miners/mine-btc-cpu-solo.sh",
+        "miners/mine-doge-solo.sh",
+        "miners/mine-ltc-solo.sh",
+        "miners/mine-rvn-gpu.sh",
+        "miners/solo/configs/doge.json",
+        "miners/solo/configs/rvn.json",
+        "miners/solo/solo_bridge.py",
+        "miners/solo/test_blockwork.py",
+        "miners/solo/test_solo_bridge.py",
+        "miners/throttle/"
+      ]
+    },
+    {
+      "repo": "neuromorphic-handoff",
+      "branch": "master",
+      "modified": 1,
+      "untracked": 0,
+      "unpushed_commits": "0",
+      "files": [
+        "oid_torch_bridge.py"
+      ]
+    },
+    {
+      "repo": "offline-agents",
+      "branch": "main",
+      "modified": 1,
+      "untracked": 0,
+      "unpushed_commits": "0",
+      "files": [
+        "ermes/bin/tirith"
+      ]
+    },
+    {
+      "repo": "polsia",
+      "branch": "master",
+      "modified": 1,
+      "untracked": 0,
+      "unpushed_commits": "0",
+      "files": [
+        "ata/seen_studies.json"
+      ]
+    },
+    {
+      "repo": "sen-isp-business",
+      "branch": "master",
+      "modified": 1,
+      "untracked": 0,
+      "unpushed_commits": "0",
+      "files": [
+        "ackend/app/routers/llm_proxy.py"
+      ]
+    },
+    {
+      "repo": "sen-isp-pygeofetch",
+      "branch": "master",
+      "modified": 8,
+      "untracked": 0,
+      "unpushed_commits": "0",
+      "files": [
+        "sen_isp/__pycache__/",
+        "sen_isp/config/__pycache__/",
+        "sen_isp/core/__pycache__/",
+        "sen_isp/coverage/__pycache__/",
+        "sen_isp/pipeline/__pycache__/",
+        "sen_isp/providers/__pycache__/",
+        "sen_isp/viz/__pycache__/",
+        "tests/__pycache__/"
+      ]
+    },
+    {
+      "repo": "session-log",
+      "branch": "main",
+      "modified": 0,
+      "untracked": 0,
+      "unpushed_commits": "2",
+      "files": []
+    },
+    {
+      "repo": "shield-kitty",
+      "branch": "master",
+      "modified": 2,
+      "untracked": 0,
+      "unpushed_commits": "0",
+      "files": [
+        "hield-kitty-watch.py",
+        "tests/"
+      ]
+    },
+    {
+      "repo": "skyrim-ai-overhaul",
+      "branch": "master",
+      "modified": 1,
+      "untracked": 0,
+      "unpushed_commits": "0",
+      "files": [
+        "Tools/__pycache__/"
+      ]
+    },
+    {
+      "repo": "steam-linux-optimizations",
+      "branch": "main",
+      "modified": 1,
+      "untracked": 0,
+      "unpushed_commits": "0",
+      "files": [
+        "cripts/gameguard-prepare-network.sh"
+      ]
+    },
+    {
+      "repo": "void-bridge",
+      "branch": "main",
+      "modified": 1,
+      "untracked": 0,
+      "unpushed_commits": "0",
+      "files": [
+        "oid_bridge_token.py"
+      ]
+    },
+    {
+      "repo": "zen-hardening",
+      "branch": "master",
+      "modified": 5,
+      "untracked": 0,
+      "unpushed_commits": "0",
+      "files": [
+        "entinel.py",
+        "RECOVER-ROOT.md",
+        "recover-root-chroot.sh",
+        "repair-root-access.sh",
+        "sentinel.py.pre-nulllock-2026-10-14"
+      ]
+    }
+  ]
+}

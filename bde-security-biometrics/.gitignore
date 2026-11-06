@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.venv/
+
+# signed-repo build output (scripts/sign-repo.sh)
+.repo-build/
+.repo-out/

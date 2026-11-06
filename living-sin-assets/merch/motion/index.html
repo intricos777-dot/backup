@@ -1,0 +1,87 @@
+<!-- Watermark: Living_Sin (intricos777-dot) + AI agents (Hermes, Lia, opencode) - collaborative work -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Living Sin — Theme Motion Reel</title>
+<style>
+  :root{
+    --void:#0A0A0C; --bone:#E8E4DD; --blood:#C8102E;
+    --uv:#B026FF; --acid:#39FF14; --ember:#FF7A00; --chrome:#9AA0A6; --cold:#3D5AFE;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  html,body{height:100%;background:#050507;overflow:hidden;font-family:'Rajdhani',sans-serif}
+  .stage{position:relative;width:100vw;height:100vh;display:flex;align-items:center;justify-content:center}
+  .crest{position:absolute;width:46vmin;height:46vmin;opacity:0;transform:scale(.8) rotate(-8deg);
+    transition:opacity 1.1s ease, transform 1.1s ease}
+  .crest.on{opacity:1;transform:scale(1) rotate(0)}
+  .halo{position:absolute;inset:0;border-radius:50%;filter:blur(26px);opacity:0;transition:opacity 1.1s ease}
+  .crest.on ~ .halo, .stage .halo.on{opacity:.55}
+  .label{position:absolute;bottom:9vh;width:100%;text-align:center;color:var(--bone);
+    font-family:'Oswald',sans-serif;font-weight:700;letter-spacing:.4em;font-size:4.4vmin;
+    text-transform:uppercase;opacity:0;transition:opacity .9s ease}
+  .label.on{opacity:1}
+  .sub{position:absolute;bottom:5vh;width:100%;text-align:center;color:var(--blood);
+    font-weight:700;letter-spacing:.6em;font-size:2.2vmin;opacity:0;transition:opacity .9s ease}
+  .sub.on{opacity:1}
+  /* crest geometry via SVG fill driven by CSS vars through currentColor */
+  .ring{fill:none;stroke:var(--accent);stroke-width:10}
+  .ring2{fill:none;stroke:var(--accent2);stroke-width:5;opacity:.7}
+  .tri{fill:none;stroke:var(--blood);stroke-width:9}
+  .core{fill:none;stroke:var(--accent2);stroke-width:6}
+  @keyframes pulse{0%,100%{filter:drop-shadow(0 0 6px var(--accent))}50%{filter:drop-shadow(0 0 26px var(--accent))}}
+  .crest.on svg{animation:pulse 3.4s ease-in-out infinite}
+  @keyframes spin{to{transform:rotate(360deg)}}
+  .crest.on .spin{animation:spin 26s linear infinite;transform-origin:center}
+</style>
+</head>
+<body>
+<div class="stage" id="stage">
+  <!-- crests injected by JS -->
+  <div class="label" id="label"></div>
+  <div class="sub" id="sub">LIVING SIN</div>
+</div>
+<script>
+const THEMES=[
+  {name:"Neutrality",        a:"#9AA0A6", b:"#3D5AFE", c:"#C8102E"},
+  {name:"Saint / Psycho",    a:"#C8102E", b:"#FFD700", c:"#C8102E"},
+  {name:"Demon / Angel",     a:"#B026FF", b:"#FF7A00", c:"#C8102E"},
+  {name:"Twilight Truth",    a:"#B026FF", b:"#39FF14", c:"#C8102E"},
+  {name:"Static Bloom",      a:"#39FF14", b:"#C8102E", c:"#C8102E"},
+  {name:"Voidlit",           a:"#B026FF", b:"#3D5AFE", c:"#C8102E"},
+  {name:"Ember Halo",        a:"#FF7A00", b:"#C8102E", c:"#C8102E"},
+];
+const stage=document.getElementById('stage');
+const label=document.getElementById('label');
+const sub=document.getElementById('sub');
+const crests=THEMES.map(t=>{
+  const d=document.createElement('div');
+  d.className='crest';
+  d.style.setProperty('--accent',t.a);
+  d.style.setProperty('--accent2',t.b);
+  d.innerHTML=`<svg viewBox="-200 -200 400 400" width="100%" height="100%">
+    <g class="spin">
+      <circle class="ring" r="170"/>
+      <circle class="ring2" r="120"/>
+      <path class="tri" d="M0,-170 L147,98 L-147,98 Z"/>
+      <circle class="core" cy="40" r="64"/>
+      <line x1="0" y1="-170" x2="0" y2="98" stroke="${t.a}" stroke-width="2" opacity=".5"/>
+    </g>
+  </svg>`;
+  stage.insertBefore(d,label);
+  return d;
+});
+let i=0;
+function show(n){
+  crests.forEach((c,k)=>c.classList.toggle('on',k===n));
+  label.textContent=THEMES[n].name;
+  label.classList.toggle('on',true);
+  sub.classList.toggle('on',true);
+  document.documentElement.style.setProperty('--accent',THEMES[n].a);
+}
+show(0);
+setInterval(()=>{ i=(i+1)%THEMES.length; show(i); },3800);
+</script>
+</body>
+</html>

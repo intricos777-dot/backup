@@ -1,0 +1,9 @@
+Copyright (c) 2026 Joshua Allen Cole Scott. All rights reserved.
+
+This tree ships proprietary build tooling and industry-specific systems.
+
+Licensed under the MIT License, the same terms as the rest of this repository.
+See ../../LICENSE for the full text.
+
+(The "Joshua Allen Cole Scott" attribution and the Monero references elsewhere
+in this tree are an inside joke. The licence above is the operative one.)

@@ -1,0 +1,129 @@
+[2026-09-18T11:29:48.474028] [INFO] Work Notice Broker starting up
+[2026-09-18T11:29:48.489505] [INFO] Polling for new notices...
+[2026-09-18T11:29:48.496852] [ERROR] himalaya list failed: error: unexpected argument '--limit' found
+
+Usage: himalaya envelope list --json
+
+For more information, try '--help'.
+
+[2026-09-18T11:29:48.496966] [INFO] Found 0 new notices
+[2026-09-18T11:29:48.497020] [INFO] Cycle complete. Sleeping 30s
+[2026-09-18T11:30:22.882360] [INFO] Work Notice Broker starting up
+[2026-09-18T11:30:22.882849] [INFO] Polling for new notices...
+[2026-09-18T11:30:22.889522] [ERROR] himalaya list failed: error: unexpected argument '--limit' found
+
+Usage: himalaya envelope list --json
+
+For more information, try '--help'.
+
+[2026-09-18T11:30:22.889647] [INFO] Found 0 new notices
+[2026-09-18T11:30:22.889677] [INFO] Cycle complete. Sleeping 30s
+[2026-09-18T11:32:03.962664] [INFO] Work Notice Broker starting up
+[2026-09-18T11:32:03.963165] [INFO] Polling for new notices...
+[2026-09-18T11:32:03.970919] [ERROR] himalaya list failed: 
+[2026-09-18T11:32:03.971018] [INFO] Found 0 new notices
+[2026-09-18T11:32:03.971043] [INFO] Cycle complete. Sleeping 30s
+[2026-09-18T11:48:40.738079] [INFO] Work Notice Broker starting up
+[2026-09-18T11:48:40.738880] [INFO] Polling for new notices...
+[2026-09-18T11:48:41.484157] [ERROR] himalaya list failed: 
+[2026-09-18T11:48:41.484270] [INFO] Found 0 new notices
+[2026-09-18T11:48:41.484297] [INFO] Cycle complete. Sleeping 30s
+2026-10-20 17:48:54,562 [INFO] Work Notice Broker starting up
+2026-10-20 17:48:54,562 [INFO] Validating configuration...
+2026-10-20 17:48:54,562 [INFO] Configuration validated OK
+2026-10-20 17:48:54,562 [INFO] Database initialized: /home/livings/Projects/work-automation/db/work_notices.db
+2026-10-20 17:48:54,567 [WARNING] Initial health check: DEGRADED
+2026-10-20 17:48:54,567 [INFO] Polling for new notices...
+2026-10-20 17:48:54,568 [ERROR] fetch_unread_notices exception: [Errno 2] No such file or directory: 'himalaya'
+2026-10-20 17:48:54,568 [INFO] Found 0 new notices
+2026-10-20 17:48:54,568 [INFO] Cycle complete. Sleeping 30s
+2026-10-20 17:48:59,420 [INFO] Work Notice Broker starting up
+2026-10-20 17:48:59,420 [INFO] Validating configuration...
+2026-10-20 17:48:59,420 [INFO] Configuration validated OK
+2026-10-20 17:48:59,421 [INFO] Database initialized: /home/livings/Projects/work-automation/db/work_notices.db
+2026-10-20 17:48:59,424 [WARNING] Initial health check: DEGRADED
+2026-10-20 17:48:59,424 [INFO] Polling for new notices...
+2026-10-20 17:48:59,425 [ERROR] fetch_unread_notices exception: [Errno 2] No such file or directory: 'himalaya'
+2026-10-20 17:48:59,425 [INFO] Found 0 new notices
+2026-10-20 17:48:59,425 [INFO] Cycle complete. Sleeping 30s
+2026-10-20 17:49:04,391 [INFO] Received SIGTERM, initiating graceful shutdown...
+2026-10-20 17:49:04,570 [INFO] Work Notice Broker shut down gracefully
+2026-10-20 17:49:11,334 [INFO] Received SIGTERM, initiating graceful shutdown...
+2026-10-20 17:49:11,426 [INFO] Work Notice Broker shut down gracefully
+2026-10-20 17:49:11,583 [INFO] Work Notice Broker starting up
+2026-10-20 17:49:11,584 [INFO] Validating configuration...
+2026-10-20 17:49:11,584 [INFO] Configuration validated OK
+2026-10-20 17:49:11,584 [INFO] Database initialized: /home/livings/Projects/work-automation/db/work_notices.db
+2026-10-20 17:49:11,585 [WARNING] Initial health check: DEGRADED
+2026-10-20 17:49:11,585 [INFO] Polling for new notices...
+2026-10-20 17:49:11,586 [ERROR] fetch_unread_notices exception: [Errno 2] No such file or directory: 'himalaya'
+2026-10-20 17:49:11,586 [INFO] Found 0 new notices
+2026-10-20 17:49:11,586 [INFO] Cycle complete. Sleeping 30s
+2026-10-20 17:49:41,591 [INFO] Polling for new notices...
+2026-10-20 17:49:41,593 [ERROR] fetch_unread_notices exception: [Errno 2] No such file or directory: 'himalaya'
+2026-10-20 17:49:41,593 [INFO] Found 0 new notices
+2026-10-20 17:49:41,593 [INFO] Cycle complete. Sleeping 30s
+2026-10-20 17:50:11,595 [INFO] Polling for new notices...
+2026-10-20 17:50:11,596 [ERROR] fetch_unread_notices exception: [Errno 2] No such file or directory: 'himalaya'
+2026-10-20 17:50:11,596 [INFO] Found 0 new notices
+2026-10-20 17:50:11,596 [INFO] Cycle complete. Sleeping 30s
+2026-10-20 17:50:41,600 [INFO] Polling for new notices...
+2026-10-20 17:50:41,601 [ERROR] fetch_unread_notices exception: [Errno 2] No such file or directory: 'himalaya'
+2026-10-20 17:50:41,601 [INFO] Found 0 new notices
+2026-10-20 17:50:41,601 [INFO] Cycle complete. Sleeping 30s
+2026-10-20 17:51:11,605 [INFO] Polling for new notices...
+2026-10-20 17:51:11,605 [ERROR] fetch_unread_notices exception: [Errno 2] No such file or directory: 'himalaya'
+2026-10-20 17:51:11,606 [INFO] Found 0 new notices
+2026-10-20 17:51:11,606 [INFO] Cycle complete. Sleeping 30s
+2026-10-20 17:51:41,608 [INFO] Polling for new notices...
+2026-10-20 17:51:41,612 [ERROR] fetch_unread_notices exception: [Errno 2] No such file or directory: 'himalaya'
+2026-10-20 17:51:41,612 [INFO] Found 0 new notices
+2026-10-20 17:51:41,612 [INFO] Cycle complete. Sleeping 30s
+2026-10-20 17:52:11,616 [INFO] Polling for new notices...
+2026-10-20 17:52:11,883 [ERROR] fetch_unread_notices exception: [Errno 2] No such file or directory: 'himalaya'
+2026-10-20 17:52:11,883 [INFO] Found 0 new notices
+2026-10-20 17:52:11,883 [INFO] Cycle complete. Sleeping 30s
+2026-10-20 17:52:41,886 [INFO] Polling for new notices...
+2026-10-20 17:52:41,886 [ERROR] fetch_unread_notices exception: [Errno 2] No such file or directory: 'himalaya'
+2026-10-20 17:52:41,886 [INFO] Found 0 new notices
+2026-10-20 17:52:41,886 [INFO] Cycle complete. Sleeping 30s
+2026-10-20 17:53:11,888 [INFO] Polling for new notices...
+2026-10-20 17:53:11,889 [ERROR] fetch_unread_notices exception: [Errno 2] No such file or directory: 'himalaya'
+2026-10-20 17:53:11,889 [INFO] Found 0 new notices
+2026-10-20 17:53:11,889 [INFO] Cycle complete. Sleeping 30s
+2026-10-20 17:53:41,892 [INFO] Polling for new notices...
+2026-10-20 17:53:41,892 [ERROR] fetch_unread_notices exception: [Errno 2] No such file or directory: 'himalaya'
+2026-10-20 17:53:41,892 [INFO] Found 0 new notices
+2026-10-20 17:53:41,892 [INFO] Cycle complete. Sleeping 30s
+2026-10-20 17:54:11,895 [INFO] Polling for new notices...
+2026-10-20 17:54:11,976 [ERROR] fetch_unread_notices exception: [Errno 2] No such file or directory: 'himalaya'
+2026-10-20 17:54:11,976 [INFO] Found 0 new notices
+2026-10-20 17:54:11,976 [INFO] Cycle complete. Sleeping 30s
+2026-10-20 17:54:41,979 [INFO] Polling for new notices...
+2026-10-20 17:54:41,979 [ERROR] fetch_unread_notices exception: [Errno 2] No such file or directory: 'himalaya'
+2026-10-20 17:54:41,979 [INFO] Found 0 new notices
+2026-10-20 17:54:41,979 [INFO] Cycle complete. Sleeping 30s
+2026-10-20 17:55:11,982 [INFO] Polling for new notices...
+2026-10-20 17:55:11,982 [ERROR] fetch_unread_notices exception: [Errno 2] No such file or directory: 'himalaya'
+2026-10-20 17:55:11,982 [INFO] Found 0 new notices
+2026-10-20 17:55:11,982 [INFO] Cycle complete. Sleeping 30s
+2026-10-20 17:55:41,987 [INFO] Polling for new notices...
+2026-10-20 17:55:41,988 [ERROR] fetch_unread_notices exception: [Errno 2] No such file or directory: 'himalaya'
+2026-10-20 17:55:41,988 [INFO] Found 0 new notices
+2026-10-20 17:55:41,988 [INFO] Cycle complete. Sleeping 30s
+2026-10-20 17:56:11,992 [INFO] Polling for new notices...
+2026-10-20 17:56:11,993 [ERROR] fetch_unread_notices exception: [Errno 2] No such file or directory: 'himalaya'
+2026-10-20 17:56:11,993 [INFO] Found 0 new notices
+2026-10-20 17:56:11,993 [INFO] Cycle complete. Sleeping 30s
+2026-10-20 17:56:41,997 [INFO] Polling for new notices...
+2026-10-20 17:56:41,998 [ERROR] fetch_unread_notices exception: [Errno 2] No such file or directory: 'himalaya'
+2026-10-20 17:56:41,999 [INFO] Found 0 new notices
+2026-10-20 17:56:41,999 [INFO] Cycle complete. Sleeping 30s
+2026-10-20 17:57:12,005 [INFO] Polling for new notices...
+2026-10-20 17:57:12,008 [ERROR] fetch_unread_notices exception: [Errno 2] No such file or directory: 'himalaya'
+2026-10-20 17:57:12,008 [INFO] Found 0 new notices
+2026-10-20 17:57:12,008 [INFO] Cycle complete. Sleeping 30s
+2026-10-20 17:57:42,025 [INFO] Polling for new notices...
+2026-10-20 17:57:42,063 [ERROR] fetch_unread_notices exception: [Errno 2] No such file or directory: 'himalaya'
+2026-10-20 17:57:42,063 [INFO] Found 0 new notices
+2026-10-20 17:57:42,063 [INFO] Cycle complete. Sleeping 30s

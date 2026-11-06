@@ -1,0 +1,13 @@
+<!-- Watermark: Living_Sin (intricos777-dot) + AI agents (Hermes, Lia, opencode) - collaborative work -->
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="1000" viewBox="0 0 900 1000">
+        <rect width="900" height="1000" fill="#15151a"/>
+        <path d="M270.0,120.0 L378.0,80.0 Q450.0,140.0 522.0,80.0 L630.0,120.0 L738.0,220.0 L666.0,340.0 L612.0,280.0 L612.0,920.0 L288.0,920.0 L288.0,280.0 L234.0,340.0 L162.0,220.0 Z" fill="#0A0A0C" stroke="#9AA0A6" stroke-width="3"/>
+        
+        <circle cx="450" cy="540" r="220" fill="none" stroke="#9AA0A6" stroke-width="10"/>
+        <circle cx="450" cy="540" r="160" fill="none" stroke="#3D5AFE" stroke-width="3" opacity="0.7"/>
+        <circle cx="450" cy="540" r="120" fill="none" stroke="#9AA0A6" stroke-width="2" opacity="0.5"/>
+        <line x1="190" y1="540" x2="220" y2="540" stroke="#9AA0A6" stroke-width="4"/><rect x="150" y="536" width="40" height="8" fill="#9AA0A6"/>
+        <circle cx="450" cy="540" r="40" fill="none" stroke="#3D5AFE" stroke-width="6"/>
+        <line x1="680" y1="540" x2="750" y2="540" stroke="#9AA0A6" stroke-width="6"/>
+        <text x="450" y="930.0" fill="#9AA0A6" font-family="Oswald, sans-serif" font-size="34" font-weight="700" letter-spacing="6" text-anchor="middle">NEUTRALITY</text>
+        </svg>

@@ -1,0 +1,55 @@
+# ===== Living Sin UI — sensitive-build & leak guard =====
+# Never commit secrets, keys, credentials, venvs, or home spill.
+
+# Secrets / credentials
+*.key
+*.pem
+*.p12
+*.env
+.env.*
+secrets.*
+credentials*
+*A.I. stuffs*
+**/A.I. stuffs/**
+mcp.json
+**/mcp.json
+*.token
+id_rsa
+id_ed25519
+strapi-*.json
+
+# API key filename patterns
+*API*.txt
+*APi*.txt
+*apikey*
+*secret*
+
+# Virtual envs / deps
+venv/
+.venv/
+agent-node-venv/
+node_modules/
+__pycache__/
+*.pyc
+
+# Build artifacts
+dist/
+build/
+*.egg-info/
+release/
+out/
+
+# OS / editor cruft
+.DS_Store
+*.swp
+.cache/
+
+# Installed live-dotfile copies (we ship source, not the user's live home)
+/home/
+/root/
+~/
+**/~/
+
+# Large binaries we don't version (PNGs are fine to ship; exclude only huge)
+*.iso
+*.img

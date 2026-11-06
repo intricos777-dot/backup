@@ -1,0 +1,26 @@
+# Build
+build/
+Build/
+*.o
+*.obj
+*.dll
+*.lib
+*.a
+*.exp
+*.pdb
+*.ilk
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+CMakeUserPresets.json
+
+# OS
+.DS_Store
+Thumbs.db
+
+# OBSE SDK (downloaded separately)
+obse_sdk/

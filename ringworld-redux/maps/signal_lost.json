@@ -1,0 +1,37 @@
+{
+  "mission_id": "signal_lost",
+  "name": "Signal Lost",
+  "description": "Deep-field reconnaissance of an anomalous ringworld fragment. Lia's signal degrades as reality warps around the construct core. The operative must maintain cohesion while the environment rewrites itself.",
+  "map": "maps/signal_lost.json",
+  "spawn": {"x": 0.0, "y": 0.0, "z": 0.0},
+  "objectives": [
+    {"id": 1, "description": "Establish uplink to Oracle Prime", "completed": false},
+    {"id": 2, "description": "Survive the seeker bot swarm", "completed": false},
+    {"id": 3, "description": "Reach the Oracle chamber", "completed": false},
+    {"id": 4, "description": "Decrypt the Oracle warning", "completed": false},
+    {"id": 5, "description": "Escape the collapsing chamber", "completed": false}
+  ],
+  "waypoints": [
+    {"id": 1, "position": {"x": 5.0, "y": 0.0, "z": 2.0}, "radius": 2.0},
+    {"id": 2, "position": {"x": 15.0, "y": 0.0, "z": 0.0}, "radius": 3.0},
+    {"id": 3, "position": {"x": 25.0, "y": 2.0, "z": -5.0}, "radius": 2.5},
+    {"id": 4, "position": {"x": 35.0, "y": 0.0, "z": 0.0}, "radius": 2.0},
+    {"id": 5, "position": {"x": 50.0, "y": 0.0, "z": 10.0}, "radius": 3.0}
+  ],
+  "dialogue": [
+    {"trigger": "on_spawn", "speaker": "Lia", "line": "Signal lost. I'm rerouting through the ring's backbone. This fragment feels... ancient. Like a save file from a corrupted playthrough."},
+    {"trigger": "objective_1_complete", "speaker": "Oracle Prime", "line": "Contact established. You are not the first to wake here. The ring remembers every failed run."},
+    {"trigger": "objective_2_complete", "speaker": "Lia", "line": "Seeker swarm neutralized. These bots are hunting signatures—ours specifically."},
+    {"trigger": "objective_3_complete", "speaker": "Oracle Prime", "line": "The chamber is sealed. The warning inside is meant for the Demon. Not Master Chief—Demon."},
+    {"trigger": "objective_4_complete", "speaker": "Oracle Shade", "line": "Interference detected. The ring is rewriting its own geometry. If you linger, you will be archived."},
+    {"trigger": "objective_5_complete", "speaker": "Lia", "line": "Chamber collapsing. I'm locking onto your beacon. Do not let go."}
+  ],
+  "easter_eggs": [
+    {"trigger": "ce_release_bug", "name": "CE Release Bug", "description": "Fourth-wall break: the game acknowledges it is a build with known issues."}
+  ],
+  "enemies": [
+    {"type": "seeker_bot", "count": 3, "position": {"x": 12.0, "y": 0.0, "z": 0.0}},
+    {"type": "alien_grunt", "count": 2, "position": {"x": 20.0, "y": 0.0, "z": 5.0}},
+    {"type": "alien_commander", "count": 1, "position": {"x": 35.0, "y": 0.0, "z": 0.0}}
+  ]
+}

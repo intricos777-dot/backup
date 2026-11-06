@@ -1,0 +1,20 @@
+# BDE Security Biometrics — Python runtime dependencies
+#
+# These replace the vendored .venv/ tree that used to be committed to this
+# repository. Vendoring copies other people's source into your git history;
+# declaring them here fetches the same code at install time and leaves their
+# code out of your repository entirely.
+#
+# Versions are the ones the removed .venv carried, pinned for reproducibility.
+#   numpy       2.4.6  (was .venv/lib/python3.11/site-packages/numpy)
+#   sounddevice 0.5.6  (was .venv/lib/python3.11/site-packages/sounddevice)
+#
+# cffi and pycparser arrive transitively via sounddevice; pip resolves them.
+#
+# Install with:  ./scripts/bootstrap-venv.sh
+#
+# Note: sounddevice needs PortAudio at runtime (libportaudio.so.2):
+#   Arch:  sudo pacman -S portaudio
+
+numpy==2.4.6
+sounddevice==0.5.6

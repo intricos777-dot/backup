@@ -1,0 +1,204 @@
+<!-- Watermark: Living_Sin (intricos777-dot) + AI agents (Hermes, Lia, opencode) - collaborative work -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LIVING SIN — Official Merch</title>
+  <meta name="description" content="Official Living Sin gothic gaming merchandise. Premium tees, hoodies, and channel posters. @Living_Sin.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;600;700&family=Rajdhani:wght@400;500;600;700&family=Metal+Mania&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --void: #0A0A0C;
+      --secondary: #1A1418;
+      --smoke: #2A242A;
+      --bone: #E8E4DD;
+      --blood: #C8102E;
+      --hellfire: #FF3D00;
+      --chrome: #9AA0A6;
+      --ultraviolet: #B026FF;
+      --acid: #39FF14;
+      --ember: #FF7A00;
+      --gold: #FFD700;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: 'Rajdhani', sans-serif;
+      background: var(--void);
+      color: var(--bone);
+      line-height: 1.5;
+      letter-spacing: 0.02em;
+      background-image:
+        radial-gradient(ellipse at 20% 0%, rgba(200,16,46,0.08) 0%, transparent 55%),
+        radial-gradient(ellipse at 80% 20%, rgba(176,38,255,0.06) 0%, transparent 50%),
+        radial-gradient(ellipse at 50% 100%, rgba(57,255,20,0.04) 0%, transparent 50%);
+      min-height: 100vh;
+    }
+    header {
+      padding: 3rem 2rem 2rem;
+      text-align: center;
+      border-bottom: 1px solid var(--smoke);
+      position: relative;
+    }
+    header .crest {
+      font-family: 'Metal Mania', cursive;
+      font-size: 3.5rem;
+      color: var(--bone);
+      text-shadow: 0 0 18px rgba(200,16,46,0.6);
+      letter-spacing: 0.02em;
+    }
+    header p { color: var(--chrome); margin-top: 0.5rem; font-weight: 600; letter-spacing: 0.22em; text-transform: uppercase; font-size: 0.8rem; }
+    .container { max-width: 1200px; margin: 0 auto; padding: 2.5rem 1.5rem; }
+    .products { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 1.5rem; }
+    .card {
+      background: var(--secondary);
+      border: 1px solid var(--smoke);
+      border-radius: 8px;
+      overflow: hidden;
+      transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+      display: flex; flex-direction: column;
+    }
+    .card:hover { transform: translateY(-4px); border-color: var(--blood); box-shadow: 0 0 14px rgba(200,16,46,0.25); }
+    .card img { width: 100%; height: 280px; object-fit: cover; background: #121014; display: block; }
+    .card-body { padding: 1.25rem; display: flex; flex-direction: column; flex: 1; }
+    .card h3 { font-family: 'Oswald', sans-serif; font-size: 1.15rem; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; }
+    .card .desc { color: var(--chrome); font-size: 0.9rem; margin-top: 0.35rem; flex: 1; }
+    .card .price { color: var(--acid); font-weight: 700; font-size: 1.3rem; margin-top: 0.6rem; }
+    .card .price .old { color: var(--smoke); text-decoration: line-through; font-weight: 500; font-size: 0.9rem; margin-right: 0.4rem; }
+    .actions { margin-top: 1rem; display: grid; gap: 0.5rem; }
+    .btn {
+      display: inline-block; width: 100%;
+      padding: 0.7rem 1rem; border: 0; border-radius: 2px;
+      font-family: 'Rajdhani', sans-serif; font-weight: 700;
+      letter-spacing: 0.22em; text-transform: uppercase; font-size: 0.78rem;
+      text-decoration: none; text-align: center; cursor: pointer;
+      transition: background 0.2s ease, color 0.2s ease;
+    }
+    .btn-buy { background: var(--blood); color: var(--bone); }
+    .btn-buy:hover { background: var(--hellfire); color: var(--void); box-shadow: 0 0 12px rgba(255,61,0,0.4); }
+    .btn-paypal { background: #ffc439; color: #111; }
+    .btn-paypal:hover { background: #e2b235; }
+    .store-note {
+      text-align: center; color: var(--chrome);
+      margin-top: 2.5rem; padding: 1rem; font-size: 0.9rem;
+      border: 1px solid var(--smoke); border-radius: 4px;
+      background: rgba(26,20,24,0.6);
+    }
+    .store-note b { color: var(--bone); }
+    footer {
+      text-align: center; padding: 2rem;
+      border-top: 1px solid var(--smoke);
+      color: var(--smoke); font-size: 0.8rem; letter-spacing: 0.22em; text-transform: uppercase;
+    }
+    footer a { color: var(--chrome); text-decoration: none; }
+    footer a:hover { color: var(--blood); }
+    .badge { display: inline-block; padding: 0.25rem 0.6rem; border: 1px solid var(--blood); color: var(--blood); border-radius: 2px; font-size: 0.7rem; letter-spacing: 0.2em; text-transform: uppercase; margin-top: 0.5rem; }
+    .success-banner {
+      background: rgba(57,255,20,0.12); color: var(--acid);
+      text-align: center; padding: 0.9rem 1rem;
+      border-bottom: 1px solid var(--acid); font-weight: 600; letter-spacing: 0.06em;
+    }
+    .success-banner a { color: var(--acid); text-decoration: none; float: right; font-size: 1.2rem; }
+    @media (max-width: 640px) {
+      header .crest { font-size: 2.5rem; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="crest">LIVING SIN</div>
+    <p>Official Merch — @Living_Sin</p>
+  </header>
+
+  <main class="container">
+    <div class="products" id="products"></div>
+
+    <div class="store-note">
+      All proceeds support <b>Living Sin</b> — the channel that took down <b>letmesoloher</b>. &nbsp;|&nbsp;
+      Payments via PayPal to <b>intricos777@gmail.com</b>. Crypto &amp; card checkout coming to the full store.
+    </div>
+  </main>
+
+  <footer>
+    <a href="https://www.youtube.com/@Living_Sin">YouTube</a> &nbsp;·&nbsp;
+    <a href="https://intricos777-dot.github.io/gaming-portfolio/">Portfolio</a>
+  </footer>
+
+  <script>
+    const PAYPAL_BUSINESS = "intricos777@gmail.com";
+    const RETURN_URL = "https://intricos777-dot.github.io/living-sin-merch/";
+    const BASE = "https://intricos777-dot.github.io/living-sin-merch/";
+
+    const params = new URLSearchParams(window.location.search);
+    if (params.get("success") === "1") {
+      const banner = document.createElement("div");
+      banner.className = "success-banner";
+      banner.innerHTML = "Order received — thank you! Your payment is being processed via PayPal. <a href='" + BASE + "'>&times;</a>";
+      document.body.prepend(banner);
+    }
+
+    const PRODUCTS = [
+      {
+        id: "tshirt",
+        name: "Living Sin Tee",
+        desc: "Premium cotton, oversized gothic cut. Sigil crest, O-ring hardware, neon underglow. Limited run.",
+        price: 25.00,
+        oldPrice: 34.99,
+        image: "assets/merch/01-neutrality_shirt.png",
+        badge: "BESTSELLER"
+      },
+      {
+        id: "hoodie",
+        name: "Living Sin Hoodie",
+        desc: "Tournament-grade fleece. Embroidered crest, heavy drawcords, distressed bone print. Built for long sessions.",
+        price: 45.00,
+        oldPrice: 59.99,
+        image: "assets/merch/05-static-bloom_shirt.png",
+        badge: "LIMITED"
+      },
+      {
+        id: "poster",
+        name: "Channel Poster",
+        desc: "Full-bleed 24x36 gothic poster. The classic Living Sin crest in ink-on-void.",
+        price: 15.00,
+        oldPrice: 19.99,
+        image: "assets/merch/07-ember-halo_poster.png",
+        badge: "NEW"
+      }
+    ];
+
+    function paypalUrl(product) {
+      return "https://www.paypal.com/cgi-bin/webscr" +
+        "?cmd=_xclick" +
+        "&business=" + encodeURIComponent(PAYPAL_BUSINESS) +
+        "&item_name=" + encodeURIComponent("Living Sin — " + product.name) +
+        "&amount=" + product.price.toFixed(2) +
+        "&currency_code=USD" +
+        "&return=" + encodeURIComponent(RETURN_URL + "?success=1") +
+        "&cancel_return=" + encodeURIComponent(RETURN_URL);
+    }
+
+    function render() {
+      const grid = document.getElementById("products");
+      grid.innerHTML = PRODUCTS.map(p => `
+        <article class="card">
+          <img src="${BASE}${p.image}" alt="${p.name}" loading="lazy">
+          <div class="card-body">
+            <h3>${p.name}</h3>
+            ${p.badge ? `<span class="badge">${p.badge}</span>` : ""}
+            <p class="desc">${p.desc}</p>
+            <div class="price"><span class="old">$${p.oldPrice.toFixed(2)}</span>$${p.price.toFixed(2)}</div>
+            <div class="actions">
+              <a class="btn btn-buy" href="${paypalUrl(p)}" target="_blank" rel="noopener">Buy Now — PayPal</a>
+            </div>
+          </div>
+        </article>
+      `).join("");
+    }
+    render();
+  </script>
+</body>
+</html>

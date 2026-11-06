@@ -1,0 +1,226 @@
+--- grub btrfs snapshot entries ---
+1:menuentry '|         Date        |         Snapshot         | Type |                                Description                               |' { echo }
+2:submenu '| 2026-10-31 15:59:51 | @/.snapshots/73/snapshot | pre  | pacman -S --noconfirm ollama                                             |' {
+3:    submenu '| 2026-10-31 15:59:51 | @/.snapshots/73/snapshot | pre | pacman -S --noconfirm ollama |' { echo }
+5:    menuentry '  vmlinuz-linux-zen & initramfs-linux-zen-fallback.img' --class snapshots --class gnu-linux --class gnu --class os $menuentry_id_option 'gnulinux-snapshots-8c351024-9d7a-40fe-b1fe-1742285ff430' {
+16:        echo 'Loading Snapshot: 2026-10-31 15:59:51 @/.snapshots/73/snapshot'
+18:        linux "/@/.snapshots/73/snapshot/boot/vmlinuz-linux-zen" root=UUID=8c351024-9d7a-40fe-b1fe-1742285ff430  quiet rd.luks.uuid=fa71b567-8be7-41c8-bd12-23873e022fc2 loglevel=3 loglevel=7 verbose systemd.show_status=1  rootflags=defaults,noatime,compress=zstd,subvol="@/.snapshots/73/snapshot"
+20:        initrd "/@/.snapshots/73/snapshot/boot/initramfs-linux-zen-fallback.img"
+23:    menuentry '  vmlinuz-linux-zen & initramfs-linux-zen.img' --class snapshots --class gnu-linux --class gnu --class os $menuentry_id_option 'gnulinux-snapshots-8c351024-9d7a-40fe-b1fe-1742285ff430' {
+34:        echo 'Loading Snapshot: 2026-10-31 15:59:51 @/.snapshots/73/snapshot'
+36:        linux "/@/.snapshots/73/snapshot/boot/vmlinuz-linux-zen" root=UUID=8c351024-9d7a-40fe-b1fe-1742285ff430  quiet rd.luks.uuid=fa71b567-8be7-41c8-bd12-23873e022fc2 loglevel=3 loglevel=7 verbose systemd.show_status=1  rootflags=defaults,noatime,compress=zstd,subvol="@/.snapshots/73/snapshot"
+38:        initrd "/@/.snapshots/73/snapshot/boot/initramfs-linux-zen.img"
+41:submenu '| 2026-10-31 15:26:17 | @/.snapshots/72/snapshot | post | alsa-plugins lib32-alsa-plugins lib32-fontconfig lib32-freetype2 lib32-l |' {
+42:    submenu '| 2026-10-31 15:26:17 | @/.snapshots/72/snapshot | post | alsa-plugins lib32-alsa-plugins lib32-fontconfig lib32-freetype2 lib32-l |' { echo }
+44:    menuentry '  vmlinuz-linux-zen & initramfs-linux-zen-fallback.img' --class snapshots --class gnu-linux --class gnu --class os $menuentry_id_option 'gnulinux-snapshots-8c351024-9d7a-40fe-b1fe-1742285ff430' {
+55:        echo 'Loading Snapshot: 2026-10-31 15:26:17 @/.snapshots/72/snapshot'
+57:        linux "/@/.snapshots/72/snapshot/boot/vmlinuz-linux-zen" root=UUID=8c351024-9d7a-40fe-b1fe-1742285ff430  quiet rd.luks.uuid=fa71b567-8be7-41c8-bd12-23873e022fc2 loglevel=3 loglevel=7 verbose systemd.show_status=1  rootflags=defaults,noatime,compress=zstd,subvol="@/.snapshots/72/snapshot"
+59:        initrd "/@/.snapshots/72/snapshot/boot/initramfs-linux-zen-fallback.img"
+62:    menuentry '  vmlinuz-linux-zen & initramfs-linux-zen.img' --class snapshots --class gnu-linux --class gnu --class os $menuentry_id_option 'gnulinux-snapshots-8c351024-9d7a-40fe-b1fe-1742285ff430' {
+73:        echo 'Loading Snapshot: 2026-10-31 15:26:17 @/.snapshots/72/snapshot'
+75:        linux "/@/.snapshots/72/snapshot/boot/vmlinuz-linux-zen" root=UUID=8c351024-9d7a-40fe-b1fe-1742285ff430  quiet rd.luks.uuid=fa71b567-8be7-41c8-bd12-23873e022fc2 loglevel=3 loglevel=7 verbose systemd.show_status=1  rootflags=defaults,noatime,compress=zstd,subvol="@/.snapshots/72/snapshot"
+77:        initrd "/@/.snapshots/72/snapshot/boot/initramfs-linux-zen.img"
+80:submenu '| 2026-10-31 15:26:11 | @/.snapshots/71/snapshot | pre  | pacman --sync -- steam                                                   |' {
+81:    submenu '| 2026-10-31 15:26:11 | @/.snapshots/71/snapshot | pre | pacman --sync -- steam |' { echo }
+83:    menuentry '  vmlinuz-linux-zen & initramfs-linux-zen-fallback.img' --class snapshots --class gnu-linux --class gnu --class os $menuentry_id_option 'gnulinux-snapshots-8c351024-9d7a-40fe-b1fe-1742285ff430' {
+94:        echo 'Loading Snapshot: 2026-10-31 15:26:11 @/.snapshots/71/snapshot'
+96:        linux "/@/.snapshots/71/snapshot/boot/vmlinuz-linux-zen" root=UUID=8c351024-9d7a-40fe-b1fe-1742285ff430  quiet rd.luks.uuid=fa71b567-8be7-41c8-bd12-23873e022fc2 loglevel=3 loglevel=7 verbose systemd.show_status=1  rootflags=defaults,noatime,compress=zstd,subvol="@/.snapshots/71/snapshot"
+98:        initrd "/@/.snapshots/71/snapshot/boot/initramfs-linux-zen-fallback.img"
+101:    menuentry '  vmlinuz-linux-zen & initramfs-linux-zen.img' --class snapshots --class gnu-linux --class gnu --class os $menuentry_id_option 'gnulinux-snapshots-8c351024-9d7a-40fe-b1fe-1742285ff430' {
+112:        echo 'Loading Snapshot: 2026-10-31 15:26:11 @/.snapshots/71/snapshot'
+114:        linux "/@/.snapshots/71/snapshot/boot/vmlinuz-linux-zen" root=UUID=8c351024-9d7a-40fe-b1fe-1742285ff430  quiet rd.luks.uuid=fa71b567-8be7-41c8-bd12-23873e022fc2 loglevel=3 loglevel=7 verbose systemd.show_status=1  rootflags=defaults,noatime,compress=zstd,subvol="@/.snapshots/71/snapshot"
+116:        initrd "/@/.snapshots/71/snapshot/boot/initramfs-linux-zen.img"
+119:submenu '| 2026-10-26 16:12:46 | @/.snapshots/70/snapshot | post | gemini-cli                                                               |' {
+120:    submenu '| 2026-10-26 16:12:46 | @/.snapshots/70/snapshot | post | gemini-cli |' { echo }
+122:    menuentry '  vmlinuz-linux-zen & initramfs-linux-zen-fallback.img' --class snapshots --class gnu-linux --class gnu --class os $menuentry_id_option 'gnulinux-snapshots-8c351024-9d7a-40fe-b1fe-1742285ff430' {
+133:        echo 'Loading Snapshot: 2026-10-26 16:12:46 @/.snapshots/70/snapshot'
+135:        linux "/@/.snapshots/70/snapshot/boot/vmlinuz-linux-zen" root=UUID=8c351024-9d7a-40fe-b1fe-1742285ff430  quiet rd.luks.uuid=fa71b567-8be7-41c8-bd12-23873e022fc2 loglevel=3 loglevel=7 verbose systemd.show_status=1  rootflags=defaults,noatime,compress=zstd,subvol="@/.snapshots/70/snapshot"
+137:        initrd "/@/.snapshots/70/snapshot/boot/initramfs-linux-zen-fallback.img"
+140:    menuentry '  vmlinuz-linux-zen & initramfs-linux-zen.img' --class snapshots --class gnu-linux --class gnu --class os $menuentry_id_option 'gnulinux-snapshots-8c351024-9d7a-40fe-b1fe-1742285ff430' {
+151:        echo 'Loading Snapshot: 2026-10-26 16:12:46 @/.snapshots/70/snapshot'
+153:        linux "/@/.snapshots/70/snapshot/boot/vmlinuz-linux-zen" root=UUID=8c351024-9d7a-40fe-b1fe-1742285ff430  quiet rd.luks.uuid=fa71b567-8be7-41c8-bd12-23873e022fc2 loglevel=3 loglevel=7 verbose systemd.show_status=1  rootflags=defaults,noatime,compress=zstd,subvol="@/.snapshots/70/snapshot"
+155:        initrd "/@/.snapshots/70/snapshot/boot/initramfs-linux-zen.img"
+158:submenu '| 2026-10-26 16:12:45 | @/.snapshots/69/snapshot | pre  | pacman -S gemini-cli                                                     |' {
+159:    submenu '| 2026-10-26 16:12:45 | @/.snapshots/69/snapshot | pre | pacman -S gemini-cli |' { echo }
+161:    menuentry '  vmlinuz-linux-zen & initramfs-linux-zen-fallback.img' --class snapshots --class gnu-linux --class gnu --class os $menuentry_id_option 'gnulinux-snapshots-8c351024-9d7a-40fe-b1fe-1742285ff430' {
+172:        echo 'Loading Snapshot: 2026-10-26 16:12:45 @/.snapshots/69/snapshot'
+174:        linux "/@/.snapshots/69/snapshot/boot/vmlinuz-linux-zen" root=UUID=8c351024-9d7a-40fe-b1fe-1742285ff430  quiet rd.luks.uuid=fa71b567-8be7-41c8-bd12-23873e022fc2 loglevel=3 loglevel=7 verbose systemd.show_status=1  rootflags=defaults,noatime,compress=zstd,subvol="@/.snapshots/69/snapshot"
+176:        initrd "/@/.snapshots/69/snapshot/boot/initramfs-linux-zen-fallback.img"
+179:    menuentry '  vmlinuz-linux-zen & initramfs-linux-zen.img' --class snapshots --class gnu-linux --class gnu --class os $menuentry_id_option 'gnulinux-snapshots-8c351024-9d7a-40fe-b1fe-1742285ff430' {
+190:        echo 'Loading Snapshot: 2026-10-26 16:12:45 @/.snapshots/69/snapshot'
+192:        linux "/@/.snapshots/69/snapshot/boot/vmlinuz-linux-zen" root=UUID=8c351024-9d7a-40fe-b1fe-1742285ff430  quiet rd.luks.uuid=fa71b567-8be7-41c8-bd12-23873e022fc2 loglevel=3 loglevel=7 verbose systemd.show_status=1  rootflags=defaults,noatime,compress=zstd,subvol="@/.snapshots/69/snapshot"
+194:        initrd "/@/.snapshots/69/snapshot/boot/initramfs-linux-zen.img"
+197:submenu '| 2026-10-26 13:22:11 | @/.snapshots/68/snapshot | post | github-cli                                                               |' {
+198:    submenu '| 2026-10-26 13:22:11 | @/.snapshots/68/snapshot | post | github-cli |' { echo }
+200:    menuentry '  vmlinuz-linux-zen & initramfs-linux-zen-fallback.img' --class snapshots --class gnu-linux --class gnu --class os $menuentry_id_option 'gnulinux-snapshots-8c351024-9d7a-40fe-b1fe-1742285ff430' {
+211:        echo 'Loading Snapshot: 2026-10-26 13:22:11 @/.snapshots/68/snapshot'
+213:        linux "/@/.snapshots/68/snapshot/boot/vmlinuz-linux-zen" root=UUID=8c351024-9d7a-40fe-b1fe-1742285ff430  quiet rd.luks.uuid=fa71b567-8be7-41c8-bd12-23873e022fc2 loglevel=3 loglevel=7 verbose systemd.show_status=1  rootflags=defaults,noatime,compress=zstd,subvol="@/.snapshots/68/snapshot"
+215:        initrd "/@/.snapshots/68/snapshot/boot/initramfs-linux-zen-fallback.img"
+218:    menuentry '  vmlinuz-linux-zen & initramfs-linux-zen.img' --class snapshots --class gnu-linux --class gnu --class os $menuentry_id_option 'gnulinux-snapshots-8c351024-9d7a-40fe-b1fe-1742285ff430' {
+229:        echo 'Loading Snapshot: 2026-10-26 13:22:11 @/.snapshots/68/snapshot'
+231:        linux "/@/.snapshots/68/snapshot/boot/vmlinuz-linux-zen" root=UUID=8c351024-9d7a-40fe-b1fe-1742285ff430  quiet rd.luks.uuid=fa71b567-8be7-41c8-bd12-23873e022fc2 loglevel=3 loglevel=7 verbose systemd.show_status=1  rootflags=defaults,noatime,compress=zstd,subvol="@/.snapshots/68/snapshot"
+--- grub file metadata ---
+600 root root 10932 2026-10-24 15:29:07.742821051 -0700 /boot/grub/grub.cfg
+644 root root 30288 2026-10-31 15:59:51.954686585 -0700 /boot/grub/grub-btrfs.cfg
+644 root root 1024 2026-10-24 09:03:10.924661083 -0700 /boot/grub/grubenv
+--- grubenv strings ---
+# GRUB Environment Block
+# WARNING: Do not edit this file by tools other than grub-editenv!!!
+##################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################################
+--- /etc/fstab ---
+# /etc/fstab: static file system information.
+#
+# Use 'blkid' to print the universally unique identifier for a device; this may
+# be used with UUID= as a more robust way to name devices that works even if
+# disks are added and removed. See fstab(5).
+#
+# <file system>             <mount point>  <type>  <options>  <dump>  <pass>
+UUID=F54B-53CA                            /boot/efi      vfat    defaults,umask=0077 0 2
+/dev/mapper/luks-fa71b567-8be7-41c8-bd12-23873e022fc2 /              btrfs   subvol=/@,defaults,noatime,compress=zstd 0 0
+/dev/mapper/luks-fa71b567-8be7-41c8-bd12-23873e022fc2 /home          btrfs   subvol=/@home,defaults,noatime,compress=zstd 0 0
+/dev/mapper/luks-fa71b567-8be7-41c8-bd12-23873e022fc2 /root          btrfs   subvol=/@root,defaults,noatime,compress=zstd 0 0
+/dev/mapper/luks-fa71b567-8be7-41c8-bd12-23873e022fc2 /srv           btrfs   subvol=/@srv,defaults,noatime,compress=zstd 0 0
+/dev/mapper/luks-fa71b567-8be7-41c8-bd12-23873e022fc2 /var/cache     btrfs   subvol=/@cache,defaults,noatime,compress=zstd 0 0
+/dev/mapper/luks-fa71b567-8be7-41c8-bd12-23873e022fc2 /var/log       btrfs   subvol=/@log,defaults,noatime,compress=zstd 0 0
+/dev/mapper/luks-fa71b567-8be7-41c8-bd12-23873e022fc2 /var/tmp       btrfs   subvol=/@tmp,defaults,noatime,compress=zstd 0 0
+tmpfs                                     /tmp           tmpfs   defaults,noatime,mode=1777 0 0
+--- /etc/default/grub ---
+# GRUB boot loader configuration
+
+GRUB_DEFAULT=0
+GRUB_TIMEOUT=5
+GRUB_DISTRIBUTOR="Garuda"
+GRUB_CMDLINE_LINUX_DEFAULT='quiet rd.luks.uuid=fa71b567-8be7-41c8-bd12-23873e022fc2 loglevel=3'
+GRUB_CMDLINE_LINUX=""
+
+# Preload both GPT and MBR modules so that they are not missed
+GRUB_PRELOAD_MODULES="part_gpt part_msdos"
+
+# Uncomment to enable booting from LUKS encrypted devices
+GRUB_ENABLE_CRYPTODISK=y
+
+# Set to 'countdown' or 'hidden' to change timeout behavior,
+# press ESC key to display menu.
+GRUB_TIMEOUT_STYLE=menu
+
+# Uncomment to use basic console
+GRUB_TERMINAL_INPUT=console
+
+# Uncomment to disable graphical terminal
+#GRUB_TERMINAL_OUTPUT=console
+
+# The resolution used on graphical terminal
+# note that you can use only modes which your graphic card supports via VBE
+# you can see them in real GRUB with the command `videoinfo'
+GRUB_GFXMODE=auto
+
+# Uncomment to allow the kernel use the same resolution used by grub
+GRUB_GFXPAYLOAD_LINUX=keep
+
+# Uncomment if you want GRUB to pass to the Linux kernel the old parameter
+# format "root=/dev/xxx" instead of "root=/dev/disk/by-uuid/xxx"
+#GRUB_DISABLE_LINUX_UUID=true
+
+# Uncomment to disable generation of recovery mode menu entries
+#GRUB_DISABLE_RECOVERY=true
+
+# Uncomment and set to the desired menu colors.  Used by normal and wallpaper
+# modes only.  Entries specified as foreground/background.
+#GRUB_COLOR_NORMAL="light-blue/black"
+#GRUB_COLOR_HIGHLIGHT="light-cyan/blue"
+
+# Uncomment one of them for the gfx desired, a image background or a gfxtheme
+#GRUB_BACKGROUND="/path/to/wallpaper"
+GRUB_THEME="/usr/share/grub/themes/garuda-dr460nized/theme.txt"
+
+# Uncomment to get a beep at GRUB start
+#GRUB_INIT_TUNE="480 440 1"
+
+# Uncomment to make GRUB remember the last selection. This requires
+# setting 'GRUB_DEFAULT=saved' above.
+#GRUB_SAVEDEFAULT=true
+
+# Uncomment to disable submenus in boot menu
+#GRUB_DISABLE_SUBMENU=y
+
+# Probing for other operating systems is disabled for security reasons. Read
+# documentation on GRUB_DISABLE_OS_PROBER, if still want to enable this
+# functionality install os-prober and uncomment to detect and include other
+# operating systems.
+GRUB_DISABLE_OS_PROBER=false
+GRUB_DISABLE_UEFI_FIRMWARE=true
+GRUB_DISABLE_BOOTNEXT=true
+--- snapper root config ---
+# subvolume to snapshot
+SUBVOLUME="/"
+
+# filesystem type
+FSTYPE="btrfs"
+
+
+# btrfs qgroup for space aware cleanup algorithms
+QGROUP=""
+
+
+# fraction or absolute size of the filesystems space the snapshots may use
+SPACE_LIMIT="0.5"
+
+# fraction or absolute size of the filesystems space that should be free
+FREE_LIMIT="0.2"
+
+
+# users and groups allowed to work with config
+ALLOW_USERS=""
+ALLOW_GROUPS=""
+
+# sync users and groups from ALLOW_USERS and ALLOW_GROUPS to .snapshots
+# directory
+SYNC_ACL="no"
+
+
+# start comparing pre- and post-snapshot in background after creating
+# post-snapshot
+BACKGROUND_COMPARISON="yes"
+
+
+# run daily number cleanup
+NUMBER_CLEANUP="yes"
+
+# limit for number cleanup
+NUMBER_MIN_AGE="1800"
+NUMBER_LIMIT="10"
+NUMBER_LIMIT_IMPORTANT="5"
+
+
+# create hourly snapshots
+TIMELINE_CREATE="no"
+
+# cleanup hourly snapshots after some time
+TIMELINE_CLEANUP="yes"
+
+# limits for timeline cleanup
+TIMELINE_MIN_AGE="1800"
+TIMELINE_LIMIT_HOURLY="5"
+TIMELINE_LIMIT_DAILY="7"
+TIMELINE_LIMIT_WEEKLY="0"
+TIMELINE_LIMIT_MONTHLY="0"
+TIMELINE_LIMIT_YEARLY="0"
+
+
+# cleanup empty pre-post-pairs
+EMPTY_PRE_POST_CLEANUP="yes"
+
+# limits for empty pre-post-pair cleanup
+EMPTY_PRE_POST_MIN_AGE="1800"
+
+--- /boot listing ---
+total 334168
+drwxr-xr-x 1 root root       208 Oct 24 15:28 .
+dr-xr-xr-x 1 root root       204 Oct 24 09:03 ..
+drwx------ 3 root root      4096 Dec 31  1969 efi
+drwxr-xr-x 1 root root       112 Oct 31 15:59 grub
+-rw------- 1 root root 175114754 Oct 24 15:28 initramfs-linux-zen-fallback.img
+-rw------- 1 root root 133265892 Oct 24 15:28 initramfs-linux-zen.img
+-rw-r--r-- 1 root root  15265792 Sep 25 15:53 intel-ucode.img
+drwxr-xr-x 1 root root        22 Oct 24 15:25 memtest86+
+-rw-r--r-- 1 root root  18530816 Oct 24 15:28 vmlinuz-linux-zen

@@ -1,0 +1,60 @@
+/* Watermark: Living_Sin (intricos777-dot) + AI agents (Hermes, Lia, opencode) - collaborative work */
+@import "tailwindcss";
+
+@theme {
+  --color-background: 0 0% 100%;
+  --color-foreground: 222.2 84% 4.9%;
+  --color-card: 0 0% 100%;
+  --color-card-foreground: 222.2 84% 4.9%;
+  --color-popover: 0 0% 100%;
+  --color-popover-foreground: 222.2 84% 4.9%;
+  --color-primary: 142 76% 36%;
+  --color-primary-foreground: 355.7 100% 97.3%;
+  --color-secondary: 210 40% 96.1%;
+  --color-secondary-foreground: 222.2 47.4% 11.2%;
+  --color-muted: 210 40% 96.1%;
+  --color-muted-foreground: 215.4 16.3% 46.9%;
+  --color-accent: 210 40% 96.1%;
+  --color-accent-foreground: 222.2 47.4% 11.2%;
+  --color-destructive: 0 84.2% 60.2%;
+  --color-destructive-foreground: 210 40% 98%;
+  --color-border: 214.3 31.8% 91.4%;
+  --color-input: 214.3 31.8% 91.4%;
+  --color-ring: 142 76% 36%;
+  --radius: 0.5rem;
+}
+
+@theme {
+  --color-burn-50: 35 100% 97%;
+  --color-burn-100: 35 100% 93%;
+  --color-burn-200: 35 96% 86%;
+  --color-burn-300: 35 96% 74%;
+  --color-burn-400: 35 96% 58%;
+  --color-burn-500: 35 96% 45%;
+  --color-burn-600: 35 96% 35%;
+  --color-burn-700: 35 96% 28%;
+  --color-burn-800: 35 96% 22%;
+  --color-burn-900: 35 96% 18%;
+  --color-burn-950: 35 96% 10%;
+}
+
+@layer base {
+  * {
+    border-color: hsl(var(--color-border));
+  }
+  body {
+    background-color: hsl(var(--color-background));
+    color: hsl(var(--color-foreground));
+    font-feature-settings: "rlig" 1, "calt" 1;
+  }
+}
+
+@layer utilities {
+  .scrollbar-hide {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+  .scrollbar-hide::-webkit-scrollbar {
+    display: none;
+  }
+}

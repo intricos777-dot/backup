@@ -1,0 +1,8 @@
+*.env
+*API*.txt
+mcp.json
+venv/
+**/A.I. stuffs/**
+
+__pycache__/
+*.py[cod]

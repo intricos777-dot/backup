@@ -1,0 +1,6 @@
+<!-- Watermark: Living_Sin (intricos777-dot) + AI agents (Hermes, Lia, opencode) - collaborative work -->
+<Root>
+    <File Name="object_gi_key" Segment="6">
+        <DList Name="gGiSmallKeyDL" Offset="0x0800"/>
+    </File>
+</Root>

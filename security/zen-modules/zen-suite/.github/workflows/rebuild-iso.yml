@@ -1,0 +1,79 @@
+# Watermark: Living_Sin (intricos777-dot) + AI agents (Hermes, Lia, opencode) - collaborative work
+name: Rebuild Zen Suite ISO on Kernel Update
+
+on:
+  schedule:
+    - cron: '0 6 * * 1'  # Weekly check on Monday at 06:00 UTC
+  workflow_dispatch:  # Manual trigger
+  push:
+    paths:
+      - 'arch-zen/**'
+      - '.github/workflows/rebuild-iso.yml'
+
+jobs:
+  check-kernel-update:
+    runs-on: ubuntu-latest
+    outputs:
+      new-tag: ${{ steps.check.outputs.new-tag }}
+      current-tag: ${{ steps.check.outputs.current-tag }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Check for newer zen kernel
+        id: check
+        run: |
+          CURRENT=$(grep -r 'KERNEL_TAG=' arch-zen/ | head -1 | sed 's/.*KERNEL_TAG=//')
+          LATEST=$(curl -s https://api.github.com/repos/zen-kernel/linux/releases/latest | jq -r '.tag_name')
+          echo "current-tag=$CURRENT" >> $GITHUB_OUTPUT
+          echo "new-tag=$LATEST" >> $GITHUB_OUTPUT
+          if [ "$CURRENT" != "$LATEST" ]; then
+            echo "New kernel available: $LATEST (current: $CURRENT)"
+            echo "update=true" >> $GITHUB_OUTPUT
+          else
+            echo "Kernel up to date: $CURRENT"
+            echo "update=false" >> $GITHUB_OUTPUT
+          fi
+
+  build-iso:
+    needs: check-kernel-update
+    if: needs.check-kernel-update.outputs.update == 'true'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Build standalone kernel
+        run: |
+          cd arch-zen
+          ./build.sh ${{ needs.check-kernel-update.outputs.new-tag }}
+
+      - name: Build ISO
+        run: |
+          sudo bash build-zen-suite-iso.sh
+
+      - name: Upload ISO artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: zen-suite-iso
+          path: zen-suite-bootable-standalone.iso
+
+  release:
+    needs: build-iso
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Download ISO artifact
+        uses: actions/download-artifact@v4
+        with:
+          name: zen-suite-iso
+
+      - name: Create/Update Release
+        uses: softprops/action-gh-release@v1
+        with:
+          tag_name: v1.0.0
+          name: Zen Suite v1.0.0
+          files: zen-suite-bootable-standalone.iso
+          draft: false
+          prerelease: false
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}

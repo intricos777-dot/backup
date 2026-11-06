@@ -1,0 +1,145 @@
+{
+  "categories": [
+    "sparkling_soda",
+    "energy_drink",
+    "functional_water",
+    "limited_edition",
+    "game_colaboration"
+  ],
+  "products": [
+    {
+      "id": "zen-fizz",
+      "name": "Zen Fizz",
+      "category": "sparkling_soda",
+      "region": "Japan",
+      "ingredients": ["matcha", "yuzu", "hojicha", "carbonated_water"],
+      "caffeine_mg": 35,
+      "sugar_g": 12,
+      "limited": false
+    },
+    {
+      "id": "andes-rush",
+      "name": "Andes Rush",
+      "category": "energy_drink",
+      "region": "South America",
+      "ingredients": ["guarana", "acai", "camu_camu", "b_vitamins", "electrolytes"],
+      "caffeine_mg": 80,
+      "sugar_g": 18,
+      "limited": false
+    },
+    {
+      "id": "nordic-spark",
+      "name": "Nordic Spark",
+      "category": "sparkling_soda",
+      "region": "Scandinavia",
+      "ingredients": ["lingonberry", "elderflower", "carbonated_water"],
+      "caffeine_mg": 0,
+      "sugar_g": 8,
+      "limited": false
+    },
+    {
+      "id": "sahara-edge",
+      "name": "Sahara Edge",
+      "category": "energy_drink",
+      "region": "North Africa",
+      "ingredients": ["mint", "citrus", "dates", "argan", "caffeine"],
+      "caffeine_mg": 70,
+      "sugar_g": 15,
+      "limited": false
+    },
+    {
+      "id": "balkan-brew",
+      "name": "Balkan Brew",
+      "category": "sparkling_soda",
+      "region": "Eastern Europe",
+      "ingredients": ["rosehip", "sloe_berry", "cola_nut", "carbonated_water"],
+      "caffeine_mg": 25,
+      "sugar_g": 10,
+      "limited": false
+    },
+    {
+      "id": "sunset-sasparilla",
+      "name": "Sunset Sasparilla",
+      "category": "sparkling_soda",
+      "region": "United States",
+      "ingredients": ["sasparilla_root", "vanilla", "caramel", "carbonated_water"],
+      "caffeine_mg": 15,
+      "sugar_g": 22,
+      "limited": false,
+      "game_studio": "Obsidian Entertainment",
+      "inspired_by": "Fallout"
+    },
+    {
+      "id": "estus-flask",
+      "name": "Estus Flask",
+      "category": "game_colaboration",
+      "region": "Japan",
+      "ingredients": ["honey", "orange_blossom", "ginger", "carbonated_water"],
+      "caffeine_mg": 10,
+      "sugar_g": 16,
+      "limited": true,
+      "game_studio": "FromSoftware",
+      "inspired_by": "Dark Souls"
+    },
+    {
+      "id": "halo-blast",
+      "name": "Halo Blast",
+      "category": "energy_drink",
+      "region": "United States",
+      "ingredients": ["orange", "mango", "taurine", "caffeine", "electrolytes"],
+      "caffeine_mg": 120,
+      "sugar_g": 20,
+      "limited": true,
+      "game_studio": "Xbox Game Studios",
+      "inspired_by": "Halo"
+    },
+    {
+      "id": "portal-companion-cup",
+      "name": "Portal Companion Cup",
+      "category": "functional_water",
+      "region": "United States",
+      "ingredients": ["lemon", "mint", "electrolytes", "vitamin_c"],
+      "caffeine_mg": 0,
+      "sugar_g": 4,
+      "limited": true,
+      "game_studio": "Valve",
+      "inspired_by": "Portal"
+    },
+    {
+      "id": "doom-rip-tear",
+      "name": "Doom Rip & Tear",
+      "category": "energy_drink",
+      "region": "United States",
+      "ingredients": ["blood_orange", "cayenne", "caffeine", "taurine", "guarana"],
+      "caffeine_mg": 150,
+      "sugar_g": 16,
+      "limited": true,
+      "game_studio": "id Software",
+      "inspired_by": "Doom Eternal"
+    },
+    {
+      "id": "witcher-swallow",
+      "name": "Witcher Swallow",
+      "category": "game_colaboration",
+      "region": "Poland",
+      "ingredients": ["cherry", "hibiscus", "wormwood", "carbonated_water"],
+      "caffeine_mg": 20,
+      "sugar_g": 18,
+      "limited": true,
+      "game_studio": "CD Projekt Red",
+      "inspired_by": "The Witcher"
+    },
+    {
+      "id": "mass-effect-omni-blue",
+      "name": "Mass Effect Omni-Blue",
+      "category": "sparkling_soda",
+      "region": "Canada",
+      "ingredients": ["blueberry", "lavender", "citrus", "carbonated_water"],
+      "caffeine_mg": 25,
+      "sugar_g": 14,
+      "limited": true,
+      "game_studio": "BioWare",
+      "inspired_by": "Mass Effect"
+    }
+  ]
+}

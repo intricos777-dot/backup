@@ -1,0 +1,46 @@
+{
+  "name": "skyrim-ai-overhaul",
+  "version": "1.0.0",
+  "description": "Advanced AI overhaul mod for Skyrim Special Edition enhancing NPC behavior, combat, detection, dialogue, and scheduling systems.",
+  "main": "Tools/transpile.js",
+  "scripts": {
+    "transpile": "node Tools/transpile.js",
+    "build": "node Tools/transpile.js && node Tools/transpile-structs.js && node Tools/compile-minimal.js",
+    "preprocess": "node Tools/preprocess.js",
+    "compile-all": "npm run transpile && npm run compile-fixed",
+    "compile-minimal": "node Tools/compile-minimal.js",
+    "compile-fixed": "node Tools/compile-fixed.js",
+    "test-compile": "node Tools/transpile.js"
+  },
+  "keywords": [
+    "skyrim",
+    "papyrus",
+    "ai",
+    "overhaul",
+    "mod",
+    "bethesda",
+    "npcs",
+    "ai-behaviors"
+  ],
+  "author": "sin",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/sin/skyrim-ai-overhaul"
+  },
+  "bugs": {
+    "url": "https://github.com/sin/skyrim-ai-overhaul/issues"
+  },
+  "files": [
+    "Build/",
+    "Docs/",
+    "Source/",
+    "Tools/"
+  ],
+  "engines": {
+    "node": ">=16.0.0"
+  },
+  "dependencies": {
+    "path": "^0.12.2"
+  }
+}

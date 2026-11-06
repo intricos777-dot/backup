@@ -1,0 +1,54 @@
+# Watermark: Living_Sin (intricos777-dot) + AI agents (Hermes, Lia, opencode) - collaborative work
+[domain]
+name = "education"
+model = "domains.education.model:simulate"
+
+[experiment]
+method = "monte_carlo"
+trials = 60
+steps = 100
+
+[[variable]]
+name = "n_students"
+low = 10
+high = 60
+
+[[variable]]
+name = "n_teachers"
+low = 1
+high = 5
+
+[[variable]]
+name = "n_robot_tutors"
+low = 1
+high = 8
+
+[[variable]]
+name = "n_robot_graders"
+low = 0
+high = 4
+
+[[variable]]
+name = "n_robot_content"
+low = 0
+high = 4
+
+[[variable]]
+name = "n_robot_direct"
+low = 0
+high = 4
+
+[[variable]]
+name = "n_robot_audio"
+low = 0
+high = 4
+
+[[variable]]
+name = "n_robot_assistants"
+low = 0
+high = 4
+
+[[variable]]
+name = "learning_style_mix"
+low = 0.2
+high = 0.4

@@ -1,0 +1,63 @@
+#cloud-config
+hostname: q-debug
+manage_etc_hosts: true
+users:
+  - name: quser
+    sudo: ALL=(ALL) NOPASSWD:ALL
+    shell: /bin/bash
+    lock_passwd: false
+    plain_text_passwd: qdebug
+ssh_pwauth: true
+package_update: true
+packages:
+  - python3
+  - nginx
+  - git
+write_files:
+  - path: /etc/q-debug/provision.sh
+    permissions: "0755"
+    content: |
+      #!/usr/bin/env bash
+      set -euo pipefail
+      exec > /opt/q-debug/web-debug/diag.html 2>&1
+      echo "<pre>"
+      echo "=== mount attempt ==="
+      mkdir -p /mnt/host/share /opt/q-debug/web-debug
+      modprobe 9p 2>&1 || true
+      modprobe 9pnet_virtio 2>&1 || true
+      for i in $(seq 1 6); do
+        if mount -t 9p -o trans=virtio,version=9p2000.L hostshare /mnt/host/share 2>>diag-err.txt; then
+          echo "mounted on attempt $i"
+          break
+        fi
+        echo "mount attempt $i failed"
+        sleep 5
+      done
+      mountpoint -q /mnt/host/share && echo "MOUNTED" || echo "NOT_MOUNTED"
+      ls -la /mnt/host/share 2>&1
+      cp -r /mnt/host/share/web-debug/. /opt/q-debug/web-debug/ 2>&1 || true
+      ls -la /opt/q-debug/web-debug/ 2>&1
+      dmesg | grep -iE "9p|virtfs" | tail -8
+      echo "</pre>"
+      cat > /etc/systemd/system/q-debug.service <<'INNER'
+      [Unit]
+      Description=Q Debug VM Portal
+      After=network-online.target
+      Wants=network-online.target
+      [Service]
+      User=root
+      WorkingDirectory=/opt/q-debug/web-debug
+      ExecStart=/usr/bin/python3 -m http.server 8080
+      Restart=always
+      Environment=PYTHONUNBUFFERED=1
+      [Install]
+      WantedBy=multi-user.target
+      INNER
+      systemctl daemon-reload
+      systemctl enable --now q-debug.service
+mounts:
+  - [hostshare, /mnt/host/share, 9p, "trans=virtio,version=9p2000.L", "0", "0"]
+runcmd:
+  - [mkdir, -p, /mnt/host/share]
+  - [bash, /etc/q-debug/provision.sh]
+  - [systemctl, restart, nginx]

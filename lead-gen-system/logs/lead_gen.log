@@ -1,0 +1,16 @@
+[2026-09-19 13:46:28] ============================================================
+[2026-09-19 13:46:28] Starting lead generation pipeline
+[2026-09-19 13:46:28] hermes_tools not available, using built-in sample data generation
+[2026-09-19 13:46:28] Generated 5 sample leads (web search unavailable)
+[2026-09-19 13:46:28] CRM updated: 5 total leads, 4 high-value
+[2026-09-19 13:46:28] LinkedIn outreach data saved: 4 messages
+[2026-09-19 13:46:28] Dashboard generated: /home/livings/Projects/other/lead-gen-system/templates/dashboard.html
+[2026-09-19 13:46:28] Pipeline complete
+[2026-09-19 13:46:48] ============================================================
+[2026-09-19 13:46:48] Starting lead generation pipeline
+[2026-09-19 13:46:48] hermes_tools not available, using built-in sample data generation
+[2026-09-19 13:46:48] Generated 7 sample leads (web search unavailable)
+[2026-09-19 13:46:48] CRM updated: 9 total leads, 7 high-value
+[2026-09-19 13:46:48] LinkedIn outreach data saved: 7 messages
+[2026-09-19 13:46:48] Dashboard generated: /home/livings/Projects/other/lead-gen-system/templates/dashboard.html
+[2026-09-19 13:46:48] Pipeline complete

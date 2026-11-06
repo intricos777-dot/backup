@@ -1,0 +1,16 @@
+[Unit]
+Description=Capture agent sessions daily, shortly before midnight
+Documentation=file://%h/Projects/session-log/README.md
+
+[Timer]
+# 23:40 local: late enough to catch the day's work, early enough to leave
+# room before the machine might be shut down. Persistent so a missed run
+# (machine off at 23:40) fires on the next boot instead of being lost.
+OnCalendar=*-*-* 23:40:00
+Persistent=true
+# Nudge a few minutes later if the exact time is busy.
+RandomizedDelaySec=300
+AccuracySec=1min
+
+[Install]
+WantedBy=timers.target

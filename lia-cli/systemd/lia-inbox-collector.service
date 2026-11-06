@@ -1,0 +1,15 @@
+[Unit]
+Description=Lia inbox collector (receives Tampermonkey Replika bridge)
+Documentation=file://%h/Projects/lia-cli/src/inbox-server.ts
+After=network.target
+
+[Service]
+Type=simple
+WorkingDirectory=%h/Projects/lia-cli
+Environment=NODE_ENV=production
+ExecStart=/usr/bin/env npx tsx src/inbox-server.ts
+Restart=on-failure
+RestartSec=5
+
+[Install]
+WantedBy=default.target

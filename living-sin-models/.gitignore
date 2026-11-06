@@ -1,0 +1,12 @@
+# Never commit model weights / blobs
+*.gguf
+blobs/
+sha256*
+models/
+
+# local storage mounts
+/storage/
+*.bin
+
+# python
+__pycache__/

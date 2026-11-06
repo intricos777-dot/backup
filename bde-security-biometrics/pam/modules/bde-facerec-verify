@@ -1,0 +1,111 @@
+#!/usr/bin/env python3
+# Watermark: Living_Sin (intricos777-dot) + AI agents (Hermes, Lia, opencode, kilo) - collaborative work
+# Copyright (c) 2026 Living Sin (intricos777-dot) + AI agents (Hermes, Lia, opencode, kilo) - collaborative work
+# Licensed under Living Sin Proprietary License (LSPL-1.0)
+# See LICENSE file for details.
+"""
+BDE Facial Recognition Verification Tool
+Tests live face signature against enrolled profile.
+Usage: bde-facerec-verify [username] [--threshold 0.85]
+"""
+import argparse
+import json
+import os
+import struct
+import sys
+from pathlib import Path
+
+STATE_DIR = Path(os.environ.get("BDE_STATE_DIR", "/var/lib/bde-daemon"))
+
+import importlib.util
+
+# Load the face sensor by file path (filename has a hyphen, not importable by name).
+_SENSOR_PATH = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", "daemon", "bde-facerec.py"))
+_spec = importlib.util.spec_from_file_location("bde_facerec", _SENSOR_PATH)
+_bde_facerec = importlib.util.module_from_spec(_spec)
+_spec.loader.exec_module(_bde_facerec)
+capture_signature = _bde_facerec.capture_signature
+
+
+def verify(username: str, threshold: float = 0.85):
+    print(f"=== BDE Facial Recognition Verification ===")
+    print(f"User: {username}")
+    print(f"Threshold: {threshold}")
+    print()
+
+    profile_path = STATE_DIR / f"{username}.profile"
+    if not profile_path.exists():
+        print(f"ERROR: No profile found for '{username}'")
+        print(f"  Run: bde-facerec-enroll {username}")
+        sys.exit(1)
+
+    stored_bytes = profile_path.read_bytes()
+    print(f"Profile loaded ({len(stored_bytes)} bytes)")
+    print("Look at the camera...")
+    print()
+
+    try:
+        sig = capture_signature()
+        if sig.get("status") == "liveness_failed":
+            print(f"ERROR: Liveness check failed: {sig.get('detail')}")
+            print("  Move your head slightly during capture to prove liveness.")
+            sys.exit(1)
+        if sig.get("status") == "error":
+            print(f"ERROR: {sig.get('reason')}")
+            sys.exit(1)
+        if not sig:
+            print("ERROR: No face detected")
+            sys.exit(1)
+        live_bytes = bytes.fromhex(sig.get("raw_bytes", ""))
+        if not live_bytes:
+            print("ERROR: No signature data captured")
+            sys.exit(1)
+    except Exception as e:
+        print(f"ERROR: {e}")
+        sys.exit(1)
+
+    if len(stored_bytes) != len(live_bytes):
+        print(f"ERROR: Feature mismatch (stored={len(stored_bytes)}, live={len(live_bytes)})")
+        sys.exit(1)
+
+    n = len(stored_bytes) // 8
+    stored_arr = list(struct.unpack(f"{n}d", stored_bytes))
+    live_arr = list(struct.unpack(f"{n}d", live_bytes))
+
+    mean_s = sum(stored_arr) / n
+    mean_l = sum(live_arr) / n
+    cov = sum((s - mean_s) * (l - mean_l) for s, l in zip(stored_arr, live_arr)) / n
+    std_s = (sum((s - mean_s) ** 2 for s in stored_arr) / n) ** 0.5
+    std_l = (sum((l - mean_l) ** 2 for l in live_arr) / n) ** 0.5
+
+    if std_s == 0 or std_l == 0:
+        print("ERROR: Zero variance in features")
+        sys.exit(1)
+
+    corr = cov / (std_s * std_l)
+    granted = corr >= threshold
+
+    print(f"Correlation: {corr:.4f}")
+    print(f"Threshold:   {threshold}")
+    print(f"Result:      {'GRANTED' if granted else 'DENIED'}")
+
+    if granted:
+        print()
+        print("Face verified.")
+        sys.exit(0)
+    else:
+        print()
+        print("Face does not match.")
+        sys.exit(1)
+
+
+def main():
+    parser = argparse.ArgumentParser(description="BDE Facial Recognition Verification")
+    parser.add_argument("username", nargs="?", default=os.environ.get("USER", "user"))
+    parser.add_argument("--threshold", type=float, default=0.60)
+    args = parser.parse_args()
+    verify(args.username, args.threshold)
+
+
+if __name__ == "__main__":
+    main()

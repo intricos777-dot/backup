@@ -1,0 +1,18 @@
+{
+  "schema": "living-sin-models/v1",
+  "node": "sin-main",
+  "storage": {
+    "type": "env://MODEL_STORE",
+    "description": "Self-hosted storage node (MinIO/S3/SSH/VPS). Weights never committed to git."
+  },
+  "models": [
+    {"name": "qwen3.6:latest", "license": "Apache-2.0",
+     "source": "https://ollama.com/library/qwen3.6", "size_bytes": 0,
+     "blob": "sha256:UNKNOWN", "stored_at": null,
+     "legal_note": "Apache-2.0 permissive. Redistributable on own node."},
+    {"name": "qwen2.5:0.5b", "license": "Apache-2.0",
+     "source": "https://ollama.com/library/qwen2.5:0.5b", "size_bytes": 415000000,
+     "blob": "sha256:UNKNOWN", "stored_at": null,
+     "legal_note": "Apache-2.0. Currently resident (fits RAM)."}
+  ]
+}

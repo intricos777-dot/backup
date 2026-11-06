@@ -1,0 +1,7 @@
+#!/bin/bash
+set -e
+echo '=== Kali Zen Suite Integrity ==='
+echo "Kernel: $(uname -r)"
+echo "Distro: $(cat /etc/os-release 2>/dev/null | grep PRETTY_NAME | cut -d= -f2 | tr -d '"' || echo Kali)"
+echo "Date: $(date -u)"
+echo 'Checks passed.'

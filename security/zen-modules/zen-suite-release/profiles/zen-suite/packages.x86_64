@@ -1,0 +1,25 @@
+# Base system
+base
+base-devel
+linux-zen
+linux-zen-headers
+linux-firmware
+grub
+efibootmgr
+reflector
+networkmanager
+openssh
+git
+neovim
+htop
+fastfetch
+bc
+curl
+wget
+unzip
+zip
+xz
+jq
+python
+python-pip
+openssl

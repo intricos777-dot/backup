@@ -1,0 +1,5 @@
+# Watermark: Living_Sin (intricos777-dot) + AI agents (Hermes, Lia, opencode) - collaborative work
+llm_provider: mock
+llm_model: mock
+api_base: http://127.0.0.1:8778
+memory_path: /home/livings/.local/share/polsia-global-trade/memory.json

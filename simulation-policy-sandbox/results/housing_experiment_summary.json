@@ -1,0 +1,47 @@
+{
+  "final_rent": {
+    "name": "final_rent",
+    "mean": 1725.3163499999998,
+    "median": 1708.455,
+    "std": 430.9102019865134,
+    "p05": 1084.2405,
+    "p95": 2427.766,
+    "consistency_score": 0.7508679631360806
+  },
+  "final_vacancies": {
+    "name": "final_vacancies",
+    "mean": 3491411.2589499997,
+    "median": 0.0,
+    "std": 8636733.002222693,
+    "p05": 0.0,
+    "p95": 21470817.050499924,
+    "consistency_score": 0.0
+  },
+  "unhoused": {
+    "name": "unhoused",
+    "mean": 970215.8584499999,
+    "median": 136569.79499999998,
+    "std": 1855732.9878393302,
+    "p05": 0.0,
+    "p95": 4756749.077999987,
+    "consistency_score": 0.0
+  },
+  "total_rent_paid": {
+    "name": "total_rent_paid",
+    "mean": 97215410888.82315,
+    "median": 56714806118.895004,
+    "std": 109547173550.79167,
+    "p05": 14803359427.463,
+    "p95": 307697143369.98016,
+    "consistency_score": 0.0
+  },
+  "supply_demand_ratio": {
+    "name": "supply_demand_ratio",
+    "mean": 13.539770999999998,
+    "median": 0.4316,
+    "std": 50.03030570534434,
+    "p05": 0.007555000000000001,
+    "p95": 52.50819999999997,
+    "consistency_score": 0.0
+  }
+}

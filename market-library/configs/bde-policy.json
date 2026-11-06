@@ -1,0 +1,10 @@
+{
+  "project": "market-library",
+  "roles": {
+    "viewer": ["search.read", "stats.read"],
+    "editor": ["search.read", "stats.read", "collect.write"],
+    "admin": ["*"]
+  },
+  "default_role": "viewer",
+  "audit_log": "logs/bde-audit.log"
+}

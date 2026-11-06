@@ -1,0 +1,42 @@
+{
+  "policy_version": "1.0.0",
+  "default_mode": "civilian",
+  "hardlock_rules": [
+    {
+      "rule_id": "HL-001",
+      "condition": "mode == civilian",
+      "weapons_state": "disabled",
+      "override_allowed": false,
+      "requires_physical_key": false
+    },
+    {
+      "rule_id": "HL-002",
+      "condition": "mode == patrol",
+      "weapons_state": "disabled",
+      "override_allowed": false,
+      "requires_physical_key": false
+    },
+    {
+      "rule_id": "HL-003",
+      "condition": "mode == tactical",
+      "weapons_state": "authorized_only",
+      "override_allowed": true,
+      "requires_physical_key": true,
+      "authorization": "command_clearance + biometrics"
+    },
+    {
+      "rule_id": "HL-004",
+      "condition": "mode == lockdown",
+      "weapons_state": "hardlocked",
+      "override_allowed": false,
+      "requires_physical_key": true,
+      "action": "log_breach + notify_audit"
+    }
+  ],
+  "breach_response": {
+    "log_level": "critical",
+    "audit_trail": true,
+    "tamper_detection": true,
+    "auto_lockdown_after_3_attempts": true
+  }
+}

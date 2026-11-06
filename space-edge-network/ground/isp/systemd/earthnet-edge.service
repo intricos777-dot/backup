@@ -1,0 +1,19 @@
+[Unit]
+Description=Earthnet Edge Client
+After=NetworkManager-pre.target
+Wants=NetworkManager-pre.target
+Conflicts=shutdown.target
+ConditionPathExists=/opt/sen/ground/isp/edge/earthnet-edge
+
+[Service]
+Type=simple
+Environment=SEN_EDGE_CONFIG=/etc/sen/edge-config.json
+ExecStart=/opt/sen/ground/isp/edge/earthnet-edge --daemon
+Restart=on-failure
+RestartSec=5
+StandardOutput=journal
+StandardError=journal
+SyslogIdentifier=earthnet-edge
+
+[Install]
+WantedBy=multi-user.target

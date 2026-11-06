@@ -1,0 +1,10 @@
+build/
+*.o
+*.a
+save.dat
+assets/audio/
+
+# Python bytecode
+__pycache__/
+*.pyc
+*.pyo

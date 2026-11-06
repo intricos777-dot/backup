@@ -1,0 +1,4 @@
+.env
+.faucet-credentials
+node_modules
+.venv

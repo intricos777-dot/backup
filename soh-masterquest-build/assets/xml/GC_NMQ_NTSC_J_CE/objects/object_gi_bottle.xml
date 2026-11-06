@@ -1,0 +1,7 @@
+<!-- Watermark: Living_Sin (intricos777-dot) + AI agents (Hermes, Lia, opencode) - collaborative work -->
+<Root>
+    <File Name="object_gi_bottle" Segment="6">
+        <DList Name="gGiBottleStopperDL" Offset="0x0670"/>
+        <DList Name="gGiBottleDL" Offset="0x0750"/>
+    </File>
+</Root>

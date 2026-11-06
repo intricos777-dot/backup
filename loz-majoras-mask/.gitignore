@@ -1,0 +1,42 @@
+# Build artifacts
+build/
+build-*/
+out/
+Testing/
+
+# CMake
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+CTestTestfile.cmake
+compile_commands.json
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Editors / IDEs
+.vscode/
+.idea/
+*.swp
+
+# OS noise
+.DS_Store
+Thumbs.db
+
+# Secrets guard
+.env
+*.pem
+*.key
+
+# Logs
+logs/
+*.log
+# Python bytecode
+__pycache__/
+*.pyc
+*.pyo
+
+# dependency trees - untracked by provenance gate
+third_party/

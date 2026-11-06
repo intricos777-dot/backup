@@ -1,0 +1,15 @@
+[Unit]
+Description=BDE HardLock Biometric Enforcement
+After=network.target
+
+[Service]
+# NOTE: this used to be `ExecStart=/opt/bde/hardlock/install-hardlock.sh`, which
+# re-ran the installer (pacman + /etc/pam.d rewrite) on every boot. The unit is
+# only a presence check now; enforcement lives in the PAM drop-in, and the
+# daemon is bde-daemon.service. Do not put the installer here again.
+Type=oneshot
+ExecStart=/usr/bin/test -x /usr/local/bin/bde-auth
+RemainAfterExit=yes
+
+[Install]
+WantedBy=multi-user.target

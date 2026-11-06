@@ -1,0 +1,9 @@
+SHELL=/bin/bash
+PATH=/home/livings/Projects/work-automation/venv/bin:/usr/local/bin:/usr/bin:/bin
+MAILTO=""
+
+# Outreach monitor — every 15 minutes
+*/15 * * * * /home/livings/Projects/work-automation/venv/bin/python /home/livings/Projects/work-automation/outreach-monitor.py >> /home/livings/Projects/work-automation/logs/outreach-cron.log 2>&1
+
+# Daily summary — every day at 9am
+0 9 * * * /home/livings/Projects/work-automation/venv/bin/python /home/livings/Projects/work-automation/system_status.py >> /home/livings/Projects/work-automation/logs/system-status-cron.log 2>&1

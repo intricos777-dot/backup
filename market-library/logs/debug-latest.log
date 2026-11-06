@@ -1,0 +1,240 @@
+[2026-08-08 03:19:30] self-debug start
+/home/livings/Projects/market-library/src/database.py:44: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  now = datetime.utcnow().isoformat() + "Z"
+[forex] collected 1 snippets from BIS Triennial Central Bank Survey 2025
+[stocks] collected 1 snippets from Fidelity 2025 Stock Market Report / S&P Dow Jones Indices
+[bonds] collected 1 snippets from Schwab Fixed Income Outlook 2026 mid-year
+[bonds] collected 1 snippets from Nuveen Fixed Income Weekly Commentary
+[crypto] collected 1 snippets from CoinGecko Global API
+[crypto] collected 1 snippets from Federal Reserve FEDS Notes April 2026
+[crypto] collected 1 snippets from TRM Labs 2025 Crypto Adoption and Stablecoin Usage Report
+   Library Statistics    
+╭─────────────┬─────────╮
+│ Asset Class │ Sources │
+├─────────────┼─────────┤
+│ bonds       │      18 │
+│ crypto      │      27 │
+│ forex       │       9 │
+│ stocks      │       9 │
+╰─────────────┴─────────╯
+./home/livings/Projects/market-library/src/database.py:81: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+  (query, asset_class, datetime.utcnow().isoformat()+"Z", result_count))
+                               Results for: forex                               
+╭───────┬───────────────────────┬──────────────────────┬───────────────────────╮
+│ Asset │ Source                │ Title                │ Snippet               │
+├───────┼───────────────────────┼──────────────────────┼───────────────────────┤
+│ forex │ BIS Triennial Central │ BIS Triennial        │ daily_turnover_usd_t… │
+│       │ Bank Survey 2025      │ Central Bank Survey  │ 9.5                   │
+│       │                       │ 2025                 │ instruments: ['spot', │
+│       │                       │                      │ 'forward', 'swap',    │
+│       │                       │                      │ 'options']            │
+│       │                       │                      │ top_pairs:            │
+│       │                       │                      │ ['EUR/USD',           │
+│       │                       │                      │ 'USD/JPY', '          │
+│ forex │ BIS Triennial Central │ BIS Triennial        │ daily_turnover_usd_t… │
+│       │ Bank Survey 2025      │ Central Bank Survey  │ 9.5                   │
+│       │                       │ 2025                 │ instruments: ['spot', │
+│       │                       │                      │ 'forward', 'swap',    │
+│       │                       │                      │ 'options']            │
+│       │                       │                      │ top_pairs:            │
+│       │                       │                      │ ['EUR/USD',           │
+│       │                       │                      │ 'USD/JPY', '          │
+│ forex │ BIS Triennial Central │ BIS Triennial        │ daily_turnover_usd_t… │
+│       │ Bank Survey 2025      │ Central Bank Survey  │ 9.5                   │
+│       │                       │ 2025                 │ instruments: ['spot', │
+│       │                       │                      │ 'forward', 'swap',    │
+│       │                       │                      │ 'options']            │
+│       │                       │                      │ top_pairs:            │
+│       │                       │                      │ ['EUR/USD',           │
+│       │                       │                      │ 'USD/JPY', '          │
+│ forex │ BIS Triennial Central │ BIS Triennial        │ daily_turnover_usd_t… │
+│       │ Bank Survey 2025      │ Central Bank Survey  │ 9.5                   │
+│       │                       │ 2025                 │ instruments: ['spot', │
+│       │                       │                      │ 'forward', 'swap',    │
+│       │                       │                      │ 'options']            │
+│       │                       │                      │ top_pairs:            │
+│       │                       │                      │ ['EUR/USD',           │
+│       │                       │                      │ 'USD/JPY', '          │
+│ forex │ BIS Triennial Central │ BIS Triennial        │ daily_turnover_usd_t… │
+│       │ Bank Survey 2025      │ Central Bank Survey  │ 9.5                   │
+│       │                       │ 2025                 │ instruments: ['spot', │
+│       │                       │                      │ 'forward', 'swap',    │
+│       │                       │                      │ 'options']            │
+│       │                       │                      │ top_pairs:            │
+│       │                       │                      │ ['EUR/USD',           │
+│       │                       │                      │ 'USD/JPY', '          │
+│ forex │ BIS Triennial Central │ BIS Triennial        │ daily_turnover_usd_t… │
+│       │ Bank Survey 2025      │ Central Bank Survey  │ 9.5                   │
+│       │                       │ 2025                 │ instruments: ['spot', │
+│       │                       │                      │ 'forward', 'swap',    │
+│       │                       │                      │ 'options']            │
+│       │                       │                      │ top_pairs:            │
+│       │                       │                      │ ['EUR/USD',           │
+│       │                       │                      │ 'USD/JPY', '          │
+│ forex │ BIS Triennial Central │ BIS Triennial        │ daily_turnover_usd_t… │
+│       │ Bank Survey 2025      │ Central Bank Survey  │ 9.5                   │
+│       │                       │ 2025                 │ instruments: ['spot', │
+│       │                       │                      │ 'forward', 'swap',    │
+│       │                       │                      │ 'options']            │
+│       │                       │                      │ top_pairs:            │
+│       │                       │                      │ ['EUR/USD',           │
+│       │                       │                      │ 'USD/JPY', '          │
+│ forex │ BIS Triennial Central │ BIS Triennial        │ daily_turnover_usd_t… │
+│       │ Bank Survey 2025      │ Central Bank Survey  │ 9.5                   │
+│       │                       │ 2025                 │ instruments: ['spot', │
+│       │                       │                      │ 'forward', 'swap',    │
+│       │                       │                      │ 'options']            │
+│       │                       │                      │ top_pairs:            │
+│       │                       │                      │ ['EUR/USD',           │
+│       │                       │                      │ 'USD/JPY', '          │
+│ forex │ BIS Triennial Central │ BIS Triennial        │ daily_turnover_usd_t… │
+│       │ Bank Survey 2025      │ Central Bank Survey  │ 9.5                   │
+│       │                       │ 2025                 │ instruments: ['spot', │
+│       │                       │                      │ 'forward', 'swap',    │
+│       │                       │                      │ 'options']            │
+│       │                       │                      │ top_pairs:            │
+│       │                       │                      │ ['EUR/USD',           │
+│       │                       │                      │ 'USD/JPY', '          │
+╰───────┴───────────────────────┴──────────────────────┴───────────────────────╯
+
+Total: 9 results
+                            Results for: stablecoin                             
+╭────────┬──────────────────────┬──────────────────────┬───────────────────────╮
+│ Asset  │ Source               │ Title                │ Snippet               │
+├────────┼──────────────────────┼──────────────────────┼───────────────────────┤
+│ crypto │ TRM Labs 2025 Crypto │ TRM Labs 2025 Crypto │ us_crypto_volume_gro… │
+│        │ Adoption and         │ Adoption and         │ 50                    │
+│        │ Stablecoin Usage     │ Stablecoin Usage     │ stablecoin_share_of_… │
+│        │ Report               │ Report               │ 30                    │
+│        │                      │                      │ top_countries:        │
+│        │                      │                      │ ['India', 'United     │
+│        │                      │                      │ Stat                  │
+│ crypto │ Federal Reserve FEDS │ Federal Reserve FEDS │ stablecoin_market_ca… │
+│        │ Notes April 2026     │ Notes April 2026     │ 317                   │
+│        │                      │                      │ growth_since_early_2… │
+│        │                      │                      │ 50                    │
+│        │                      │                      │ genius_act: Signed    │
+│        │                      │                      │ July 18, 2025         │
+│        │                      │                      │ regim                 │
+│ crypto │ TRM Labs 2025 Crypto │ TRM Labs 2025 Crypto │ us_crypto_volume_gro… │
+│        │ Adoption and         │ Adoption and         │ 50                    │
+│        │ Stablecoin Usage     │ Stablecoin Usage     │ stablecoin_share_of_… │
+│        │ Report               │ Report               │ 30                    │
+│        │                      │                      │ top_countries:        │
+│        │                      │                      │ ['India', 'United     │
+│        │                      │                      │ Stat                  │
+│ crypto │ Federal Reserve FEDS │ Federal Reserve FEDS │ stablecoin_market_ca… │
+│        │ Notes April 2026     │ Notes April 2026     │ 317                   │
+│        │                      │                      │ growth_since_early_2… │
+│        │                      │                      │ 50                    │
+│        │                      │                      │ genius_act: Signed    │
+│        │                      │                      │ July 18, 2025         │
+│        │                      │                      │ regim                 │
+│ crypto │ TRM Labs 2025 Crypto │ TRM Labs 2025 Crypto │ us_crypto_volume_gro… │
+│        │ Adoption and         │ Adoption and         │ 50                    │
+│        │ Stablecoin Usage     │ Stablecoin Usage     │ stablecoin_share_of_… │
+│        │ Report               │ Report               │ 30                    │
+│        │                      │                      │ top_countries:        │
+│        │                      │                      │ ['India', 'United     │
+│        │                      │                      │ Stat                  │
+│ crypto │ Federal Reserve FEDS │ Federal Reserve FEDS │ stablecoin_market_ca… │
+│        │ Notes April 2026     │ Notes April 2026     │ 317                   │
+│        │                      │                      │ growth_since_early_2… │
+│        │                      │                      │ 50                    │
+│        │                      │                      │ genius_act: Signed    │
+│        │                      │                      │ July 18, 2025         │
+│        │                      │                      │ regim                 │
+│ crypto │ TRM Labs 2025 Crypto │ TRM Labs 2025 Crypto │ us_crypto_volume_gro… │
+│        │ Adoption and         │ Adoption and         │ 50                    │
+│        │ Stablecoin Usage     │ Stablecoin Usage     │ stablecoin_share_of_… │
+│        │ Report               │ Report               │ 30                    │
+│        │                      │                      │ top_countries:        │
+│        │                      │                      │ ['India', 'United     │
+│        │                      │                      │ Stat                  │
+│ crypto │ Federal Reserve FEDS │ Federal Reserve FEDS │ stablecoin_market_ca… │
+│        │ Notes April 2026     │ Notes April 2026     │ 317                   │
+│        │                      │                      │ growth_since_early_2… │
+│        │                      │                      │ 50                    │
+│        │                      │                      │ genius_act: Signed    │
+│        │                      │                      │ July 18, 2025         │
+│        │                      │                      │ regim                 │
+│ crypto │ TRM Labs 2025 Crypto │ TRM Labs 2025 Crypto │ us_crypto_volume_gro… │
+│        │ Adoption and         │ Adoption and         │ 50                    │
+│        │ Stablecoin Usage     │ Stablecoin Usage     │ stablecoin_share_of_… │
+│        │ Report               │ Report               │ 30                    │
+│        │                      │                      │ top_countries:        │
+│        │                      │                      │ ['India', 'United     │
+│        │                      │                      │ Stat                  │
+│ crypto │ Federal Reserve FEDS │ Federal Reserve FEDS │ stablecoin_market_ca… │
+│        │ Notes April 2026     │ Notes April 2026     │ 317                   │
+│        │                      │                      │ growth_since_early_2… │
+│        │                      │                      │ 50                    │
+│        │                      │                      │ genius_act: Signed    │
+│        │                      │                      │ July 18, 2025         │
+│        │                      │                      │ regim                 │
+│ crypto │ TRM Labs 2025 Crypto │ TRM Labs 2025 Crypto │ us_crypto_volume_gro… │
+│        │ Adoption and         │ Adoption and         │ 50                    │
+│        │ Stablecoin Usage     │ Stablecoin Usage     │ stablecoin_share_of_… │
+│        │ Report               │ Report               │ 30                    │
+│        │                      │                      │ top_countries:        │
+│        │                      │                      │ ['India', 'United     │
+│        │                      │                      │ Stat                  │
+│ crypto │ Federal Reserve FEDS │ Federal Reserve FEDS │ stablecoin_market_ca… │
+│        │ Notes April 2026     │ Notes April 2026     │ 317                   │
+│        │                      │                      │ growth_since_early_2… │
+│        │                      │                      │ 50                    │
+│        │                      │                      │ genius_act: Signed    │
+│        │                      │                      │ July 18, 2025         │
+│        │                      │                      │ regim                 │
+│ crypto │ TRM Labs 2025 Crypto │ TRM Labs 2025 Crypto │ us_crypto_volume_gro… │
+│        │ Adoption and         │ Adoption and         │ 50                    │
+│        │ Stablecoin Usage     │ Stablecoin Usage     │ stablecoin_share_of_… │
+│        │ Report               │ Report               │ 30                    │
+│        │                      │                      │ top_countries:        │
+│        │                      │                      │ ['India', 'United     │
+│        │                      │                      │ Stat                  │
+│ crypto │ Federal Reserve FEDS │ Federal Reserve FEDS │ stablecoin_market_ca… │
+│        │ Notes April 2026     │ Notes April 2026     │ 317                   │
+│        │                      │                      │ growth_since_early_2… │
+│        │                      │                      │ 50                    │
+│        │                      │                      │ genius_act: Signed    │
+│        │                      │                      │ July 18, 2025         │
+│        │                      │                      │ regim                 │
+│ crypto │ TRM Labs 2025 Crypto │ TRM Labs 2025 Crypto │ us_crypto_volume_gro… │
+│        │ Adoption and         │ Adoption and         │ 50                    │
+│        │ Stablecoin Usage     │ Stablecoin Usage     │ stablecoin_share_of_… │
+│        │ Report               │ Report               │ 30                    │
+│        │                      │                      │ top_countries:        │
+│        │                      │                      │ ['India', 'United     │
+│        │                      │                      │ Stat                  │
+│ crypto │ Federal Reserve FEDS │ Federal Reserve FEDS │ stablecoin_market_ca… │
+│        │ Notes April 2026     │ Notes April 2026     │ 317                   │
+│        │                      │                      │ growth_since_early_2… │
+│        │                      │                      │ 50                    │
+│        │                      │                      │ genius_act: Signed    │
+│        │                      │                      │ July 18, 2025         │
+│        │                      │                      │ regim                 │
+│ crypto │ TRM Labs 2025 Crypto │ TRM Labs 2025 Crypto │ us_crypto_volume_gro… │
+│        │ Adoption and         │ Adoption and         │ 50                    │
+│        │ Stablecoin Usage     │ Stablecoin Usage     │ stablecoin_share_of_… │
+│        │ Report               │ Report               │ 30                    │
+│        │                      │                      │ top_countries:        │
+│        │                      │                      │ ['India', 'United     │
+│        │                      │                      │ Stat                  │
+│ crypto │ Federal Reserve FEDS │ Federal Reserve FEDS │ stablecoin_market_ca… │
+│        │ Notes April 2026     │ Notes April 2026     │ 317                   │
+│        │                      │                      │ growth_since_early_2… │
+│        │                      │                      │ 50                    │
+│        │                      │                      │ genius_act: Signed    │
+│        │                      │                      │ July 18, 2025         │
+│        │                      │                      │ regim                 │
+╰────────┴──────────────────────┴──────────────────────┴───────────────────────╯
+.
+----------------------------------------------------------------------
+Ran 2 tests in 0.658s
+
+OK
+
+Total: 18 results
+[2026-08-08 03:19:32] PASS tests
+[2026-08-08 03:19:32] self-debug end

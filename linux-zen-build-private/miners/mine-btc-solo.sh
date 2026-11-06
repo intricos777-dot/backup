@@ -1,0 +1,14 @@
+#!/usr/bin/env bash
+# Watermark: Living_Sin (intricos777-dot) + AI agents (Hermes, Lia, opencode) - collaborative work
+# Copyright (c) 2026 Living Sin (intricos777-dot)
+# BTC Solo Miner - CPU mining to solo.ckpool.org
+# Address: 33oBrFCtn7SvqULsERymwtwmM8mXSrgcd9
+
+exec cpuminer \
+  --algo=sha256d \
+  --url=stratum+tcp://solo.ckpool.org:3333 \
+  --user=33oBrFCtn7SvqULsERymwtwmM8mXSrgcd9 \
+  --pass=x \
+  --threads=4 \
+  --retry-pause=10 \
+  --cpu-affinity=0xF

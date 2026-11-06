@@ -1,0 +1,70 @@
+# Realistic AI Overhaul - Mod Metadata
+# This file defines the plugin structure for xEdit/Creation Kit
+
+[Header]
+Author=YourName
+Version=1.0.0
+Description=Complete AI overhaul for realistic NPC behavior: combat, schedules, detection, dialogue, relationships
+MasterFiles=Skyrim.esm,Update.esm,Dawnguard.esm,HearthFires.esm,Dragonborn.esm
+RequiredFiles=
+OptionalFiles=
+
+[Scripts]
+# Core AI Systems
+Scripts/AI/AIManager.psc
+Scripts/AI/AIConfig.psc
+
+# Combat
+Scripts/Combat/CombatStyleManager.psc
+Scripts/Combat/CombatTactics.psc
+Scripts/Combat/GroupCoordination.psc
+Scripts/Combat/ThreatAssessment.psc
+
+# Detection
+Scripts/Detection/DetectionManager.psc
+Scripts/Detection/SensorySystem.psc
+Scripts/Detection/MemorySystem.psc
+Scripts/Detection/InvestigationBehavior.psc
+
+# Schedules
+Scripts/Schedules/ScheduleManager.psc
+Scripts/Schedules/NeedsSystem.psc
+Scripts/Schedules/SocialBehavior.psc
+Scripts/Schedules/DynamicRoutines.psc
+
+# Dialogue
+Scripts/Dialogue/DialogueManager.psc
+Scripts/Dialogue/TopicSystem.psc
+Scripts/Dialogue/RelationshipDialogue.psc
+
+# Relationships
+Scripts/Relationships/RelationshipManager.psc
+Scripts/Relationships/FactionDynamics.psc
+Scripts/Relationships/ReputationSystem.psc
+
+# Utilities
+Scripts/Utilities/DebugLogger.psc
+Scripts/Utilities/MathUtils.psc
+Scripts/Utilities/ArrayUtils.psc
+Scripts/Utilities/EventManager.psc
+
+# MCM
+MCM/MCMMenu.psc
+MCM/MCMConfig.psc
+
+[Config]
+Config/AIConfig.ini
+Config/CombatConfig.ini
+Config/DetectionConfig.ini
+Config/ScheduleConfig.ini
+Config/DialogueConfig.ini
+Config/RelationshipConfig.ini
+
+[Resources]
+Resources/Strings/English.txt
+Resources/Strings/Translations/
+
+[Build]
+OutputName=RealisticAIOverhaul
+PackageType=BAIN
+Compression=Maximum

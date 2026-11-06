@@ -1,0 +1,13 @@
+.email-credentials
+__pycache__/
+*.pyc
+
+# unit-file backups from the /home/livings -> livings rewrite
+.bak-*
+
+# Never track live shader/pipeline caches (regenerated, machine-specific)
+shader-cache/
+*.dxvk-cache
+vkd3d-proton.cache*
+*.fossilize
+

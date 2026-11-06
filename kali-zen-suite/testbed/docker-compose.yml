@@ -1,0 +1,23 @@
+# Watermark: Living_Sin (intricos777-dot) + AI agents (Hermes, Lia, opencode) - collaborative work
+version: "3.9"
+services:
+  kali-target:
+    build: .
+    container_name: kali-zen-target
+    hostname: kali-target
+    ports:
+      - "127.0.0.1:8080:8080"
+      - "127.0.0.1:2222:22"
+    cap_add:
+      - NET_ADMIN
+      - NET_RAW
+    environment:
+      - MSF_PASSWORD=msf
+    networks:
+      - testnet
+    sysctls:
+      - net.ipv6.conf.all.disable_ipv6=0
+
+networks:
+  testnet:
+    driver: bridge

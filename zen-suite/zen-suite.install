@@ -1,0 +1,56 @@
+post_install() {
+    # Create zen-suite group and user
+    if ! getent group zen-suite >/dev/null 2>&1; then
+        groupadd -r zen-suite
+    fi
+
+    if ! getent passwd zen-suite >/dev/null 2>&1; then
+        useradd -r -g zen-suite -d /var/lib/zen-suite -s /usr/sbin/nologin \
+            -c "Zen Suite service user" zen-suite
+    fi
+
+    # Apply sysctl hardening
+    if [ -f /etc/sysctl.d/99-zen-hardening.conf ]; then
+        sysctl --system >/dev/null 2>&1 || true
+    fi
+
+    # Reload systemd units
+    systemctl daemon-reload 2>/dev/null || true
+
+    # Enable bde-patrol timer
+    systemctl enable bde-patrol.timer 2>/dev/null || true
+    systemctl start bde-patrol.timer 2>/dev/null || true
+
+    # Enable signal-guard
+    systemctl enable signal-guard 2>/dev/null || true
+    systemctl start signal-guard 2>/dev/null || true
+
+    # Initialize BDE patrol if not already done
+    if [ ! -f /var/lib/bde-patrol/baseline.db ]; then
+        echo "Initializing BDE patrol baseline..."
+        bde-patrol init --quiet 2>/dev/null || true
+    fi
+
+    echo "Zen Suite $pkgver installed."
+    echo "Run 'zen-verify --full' to verify installation."
+    echo "Run 'zen-security status' to check security posture."
+}
+
+post_upgrade() {
+    post_install "$@"
+}
+
+pre_remove() {
+    # Stop services before removal
+    systemctl stop bde-patrol.timer 2>/dev/null || true
+    systemctl stop signal-guard 2>/dev/null || true
+    systemctl stop ollama 2>/dev/null || true
+    systemctl stop hermes-self-evolve.timer 2>/dev/null || true
+    systemctl daemon-reload 2>/dev/null || true
+}
+
+post_remove() {
+    echo "Zen Suite removed."
+    echo "Configuration and logs preserved in /etc/zen-suite and /var/log/zen-suite"
+    echo "Remove manually with: rm -rf /etc/zen-suite /var/log/zen-suite /var/lib/zen-suite"
+}

@@ -1,0 +1,4 @@
+*.dat filter=lfs diff=lfs merge=lfs -text
+*.conf filter=lfs diff=lfs merge=lfs -text
+*.key filter=lfs diff=lfs merge=lfs -text
+*.wallet filter=lfs diff=lfs merge=lfs -text

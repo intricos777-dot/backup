@@ -1,0 +1,24 @@
+[Unit]
+Description=Faucet Daemon Watchdog (crash-loop recovery)
+After=faucet-daemon.service network.target
+Wants=faucet-daemon.service
+
+[Service]
+Type=simple
+User=livings
+# %h in ExecStart expands to THIS user's home, not root's, because User= is
+# set above. Without it systemd expands %h to /root and every ExecStart is
+# a dead path — which is what the old hardcoded /home/livings paths were
+# papering over.
+ExecStart=%h/Projects/business-health-monitor/self_heal_wrappers/faucet_daemon_watchdog.sh
+Restart=always
+RestartSec=10
+StandardOutput=journal
+StandardError=journal
+SyslogIdentifier=watchdog-faucet-daemon
+TimeoutStopSec=10
+KillMode=mixed
+KillSignal=SIGTERM
+
+[Install]
+WantedBy=default.target

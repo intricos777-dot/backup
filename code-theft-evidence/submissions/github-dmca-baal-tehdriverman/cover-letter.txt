@@ -1,0 +1,28 @@
+TO: GitHub DMCA Agent <intricos73@gmail.com>
+FROM: [Your Name / Company]
+DATE: [Date]
+RE: DMCA Takedown — Profile Baal-TehDriverman / Multiple Repos
+
+I am the copyright owner of proprietary software and algorithms hosted at:
+https://github.com/intricos777-dot
+
+I have discovered that the GitHub user Baal-TehDriverman (https://github.com/Baal-TehDriverman) is hosting public repositories that contain substantially identical implementations of my proprietary algorithms and codebase structure.
+
+Infringing repositories:
+1. https://github.com/Baal-TehDriverman/polsia-agents
+2. https://github.com/Baal-TehDriverman/vm-ai-gateway
+3. https://github.com/Baal-TehDriverman/unified-dashboard
+4. https://github.com/Baal-TehDriverman/AbyssalAssetsstandalone
+5. https://github.com/Baal-TehDriverman/hermes-agent-self-evolution
+
+I have a good-faith belief that the use of my copyrighted material in these repositories is not authorized by me, my agents, or the law.
+
+I hereby request that you remove or disable access to the infringing repositories listed above.
+
+Please see attached evidence package:
+- ip-manifest.json (SHA256 hashes + unique symbol names)
+- infringement-20260808-Baal-TehDriverman.md (detailed findings)
+
+Signature:
+[Your Full Legal Name]
+[Contact Information]

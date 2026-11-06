@@ -1,0 +1,10 @@
+
+*.log
+*.pid
+*.lock
+blocks/
+chainstate/
+indexes/
+banlist.dat
+peers.dat
+mempool.dat

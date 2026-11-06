@@ -1,0 +1,12 @@
+# Watermark: Living_Sin (intricos777-dot) + AI agents (Hermes, Lia, opencode) - collaborative work
+[game]
+name = "Oblivion (ModOrganizer)"
+exe = "modorganizer"
+args = "--run oblivion"
+env = { MO2_PROFILE = "Oblivion-Display-Tweaks" }
+
+[video]
+fullscreen = true
+
+[mods]
+load_order = "modorganizer/plugins.txt"

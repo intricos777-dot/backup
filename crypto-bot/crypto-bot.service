@@ -1,0 +1,22 @@
+[Unit]
+Description=Crypto Bot API + grid strategy engine (Himalaya / Coinbase)
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=livings
+WorkingDirectory=/home/livings/Projects/crypto-bot
+ExecStart=/usr/bin/env npx tsx src/index.ts
+Restart=always
+RestartSec=30
+StandardOutput=journal
+StandardError=journal
+SyslogIdentifier=crypto-bot
+EnvironmentFile=/home/livings/Projects/crypto-bot/.env
+Environment=NODE_ENV=production
+Environment=PORT=4123
+LimitNOFILE=65536
+
+[Install]
+WantedBy=multi-user.target

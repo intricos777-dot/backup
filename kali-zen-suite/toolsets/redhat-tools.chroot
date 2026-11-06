@@ -1,0 +1,136 @@
+# Red Hat — Offensive Security / Red Team Tooling
+# Reconnaissance
+nmap
+masscan
+naabu
+rustscan
+zmap
+unicornscan
+amass
+sublist3r
+subfinder
+assetfinder
+theHarvester
+recon-ng
+spiderfoot
+maltego
+shodan-cli
+censys-search
+
+# Web Application
+burpsuite
+zaproxy
+ffuf
+feroxbuster
+gobuster
+dirb
+dirbuster
+dirsearch
+katana
+nikto
+nuclei
+wpscan
+whatweb
+wafw00f
+sqlmap
+nosqlmap
+xsser
+commix
+dalfox
+arjun
+paramspider
+ffuf
+
+# Exploitation
+metasploit-framework
+searchsploit
+exploitdb
+routersploit
+beef-xss
+impacket-tools
+responder
+evil-winrm
+crackmapexec
+powermad
+empire
+ covenant
+
+# Password Attacks
+hydra
+john
+hashcat
+medusa
+ncrack
+cewl
+maskprocessor
+hashcat-utils
+hcxtools
+hcxkeys
+rainbowcrack
+ophcrack
+
+# Wireless
+aircrack-ng
+wifite2
+kismet
+reaver
+pixiewps
+mdk4
+mdk3
+bettercap
+hcxdumptool
+hcxpcapngtool
+
+# Post-Exploitation
+mimikatz
+bloodhound
+powerview
+powersploit
+koadic
+chisel
+ligolo-ng
+proxychains-ng
+socat
+
+# Social Engineering
+setoolkit
+king-phisher
+gophish
+evilginx2
+
+# Forensics / Anti-Forensics
+autopsy
+sleuthkit
+binwalk
+foremost
+volatility3
+rekall
+bulk_extractor
+hashdeep
+chkrootkit
+rkhunter
+lynis
+
+# Reverse Engineering
+ghidra
+radare2
+cutter
+x64dbg
+apktool
+jadx
+angr
+pwntools
+ropper
+one_gadget
+
+# Hardware / IoT
+hackrf
+rtl-sdr
+gqrx
+sdrangel
+gnuradio
+uhd
+aircrack-ng
+bluez
+bluemaho
+btcrack

@@ -1,0 +1,229 @@
+# Maintainer: Living Sin (intricos777-dot)
+# Co-Maintainer: Security Team <security@zen-suite.local>
+pkgname=zen-suite
+pkgver=1.2.0
+pkgrel=1
+pkgdesc="Zen Suite - Hardened Linux environments for security research and AI-driven operations"
+arch=('any')
+url="https://github.com/intricos777-dot/linux-zen-suite"
+license=('MIT')
+install=zen-suite.install
+
+source=(
+    "$pkgname-$pkgver.tar.gz::https://github.com/intricos777-dot/linux-zen-suite/releases/download/v$pkgver/zen-suite-$pkgver.tar.gz"
+    'zen-suite.pem'
+    'zen-suite.der'
+)
+
+sha256sums=(
+    # Placeholder filled from `git archive` of zen-suite-gh HEAD (9067831).
+    # RE-REGENERATE against the official piped git archive / release asset
+    # once the v1.2.0 tag is published; git-archive gzip need not match the
+    # GitHub release tarball byte-for-byte.
+    'a2dab38c4c47902d82de56202d57c06e446aed4f3b95a0885043ab457aeb5e25'
+    # USER ACTION: zen-suite.pem / zen-suite.der are not committed to the
+    # repo on this branch; replace 'SKIP' with sha256sums of the real files
+    # once they are added and their checksums are pinned.
+    'SKIP'
+    'SKIP'
+)
+
+validpgpkeys=(
+    # USER ACTION: no signing key is defined in the repo; 'ABCD1234' is a
+    # placeholder and MUST be replaced with the real GPG key fingerprint
+    # used to sign the release before this PKGBUILD is built or trusted.
+    'ABCD1234'
+)
+
+# Dependencies
+depends=(
+    'grub'
+    'shim'
+    'tpm2-tools'
+    'systemd-cryptsetup'
+    'aide'
+    'rkhunter'
+    'lynis'
+    'firejail'
+    'apparmor'
+    'audit'
+    'fail2ban'
+    'nftables'
+    'ollama'
+    'python'
+    'python-pip'
+    'redis'
+    'systemd'
+)
+
+optdepends=(
+    'yubikey-manager: Hardware token support for crypto operations'
+    'keepassxc: Password management'
+    'bitwarden: Cloud-synced password management'
+    'signal-desktop: Encrypted messaging'
+    'veracrypt: Cross-platform disk encryption'
+    'docker: Container runtime (kali-zen)'
+    'podman: Rootless container runtime'
+    'nvidia-utils: GPU acceleration for Ollama'
+    'mesa: AMD/Intel GPU acceleration for Ollama'
+)
+
+provides=('bde-patrol' 'signal-guard' 'local-function-guard')
+conflicts=('bde-patrol' 'signal-guard' 'local-function-guard')
+replaces=('bde-patrol' 'signal-guard' 'local-function-guard')
+
+backup=(
+    'etc/zen-suite/config.yaml'
+    'etc/zen-suite/hardening.conf'
+    'etc/bde-patrol/config.yaml'
+    'etc/bde-patrol/patrols.yaml'
+    'etc/signal-guard/config.yaml'
+    'etc/lam/config.yaml'
+    'etc/coinbase-agent-tools/config.yaml'
+    'etc/crypto-bot/config.yaml'
+    'etc/hermes-self-evolve/config.yaml'
+)
+
+options=('!strip' '!emptydirs')
+
+package() {
+    cd "$srcdir/$pkgname-$pkgver"
+
+    # Create directory structure
+    install -d "$pkgdir/etc/zen-suite"
+    install -d "$pkgdir/etc/zen-suite/scripts"
+    install -d "$pkgdir/etc/zen-suite/config"
+    install -d "$pkgdir/usr/bin"
+    install -d "$pkgdir/usr/share/zen-suite"
+    install -d "$pkgdir/usr/share/doc/zen-suite"
+    install -d "$pkgdir/usr/lib/systemd/system"
+    install -d "$pkgdir/usr/lib/udev/rules.d"
+    install -d "$pkgdir/etc/default"
+    install -d "$pkgdir/etc/crypttab"
+    install -d "$pkgdir/var/lib/zen-suite"
+    install -d "$pkgdir/var/log/zen-suite"
+    install -d "$pkgdir/var/lib/bde-patrol"
+    install -d "$pkgdir/var/log/bde-patrol"
+    install -d "$pkgdir/var/lib/lam"
+    install -d "$pkgdir/var/log/lam"
+    install -d "$pkgdir/var/lib/crypto-bot"
+    install -d "$pkgdir/var/log/crypto-bot"
+    install -d "$pkgdir/var/lib/ollama"
+    install -d "$pkgdir/var/cache/ollama"
+    install -d "$pkgdir/var/log/ollama"
+
+    # Install scripts
+    install -Dm755 scripts/install-zen.sh "$pkgdir/usr/bin/install-zen.sh"
+    install -Dm755 scripts/zen-verify "$pkgdir/usr/bin/zen-verify"
+    install -Dm755 scripts/zen-security "$pkgdir/usr/bin/zen-security"
+
+    # Install configuration files
+    install -Dm644 config/config.yaml "$pkgdir/etc/zen-suite/config.yaml"
+    install -Dm644 config/hardening.conf "$pkgdir/etc/zen-suite/hardening.conf"
+    install -Dm644 config/bde-patrol.yaml "$pkgdir/etc/bde-patrol/config.yaml"
+    install -Dm644 config/patrols.yaml "$pkgdir/etc/bde-patrol/patrols.yaml"
+    install -Dm644 config/signal-guard.yaml "$pkgdir/etc/signal-guard/config.yaml"
+    install -Dm644 config/lam.yaml "$pkgdir/etc/lam/config.yaml"
+    install -Dm644 config/ollama.conf "$pkgdir/etc/ollama/ollama.conf"
+    install -Dm644 config/coinbase-agent-tools.yaml "$pkgdir/etc/coinbase-agent-tools/config.yaml"
+    install -Dm644 config/crypto-bot.yaml "$pkgdir/etc/crypto-bot/config.yaml"
+    install -Dm644 config/hermes-self-evolve.yaml "$pkgdir/etc/hermes-self-evolve/config.yaml"
+
+    # Install systemd units
+    install -Dm644 systemd/bde-patrol.service "$pkgdir/usr/lib/systemd/system/bde-patrol.service"
+    install -Dm644 systemd/bde-patrol.timer "$pkgdir/usr/lib/systemd/system/bde-patrol.timer"
+    install -Dm644 systemd/signal-guard.service "$pkgdir/usr/lib/systemd/system/signal-guard.service"
+    install -Dm644 systemd/ollama.service "$pkgdir/usr/lib/systemd/system/ollama.service"
+    install -Dm644 systemd/ollama-hardening.conf "$pkgdir/etc/systemd/system/ollama.service.d/hardening.conf"
+    install -Dm644 systemd/hermes-self-evolve.service "$pkgdir/usr/lib/systemd/system/hermes-self-evolve.service"
+    install -Dm644 systemd/hermes-self-evolve.timer "$pkgdir/usr/lib/systemd/system/hermes-self-evolve.timer"
+
+    # Install sysctl hardening
+    install -Dm644 security/sysctl/zen-hardening.conf "$pkgdir/etc/sysctl.d/99-zen-hardening.conf"
+
+    # Install sysusers
+    install -Dm644 sysusers/zen-suite.conf "$pkgdir/usr/lib/sysusers.d/zen-suite.conf"
+
+    # Install tmpfiles
+    install -Dm644 tmpfiles/zen-suite.conf "$pkgdir/usr/lib/tmpfiles.d/zen-suite.conf"
+
+    # Install udev rules
+    install -Dm644 udev/99-zen.rules "$pkgdir/usr/lib/udev/rules.d/99-zen.rules"
+
+    # Install crypttab entry template
+    echo "cryptroot UUID=$(blkid -s UUID -o value /dev/nvme0n1p2) none luks,discard" > "$pkgdir/etc/crypttab"
+
+    # Install documentation
+    install -Dm644 docs/*.md "$pkgdir/usr/share/doc/zen-suite/"
+
+    # Install GPG keys
+    install -Dm644 "$srcdir/zen-suite.pem" "$pkgdir/etc/pki/zen-suite/zen-suite.pem"
+    install -Dm644 "$srcdir/zen-suite.der" "$pkgdir/etc/pki/zen-suite/zen-suite.der"
+
+    # Set permissions on sensitive files
+    chmod 600 "$pkgdir/etc/crypttab"
+    chmod 600 "$pkgdir/etc/zen-suite/config.yaml"
+    chmod 700 "$pkgdir/var/lib/zen-suite"
+    chmod 700 "$pkgdir/var/lib/bde-patrol"
+    chmod 700 "$pkgdir/var/lib/lam"
+
+    # Remove tar.gz if it was extracted into package
+    rm -f "$pkgdir/usr/share/zen-suite/zen-suite-$pkgver.tar.gz"
+}
+
+post_install() {
+    # Create zen-suite group and user
+    if ! getent group zen-suite >/dev/null 2>&1; then
+        groupadd -r zen-suite
+    fi
+
+    if ! getent passwd zen-suite >/dev/null 2>&1; then
+        useradd -r -g zen-suite -d /var/lib/zen-suite -s /usr/sbin/nologin \
+            -c "Zen Suite service user" zen-suite
+    fi
+
+    # Apply sysctl hardening
+    if [ -f /etc/sysctl.d/99-zen-hardening.conf ]; then
+        sysctl --system >/dev/null 2>&1 || true
+    fi
+
+    # Reload systemd units
+    systemctl daemon-reload 2>/dev/null || true
+
+    # Enable bde-patrol timer
+    systemctl enable bde-patrol.timer 2>/dev/null || true
+    systemctl start bde-patrol.timer 2>/dev/null || true
+
+    # Enable signal-guard
+    systemctl enable signal-guard 2>/dev/null || true
+    systemctl start signal-guard 2>/dev/null || true
+
+    # Initialize BDE patrol if not already done
+    if [ ! -f /var/lib/bde-patrol/baseline.db ]; then
+        echo "Initializing BDE patrol baseline..."
+        bde-patrol init --quiet 2>/dev/null || true
+    fi
+
+    echo "Zen Suite $pkgver installed."
+    echo "Run 'zen-verify --full' to verify installation."
+    echo "Run 'zen-security status' to check security posture."
+}
+
+post_upgrade() {
+    post_install "$@"
+}
+
+pre_remove() {
+    # Stop services before removal
+    systemctl stop bde-patrol.timer 2>/dev/null || true
+    systemctl stop signal-guard 2>/dev/null || true
+    systemctl stop ollama 2>/dev/null || true
+    systemctl stop hermes-self-evolve.timer 2>/dev/null || true
+    systemctl daemon-reload 2>/dev/null || true
+}
+
+post_remove() {
+    echo "Zen Suite removed."
+    echo "Configuration and logs preserved in /etc/zen-suite and /var/log/zen-suite"
+    echo "Remove manually with: rm -rf /etc/zen-suite /var/log/zen-suite /var/lib/zen-suite"
+}

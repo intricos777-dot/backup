@@ -1,0 +1,29 @@
+/* Watermark: Living_Sin (intricos777-dot) + AI agents (Hermes, Lia, opencode) - collaborative work */
+:root { color-scheme: dark; }
+* { box-sizing: border-box; }
+body {
+  margin: 0; font-family: system-ui, sans-serif; background: #10171a; color: #e8f0ea;
+  padding: env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left);
+}
+header {
+  display: flex; justify-content: space-between; align-items: center;
+  padding: 12px 16px; background: #0b3d2e; position: sticky; top: 0; z-index: 5;
+}
+header h1 { margin: 0; font-size: 1.15rem; }
+.view { padding: 14px; max-width: 640px; margin: 0 auto; }
+.hidden { display: none !important; }
+input, button { width: 100%; margin: 6px 0; padding: 12px; border-radius: 8px; border: 1px solid #2a3a31; background: #16211c; color: inherit; font-size: 1rem; }
+button { background: #1e6f52; border: none; font-weight: 600; }
+button:active { opacity: .8; }
+.tabs { display: flex; gap: 6px; }
+.tabs button { flex: 1; padding: 10px 4px; background: #1c2a24; }
+.tabs button.active { background: #1e6f52; }
+.card { background: #16211c; border: 1px solid #2a3a31; border-radius: 10px; padding: 12px; margin: 8px 0; }
+.card .row { display: flex; justify-content: space-between; gap: 8px; font-size: .95rem; }
+.badge { font-size: .75rem; padding: 2px 8px; border-radius: 99px; background: #2a3a31; text-transform: uppercase; }
+.badge.open { background: #3d5a2f; }
+.badge.in_transit { background: #8a6d1f; }
+.badge.delivered { background: #1e6f52; }
+.badge.claimed { background: #5a3d2f; }
+#map { height: 200px; margin-top: 10px; border-radius: 10px; background: #0b1012; font-size: .85rem; padding: 8px; overflow: auto; }
+#session { font-size: .85rem; opacity: .8; }

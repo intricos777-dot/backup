@@ -1,0 +1,4 @@
+__pycache__/
+
+# unit-file backups from the /home/livings -> livings rewrite
+.bak-*

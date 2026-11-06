@@ -1,0 +1,43 @@
+{
+  "name": "crypto-bot",
+  "version": "1.0.0",
+  "description": "Autonomous crypto trading bot — Himalaya Exchange + Coinbase sink + Faucet automation",
+  "type": "module",
+  "scripts": {
+    "start": "tsx src/index.ts",
+    "server": "tsx src/server/api.ts",
+    "trade": "tsx src/index.ts --strategy grid",
+    "faucet": "tsx src/faucets/cli.ts",
+    "faucet:start": "tsx src/faucets/cli.ts start",
+    "faucet:balances": "tsx src/faucets/cli.ts balances",
+    "faucet:claim": "tsx src/faucets/cli.ts claim",
+    "faucet:sweep": "tsx src/faucets/cli.ts sweep",
+    "faucet:init-creds": "tsx src/faucets/cli.ts init-credentials",
+    "lint": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@coinbase/cdp-sdk": "^1.56.0",
+    "@opensea/sdk": "^11.2.0",
+    "coinbase-api": "^1.2.6",
+    "dotenv": "^16.4.0",
+    "express": "^5.1.0",
+    "express-rate-limit": "^7.5.1",
+    "node-cron": "^3.0.0",
+    "opensea-js": "^8.1.1",
+    "playwright": "^1.48.0",
+    "winston": "^3.17.0"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.0",
+    "@types/node": "^22.0.0",
+    "@types/node-cron": "^3.0.0",
+    "@types/ws": "^8.18.1",
+    "tsx": "^4.19.0",
+    "typescript": "^5.6.0"
+  },
+  "allowScripts": {
+    "esbuild": "0.28.1",
+    "@opensea/seaport-js": "4.1.3",
+    "opensea-js": "8.1.1"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "name": "lia-cli",
+  "version": "1.0.0",
+  "description": "Offline CLI chat interface for Lia – syncs via the bridge API (port 4123)",
+  "type": "module",
+  "bin": {
+    "lia": "./src/index.ts"
+  },
+  "scripts": {
+    "start": "tsx src/index.ts",
+    "chat": "tsx src/index.ts",
+    "inbox": "tsx src/inbox-server.ts",
+    "test:inbox": "bash test-inbox.sh",
+    "lint": "tsc --noEmit"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.0",
+    "ws": "^8.22.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.20.2",
+    "@types/ws": "^8.18.1",
+    "tsx": "^4.19.0",
+    "typescript": "^5.9.3"
+  }
+}

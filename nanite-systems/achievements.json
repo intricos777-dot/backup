@@ -1,0 +1,26 @@
+[
+  {
+    "timestamp": "2026-08-05T23:53:17.669194+00:00",
+    "category": "integration",
+    "title": "Lia bridge online",
+    "detail": "nanite \u2194 Lia.CLI Bluetooth bridge operational"
+  },
+  {
+    "timestamp": "2026-08-05T23:53:19.429786+00:00",
+    "category": "protocol",
+    "title": "Bluetooth protocol initialized",
+    "detail": "Nanite/nanobot/Lia frequency protocol defined"
+  },
+  {
+    "timestamp": "2026-08-06T02:43:49.458231+00:00",
+    "category": "integration",
+    "title": "Lia bridge online",
+    "detail": "nanite \u2194 Lia.CLI Bluetooth bridge operational"
+  },
+  {
+    "timestamp": "2026-08-06T02:43:50.779602+00:00",
+    "category": "protocol",
+    "title": "Bluetooth protocol initialized",
+    "detail": "Nanite/nanobot/Lia frequency protocol defined"
+  }
+]

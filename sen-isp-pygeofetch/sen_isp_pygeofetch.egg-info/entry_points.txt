@@ -1,0 +1,2 @@
+[console_scripts]
+sen-geofetch = sen_isp.cli:app

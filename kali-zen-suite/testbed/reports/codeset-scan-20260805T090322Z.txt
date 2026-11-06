@@ -1,0 +1,23 @@
+=== Codeset Bug/0day Wrapper Scan ===
+Date: Wed Aug  5 09:03:22 AM UTC 2026
+Repo: /home/livings/Projects/kali-zen-suite
+
+[1] Git status
+ M toolsets/packages.chroot
+?? testbed/
+
+[2] Secret scan
+
+[3] Patch diff since last release tag
+ toolsets/blackhat-tools.chroot |  26 ++++++++
+ toolsets/redhat-tools.chroot   | 136 +++++++++++++++++++++++++++++++++++++++++
+ toolsets/whitehat-tools.chroot |  65 ++++++++++++++++++++
+ 3 files changed, 227 insertions(+)
+
+[4] Known vulnerability patterns
+testbed/vuln-app/server.py:44:# PATCH: removed shell=True RCE endpoint
+testbed/codeset-scan.sh:29:  grep -RInE "(shell=True|subprocess\.(call|run|Popen)\(|exec\(|eval\(|os\.system\(|pickle\.loads\(|yaml\.load\(|render_template_string\(|f\"SELECT|f'SELECT)" toolsets testbed 2>/dev/null || true
+
+[5] Dependency drift
+
+=== End ===

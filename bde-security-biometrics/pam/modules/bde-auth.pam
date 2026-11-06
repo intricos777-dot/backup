@@ -1,0 +1,23 @@
+# /etc/pam.d/bde-auth-local
+# BDE Touchpad biometrics for LOCAL console access (sudo, login, sddm).
+# NO faillock -- infinite password and authentication attempts.
+# Touchpad success skips the password; failure falls through to system-auth.
+#
+# Install:  sudo install -Dm644 pam/modules/bde-auth-local.pam /etc/pam.d/bde-auth-local
+# Wire in:  add 'auth include bde-auth-local' as the FIRST auth line in
+#           /etc/pam.d/sudo, /etc/pam.d/login, /etc/pam.d/sddm
+
+auth    sufficient   pam_bde_touchpad.so
+auth    include      system-auth
+
+# /etc/pam.d/bde-auth-remote
+# BDE Touchpad biometrics for REMOTE access (sshd).
+# faillock locks the account after 3 failed attempts.
+#
+# Install:  sudo install -Dm644 pam/modules/bde-auth-remote.pam /etc/pam.d/bde-auth-remote
+# Wire in:  add 'auth include bde-auth-remote' as the FIRST auth line in /etc/pam.d/sshd
+
+auth    required     pam_faillock.so preauth
+auth    sufficient   pam_bde_touchpad.so
+auth    required     pam_faillock.so authfail
+auth    include      system-auth

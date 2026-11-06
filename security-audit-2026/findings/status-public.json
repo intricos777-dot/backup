@@ -1,0 +1,80 @@
+{
+  "id": "pentest-public-20260918",
+  "title": "Public Pentest Report — Garuda Linux Local Host",
+  "system": "Garuda Linux (Arch-based), Linux 7.2.6-zen2-1-zen",
+  "scope": "Local-host / localhost attack surface (white-box, operator-owned)",
+  "status": "COMPLETED",
+  "timestamp": "2026-09-18T12:00:00Z",
+  "verified_against": "live system state 2026-09-18",
+  "external_attack_surface": "ZERO — firewalld + device-guard DROP policy blocks all non-whitelisted inbound",
+  "localhost_services": {
+    "1716": {
+      "service": "KDE Connect",
+      "risk": "medium",
+      "hardened": false,
+      "bound": "*:1716 (all interfaces, NOT 127.0.0.1)",
+      "auth": "none",
+      "note": "Correction from prior report: bound to all interfaces"
+    },
+    "4123": {
+      "service": "crypto-bot TSX API",
+      "risk": "high",
+      "hardened": false,
+      "bound": "127.0.0.1",
+      "auth": "none — BOT_API_KEY not set; mutating routes open in dev mode"
+    },
+    "53": {
+      "service": "DNSCrypt-proxy",
+      "risk": "low",
+      "hardened": "n/a",
+      "bound": "127.0.2.1",
+      "auth": "none (DNS only)"
+    },
+    "9040": {
+      "service": "Tor TransPort",
+      "risk": "low",
+      "hardened": "n/a",
+      "bound": "127.0.0.1",
+      "auth": "none (client proxy)"
+    },
+    "9050": {
+      "service": "Tor SOCKS",
+      "risk": "low",
+      "hardened": "n/a",
+      "bound": "127.0.0.1",
+      "auth": "none (client proxy)"
+    },
+    "21550": {
+      "service": "SRBMiner API",
+      "risk": "medium",
+      "hardened": false,
+      "bound": "0.0.0.0 (all interfaces, despite --api-bind in start script)",
+      "auth": "none"
+    }
+  },
+  "auditd_rules_loaded": 24,
+  "auditd_rules_loaded_note": "All 24 rules active (prior report incorrectly stated 20 of 24)",
+  "hardening_pending": {
+    "crypto-bot": "Set BOT_API_KEY and restart to enable bearer auth",
+    "srbminer": "Restart with --api-bind 127.0.0.1 to restrict to loopback",
+    "kdeconnect": "Disable LAN backend if unused across devices"
+  },
+  "recommendations": {
+    "in_progress": [],
+    "pending": [
+      "Set BOT_API_KEY env var and restart crypto-bot",
+      "Restart SRBMiner with --api-bind 127.0.0.1",
+      "Disable KDE Connect LAN backend if not actively used"
+    ],
+    "verified_secure": [
+      "SSH disabled (daemon dead, no host keys)",
+      "No containers (Docker/Podman/K8s)",
+      "No database services listening",
+      "No SMB/AD/LDAP",
+      "No RDP/VNC",
+      "firewalld + device-guard DROP policy active",
+      "OpenSnitch egress monitoring active",
+      "All 24 auditd rules loaded"
+    ]
+  }
+}

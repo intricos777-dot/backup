@@ -1,0 +1,16 @@
+[Unit]
+Description=AI Agent Launcher — processes queued notices
+After=network.target
+
+[Service]
+Type=simple
+User=livings
+WorkingDirectory=/home/livings/Projects/work-automation
+ExecStart=/home/livings/Projects/work-automation/venv/bin/python /home/livings/Projects/work-automation/agents/agent_launcher.py
+Restart=always
+RestartSec=10
+StandardOutput=append:/home/livings/Projects/work-automation/logs/launcher-stdout.log
+StandardError=append:/home/livings/Projects/work-automation/logs/launcher-stderr.log
+
+[Install]
+WantedBy=multi-user.target

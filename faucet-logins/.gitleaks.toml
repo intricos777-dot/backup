@@ -1,0 +1,9 @@
+[allowlist]
+description = "reCAPTCHA site keys are public client-side values"
+paths = [
+  '''sites\.json''',
+]
+regexes = [
+  '''6LeKl_ArAAAAALUwFiLDVmXxOa3fkPMtFcsVTabD''',
+  '''6LcLRHMUAAAAAImKcp7V9dcmD3ILWPEBJjlFnnrB''',
+]

@@ -1,0 +1,20 @@
+[2026-09-18T11:28:09.515044] === System Initialization ===
+[2026-09-18T11:28:09.515223] venv OK
+[2026-09-18T11:28:09.546302] DB ready: /home/livings/work-automation/db/work_notices.db
+[2026-09-18T11:28:09.577825] DB ready: /home/livings/work-automation/db/outreach.db
+[2026-09-18T11:28:09.602329] Himalaya accounts: ┌─────────────┬────────────┬─────────┐
+│ NAME        ┆ BACKENDS   ┆ DEFAULT │
+╞═════════════╪════════════╪═════════╡
+│ intricos777 ┆ imap, smtp ┆ yes     │
+└─────────────┴────────────┴─────────┘
+[2026-09-18T11:28:09.602541] Template created: linkedin_job.txt
+[2026-09-18T11:28:09.602875] Template created: indeed_job.txt
+[2026-09-18T11:28:09.602943] Template created: cold_outreach.txt
+[2026-09-18T11:28:09.602989] Template created: follow_up.txt
+[2026-09-18T11:28:09.603036] Template created: auto_ack.txt
+[2026-09-18T11:28:09.603084] Made executable: work-notice-broker.py
+[2026-09-18T11:28:09.603107] Made executable: outreach-monitor.py
+[2026-09-18T11:28:09.603146] Made executable: generate_lead_list.py
+[2026-09-18T11:28:10.116072] Service installed: work-notice-broker.service
+[2026-09-18T11:28:10.530098] Service installed: agent-launcher.service
+[2026-09-18T11:28:10.951808] Service installed: outreach-monitor.service

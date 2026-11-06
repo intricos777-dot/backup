@@ -1,0 +1,60 @@
+--- shadow group lookup ---
+getent_status=2
+--- auth file metadata ---
+644 root root /etc/passwd
+644 root root /etc/group
+600 root root /etc/shadow
+600 root root /etc/gshadow
+--- polkit pam files ---
+ls: cannot access '/etc/pam.d/polkit-1': No such file or directory
+-rw-r--r-- 1 root root 155 Oct 15 15:16 /usr/lib/pam.d/polkit-1
+--- polkit-agent-helper unit ---
+# /usr/lib/systemd/system/polkit-agent-helper@.service
+[Unit]
+Description=Authorization Manager Agent Helper
+Documentation=man:polkit(8)
+
+[Service]
+Type=oneshot
+DevicePolicy=closed
+ExecStart=/usr/lib/polkit-1/polkit-agent-helper-1 --socket-activated
+SuccessExitStatus=2
+StandardInput=socket
+StandardOutput=socket
+StandardError=journal
+LimitMEMLOCK=0
+LockPersonality=yes
+MemoryDenyWriteExecute=yes
+NoNewPrivileges=yes
+PrivateDevices=yes
+PrivateNetwork=yes
+PrivateTmp=yes
+ProtectControlGroups=yes
+ProtectHome=yes
+ProtectKernelModules=yes
+ProtectKernelLogs=yes
+ProtectKernelTunables=yes
+ProtectSystem=strict
+ProtectClock=yes
+ProtectHostname=yes
+RemoveIPC=yes
+RestrictAddressFamilies=AF_UNIX
+RestrictNamespaces=yes
+RestrictRealtime=yes
+RestrictSUIDSGID=yes
+SystemCallArchitectures=native
+SystemCallFilter=@system-service
+UMask=0077
+--- faillock config ---
+55:admin_group = shield-admin
+58:deny = 10
+64:unlock_time = 30
+--- faillock tally dir ---
+ls: cannot access '/var/lib/faillock': No such file or directory
+--- sudo noninteractive probe ---
+sudo: a password is required
+sudo_status=1
+--- fix scripts ---
+adc608aacf6301bb07649bb5e36c8efb894297ba3ee99b9fceb2a239952fce56  /home/livingsin/Projects/zen-hardening/repair-root-access.sh
+5cb3dd8cd3bf0aabd44e76fbb29ca77d2bc5c882b9b2a961db0a5e6a05bdfc6b  /home/livingsin/root-access-repair.sh
+ce1e134d59b6757cb572384b9b5c904e85eabc251f40d779ae853ccdb0388a6b  /home/livingsin/root-fleet-apply.sh

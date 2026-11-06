@@ -1,0 +1,6 @@
+# Private
+
+Proprietary. Do not make this repository public.
+
+The public-facing faucet frontend is served from a separate deployment. Keep
+this repository private so the source is not exposed.

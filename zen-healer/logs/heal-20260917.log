@@ -1,0 +1,186 @@
+[2026-09-17T11:51:40.989256] exit=0
+=== Zen Healer Pass === 2026-09-17T11:51:40.304702
+Issues found: 6
+Fixes applied: 1
+  ISSUE: {'type': 'service', 'service': 'cronie', 'status': 'inactive'}
+  ISSUE: {'type': 'process_down', 'process': 'CCMini.exe'}
+  ISSUE: {'type': 'process_down', 'process': 'waydroid'}
+  ISSUE: {'type': 'process_down', 'process': 'kdeinit5'}
+  ISSUE: {'type': 'waydroid_down', 'detail': {'running': False, 'raw': 'UNKNOWN'}}
+  ISSUE: {'type': 'steam_errors', 'detail': {'latest_log': '/home/livings/.local/share/Steam/steamapps/common/Once Human/ccmini/logs/m20260904175832.log', 'has_errors': True, 'size_bytes': 91836}}
+  FIX: {'action': 'restart cronie', 'rc': 0, 'output': ''}
+Log: /home/livings/zen/ai-healer/logs/heal-20260917-115140.json
+[2026-09-17T11:57:04.247928] exit=0
+=== Zen Healer Pass === 2026-09-17T11:57:03.706953
+Issues found: 7
+Fixes applied: 1
+  ISSUE: {'type': 'service', 'service': 'cronie', 'status': 'inactive'}
+  ISSUE: {'type': 'process_down', 'process': 'CCMini.exe'}
+  ISSUE: {'type': 'process_down', 'process': 'Steam'}
+  ISSUE: {'type': 'process_down', 'process': 'waydroid'}
+  ISSUE: {'type': 'process_down', 'process': 'kdeinit5'}
+  ISSUE: {'type': 'waydroid_down', 'detail': {'running': False, 'raw': 'UNKNOWN'}}
+  ISSUE: {'type': 'steam_errors', 'detail': {'latest_log': '/home/livings/.local/share/Steam/steamapps/common/Once Human/ccmini/logs/m20260904175832.log', 'has_errors': True, 'size_bytes': 91836}}
+  FIX: {'action': 'restart cronie', 'rc': 0, 'output': ''}
+Log: /home/livings/zen/ai-healer/logs/heal-20260917-115703.json
+[2026-09-17T12:02:06.390347] exit=0
+=== Zen Healer Pass === 2026-09-17T12:02:05.823470
+Issues found: 6
+Fixes applied: 0
+  ISSUE: {'type': 'process_down', 'process': 'CCMini.exe'}
+  ISSUE: {'type': 'process_down', 'process': 'Steam'}
+  ISSUE: {'type': 'process_down', 'process': 'waydroid'}
+  ISSUE: {'type': 'process_down', 'process': 'kdeinit5'}
+  ISSUE: {'type': 'waydroid_down', 'detail': {'running': False, 'raw': 'UNKNOWN'}}
+  ISSUE: {'type': 'steam_errors', 'detail': {'latest_log': '/home/livings/.local/share/Steam/steamapps/common/Once Human/ccmini/logs/m20260904175832.log', 'has_errors': True, 'size_bytes': 91836}}
+Log: /home/livings/zen/ai-healer/logs/heal-20260917-120205.json
+[2026-09-17T12:07:08.460865] exit=0
+=== Zen Healer Pass === 2026-09-17T12:07:07.851233
+Issues found: 4
+Fixes applied: 0
+  ISSUE: {'type': 'process_down', 'process': 'CCMini.exe'}
+  ISSUE: {'type': 'process_down', 'process': 'kdeinit5'}
+  ISSUE: {'type': 'waydroid_down', 'detail': {'running': False, 'raw': 'UNKNOWN'}}
+  ISSUE: {'type': 'steam_errors', 'detail': {'latest_log': '/home/livings/.local/share/Steam/steamapps/common/Once Human/ccmini/logs/m20260904175832.log', 'has_errors': True, 'size_bytes': 91836}}
+Log: /home/livings/zen/ai-healer/logs/heal-20260917-120707.json
+[2026-09-17T12:12:16.698832] exit=0
+=== Zen Healer Pass === 2026-09-17T12:12:16.274546
+Issues found: 4
+Fixes applied: 0
+  ISSUE: {'type': 'process_down', 'process': 'CCMini.exe'}
+  ISSUE: {'type': 'process_down', 'process': 'kdeinit5'}
+  ISSUE: {'type': 'waydroid_down', 'detail': {'running': False, 'raw': 'UNKNOWN'}}
+  ISSUE: {'type': 'steam_errors', 'detail': {'latest_log': '/home/livings/.local/share/Steam/steamapps/common/Once Human/ccmini/logs/m20260904175832.log', 'has_errors': True, 'size_bytes': 91836}}
+Log: /home/livings/zen/ai-healer/logs/heal-20260917-121216.json
+[2026-09-17T12:17:18.490531] exit=0
+=== Zen Healer Pass === 2026-09-17T12:17:17.845065
+Issues found: 4
+Fixes applied: 0
+  ISSUE: {'type': 'process_down', 'process': 'CCMini.exe'}
+  ISSUE: {'type': 'process_down', 'process': 'kdeinit5'}
+  ISSUE: {'type': 'waydroid_down', 'detail': {'running': False, 'raw': 'UNKNOWN'}}
+  ISSUE: {'type': 'steam_errors', 'detail': {'latest_log': '/home/livings/.local/share/Steam/steamapps/common/Once Human/ccmini/logs/m20260904175832.log', 'has_errors': True, 'size_bytes': 91836}}
+Log: /home/livings/zen/ai-healer/logs/heal-20260917-121717.json
+[2026-09-17T12:22:20.273017] exit=0
+=== Zen Healer Pass === 2026-09-17T12:22:18.861137
+Issues found: 4
+Fixes applied: 0
+  ISSUE: {'type': 'process_down', 'process': 'CCMini.exe'}
+  ISSUE: {'type': 'process_down', 'process': 'kdeinit5'}
+  ISSUE: {'type': 'waydroid_down', 'detail': {'running': False, 'raw': 'UNKNOWN'}}
+  ISSUE: {'type': 'steam_errors', 'detail': {'latest_log': '/home/livings/.local/share/Steam/steamapps/common/Once Human/ccmini/logs/m20260904175832.log', 'has_errors': True, 'size_bytes': 91836}}
+Log: /home/livings/zen/ai-healer/logs/heal-20260917-122218.json
+[2026-09-17T12:27:19.790084] exit=0
+=== Zen Healer Pass === 2026-09-17T12:27:19.015947
+Issues found: 4
+Fixes applied: 0
+  ISSUE: {'type': 'process_down', 'process': 'CCMini.exe'}
+  ISSUE: {'type': 'process_down', 'process': 'kdeinit5'}
+  ISSUE: {'type': 'waydroid_down', 'detail': {'running': False, 'raw': 'UNKNOWN'}}
+  ISSUE: {'type': 'steam_errors', 'detail': {'latest_log': '/home/livings/.local/share/Steam/steamapps/common/Once Human/ccmini/logs/m20260904175832.log', 'has_errors': True, 'size_bytes': 91836}}
+Log: /home/livings/zen/ai-healer/logs/heal-20260917-122719.json
+[2026-09-17T12:32:20.478870] exit=0
+=== Zen Healer Pass === 2026-09-17T12:32:19.965850
+Issues found: 4
+Fixes applied: 0
+  ISSUE: {'type': 'process_down', 'process': 'CCMini.exe'}
+  ISSUE: {'type': 'process_down', 'process': 'kdeinit5'}
+  ISSUE: {'type': 'waydroid_down', 'detail': {'running': False, 'raw': 'UNKNOWN'}}
+  ISSUE: {'type': 'steam_errors', 'detail': {'latest_log': '/home/livings/.local/share/Steam/steamapps/common/Once Human/ccmini/logs/m20260904175832.log', 'has_errors': True, 'size_bytes': 91836}}
+Log: /home/livings/zen/ai-healer/logs/heal-20260917-123219.json
+[2026-09-17T12:37:29.525675] exit=0
+=== Zen Healer Pass === 2026-09-17T12:37:27.820809
+Issues found: 4
+Fixes applied: 0
+  ISSUE: {'type': 'process_down', 'process': 'CCMini.exe'}
+  ISSUE: {'type': 'process_down', 'process': 'kdeinit5'}
+  ISSUE: {'type': 'waydroid_down', 'detail': {'running': False, 'raw': 'UNKNOWN'}}
+  ISSUE: {'type': 'steam_errors', 'detail': {'latest_log': '/home/livings/.local/share/Steam/steamapps/common/Once Human/ccmini/logs/m20260904175832.log', 'has_errors': True, 'size_bytes': 91836}}
+Log: /home/livings/zen/ai-healer/logs/heal-20260917-123727.json
+[2026-09-17T12:42:31.726697] exit=0
+=== Zen Healer Pass === 2026-09-17T12:42:31.297337
+Issues found: 4
+Fixes applied: 0
+  ISSUE: {'type': 'process_down', 'process': 'CCMini.exe'}
+  ISSUE: {'type': 'process_down', 'process': 'kdeinit5'}
+  ISSUE: {'type': 'waydroid_down', 'detail': {'running': False, 'raw': 'UNKNOWN'}}
+  ISSUE: {'type': 'steam_errors', 'detail': {'latest_log': '/home/livings/.local/share/Steam/steamapps/common/Once Human/ccmini/logs/m20260904175832.log', 'has_errors': True, 'size_bytes': 91836}}
+Log: /home/livings/zen/ai-healer/logs/heal-20260917-124231.json
+[2026-09-17T12:47:33.431967] exit=0
+=== Zen Healer Pass === 2026-09-17T12:47:33.046974
+Issues found: 4
+Fixes applied: 0
+  ISSUE: {'type': 'process_down', 'process': 'CCMini.exe'}
+  ISSUE: {'type': 'process_down', 'process': 'kdeinit5'}
+  ISSUE: {'type': 'waydroid_down', 'detail': {'running': False, 'raw': 'UNKNOWN'}}
+  ISSUE: {'type': 'steam_errors', 'detail': {'latest_log': '/home/livings/.local/share/Steam/steamapps/common/Once Human/ccmini/logs/m20260904175832.log', 'has_errors': True, 'size_bytes': 91836}}
+Log: /home/livings/zen/ai-healer/logs/heal-20260917-124733.json
+[2026-09-17T12:52:34.073090] exit=0
+=== Zen Healer Pass === 2026-09-17T12:52:33.688626
+Issues found: 4
+Fixes applied: 0
+  ISSUE: {'type': 'process_down', 'process': 'CCMini.exe'}
+  ISSUE: {'type': 'process_down', 'process': 'kdeinit5'}
+  ISSUE: {'type': 'waydroid_down', 'detail': {'running': False, 'raw': 'UNKNOWN'}}
+  ISSUE: {'type': 'steam_errors', 'detail': {'latest_log': '/home/livings/.local/share/Steam/steamapps/common/Once Human/ccmini/logs/m20260904175832.log', 'has_errors': True, 'size_bytes': 91836}}
+Log: /home/livings/zen/ai-healer/logs/heal-20260917-125233.json
+[2026-09-17T12:57:39.152750] exit=0
+=== Zen Healer Pass === 2026-09-17T12:57:38.754643
+Issues found: 4
+Fixes applied: 0
+  ISSUE: {'type': 'process_down', 'process': 'CCMini.exe'}
+  ISSUE: {'type': 'process_down', 'process': 'kdeinit5'}
+  ISSUE: {'type': 'waydroid_down', 'detail': {'running': False, 'raw': 'UNKNOWN'}}
+  ISSUE: {'type': 'steam_errors', 'detail': {'latest_log': '/home/livings/.local/share/Steam/steamapps/common/Once Human/ccmini/logs/m20260904175832.log', 'has_errors': True, 'size_bytes': 91836}}
+Log: /home/livings/zen/ai-healer/logs/heal-20260917-125738.json
+[2026-09-17T13:02:40.998659] exit=0
+=== Zen Healer Pass === 2026-09-17T13:02:40.590335
+Issues found: 4
+Fixes applied: 0
+  ISSUE: {'type': 'process_down', 'process': 'CCMini.exe'}
+  ISSUE: {'type': 'process_down', 'process': 'kdeinit5'}
+  ISSUE: {'type': 'waydroid_down', 'detail': {'running': False, 'raw': 'UNKNOWN'}}
+  ISSUE: {'type': 'steam_errors', 'detail': {'latest_log': '/home/livings/.local/share/Steam/steamapps/common/Once Human/ccmini/logs/m20260904175832.log', 'has_errors': True, 'size_bytes': 91836}}
+Log: /home/livings/zen/ai-healer/logs/heal-20260917-130240.json
+[2026-09-17T13:07:44.121423] exit=0
+=== Zen Healer Pass === 2026-09-17T13:07:43.758599
+Issues found: 4
+Fixes applied: 0
+  ISSUE: {'type': 'process_down', 'process': 'CCMini.exe'}
+  ISSUE: {'type': 'process_down', 'process': 'kdeinit5'}
+  ISSUE: {'type': 'waydroid_down', 'detail': {'running': False, 'raw': 'UNKNOWN'}}
+  ISSUE: {'type': 'steam_errors', 'detail': {'latest_log': '/home/livings/.local/share/Steam/steamapps/common/Once Human/ccmini/logs/m20260904175832.log', 'has_errors': True, 'size_bytes': 91836}}
+Log: /home/livings/zen/ai-healer/logs/heal-20260917-130743.json
+[2026-09-17T15:37:10.410537] exit=0
+=== Zen Healer Pass === 2026-09-17T15:37:09.829000
+Issues found: 7
+Fixes applied: 1
+  ISSUE: {'type': 'service', 'service': 'cronie', 'status': 'inactive'}
+  ISSUE: {'type': 'process_down', 'process': 'CCMini.exe'}
+  ISSUE: {'type': 'process_down', 'process': 'Steam'}
+  ISSUE: {'type': 'process_down', 'process': 'waydroid'}
+  ISSUE: {'type': 'process_down', 'process': 'kdeinit5'}
+  ISSUE: {'type': 'waydroid_down', 'detail': {'running': False, 'raw': 'UNKNOWN'}}
+  ISSUE: {'type': 'steam_errors', 'detail': {'latest_log': '/home/livings/.local/share/Steam/steamapps/common/Once Human/ccmini/logs/m20260904175832.log', 'has_errors': True, 'size_bytes': 91836}}
+  FIX: {'action': 'restart cronie', 'rc': 0, 'output': ''}
+Log: /home/livings/zen/ai-healer/logs/heal-20260917-153709.json
+[2026-09-17T15:42:10.498210] exit=0
+=== Zen Healer Pass === 2026-09-17T15:42:10.111299
+Issues found: 5
+Fixes applied: 0
+  ISSUE: {'type': 'process_down', 'process': 'CCMini.exe'}
+  ISSUE: {'type': 'process_down', 'process': 'waydroid'}
+  ISSUE: {'type': 'process_down', 'process': 'kdeinit5'}
+  ISSUE: {'type': 'waydroid_down', 'detail': {'running': False, 'raw': 'UNKNOWN'}}
+  ISSUE: {'type': 'steam_errors', 'detail': {'latest_log': '/home/livings/.local/share/Steam/steamapps/common/Once Human/ccmini/logs/m20260904175832.log', 'has_errors': True, 'size_bytes': 91836}}
+Log: /home/livings/zen/ai-healer/logs/heal-20260917-154210.json
+[2026-09-17T15:47:11.093093] exit=0
+=== Zen Healer Pass === 2026-09-17T15:47:10.236947
+Issues found: 5
+Fixes applied: 0
+  ISSUE: {'type': 'process_down', 'process': 'CCMini.exe'}
+  ISSUE: {'type': 'process_down', 'process': 'waydroid'}
+  ISSUE: {'type': 'process_down', 'process': 'kdeinit5'}
+  ISSUE: {'type': 'waydroid_down', 'detail': {'running': False, 'raw': 'UNKNOWN'}}
+  ISSUE: {'type': 'steam_errors', 'detail': {'latest_log': '/home/livings/.local/share/Steam/steamapps/common/Once Human/ccmini/logs/m20260904175832.log', 'has_errors': True, 'size_bytes': 91836}}
+Log: /home/livings/zen/ai-healer/logs/heal-20260917-154710.json

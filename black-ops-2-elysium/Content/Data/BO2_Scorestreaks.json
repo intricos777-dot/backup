@@ -1,0 +1,22 @@
+[
+  {"name":"UAV","cost":425,"type":"support"},
+  {"name":"RC-XD","cost":500,"type":"lethal"},
+  {"name":"Care Package","cost":550,"type":"support"},
+  {"name":"Hunter Killer Drone","cost":600,"type":"lethal"},
+  {"name":"Counter-UAV","cost":650,"type":"support"},
+  {"name":"Guardian","cost":650,"type":"lethal"},
+  {"name":"Hellstorm Missile","cost":750,"type":"lethal"},
+  {"name":"Lightning Strike","cost":800,"type":"lethal"},
+  {"name":"Death Machine","cost":850,"type":"lethal"},
+  {"name":"Sentry Gun","cost":900,"type":"lethal"},
+  {"name":"War Machine","cost":950,"type":"lethal"},
+  {"name":"Dragonfire","cost":1000,"type":"lethal"},
+  {"name":"AGR","cost":1050,"type":"lethal"},
+  {"name":"Stealth Chopper","cost":1100,"type":"lethal"},
+  {"name":"Escort Drone","cost":1150,"type":"lethal"},
+  {"name":"Warthog","cost":1200,"type":"lethal"},
+  {"name":"Orbital VSAT","cost":1250,"type":"support"},
+  {"name":"Lodestar","cost":1250,"type":"lethal"},
+  {"name":"VTOL Warship","cost":1300,"type":"lethal"},
+  {"name":"Swarm","cost":1400,"type":"lethal"}
+]

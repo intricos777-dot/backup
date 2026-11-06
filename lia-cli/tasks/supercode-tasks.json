@@ -1,0 +1,44 @@
+{
+  "_watermark": "Living_Sin (intricos777-dot) + AI agents (Hermes, Lia, opencode) - collaborative work",
+  "allocated_to": "supercode",
+  "generated_by": "lia-cli",
+  "synced_from": "/home/sin/Projects/lia-cli/tasks/active-plan.json",
+  "generated_at": "2026-08-15T08:00:00Z",
+  "projects": [
+    {
+      "name": "void-supercode-local",
+      "repo": "/home/sin/.hermes/scripts/supercode",
+      "repo_hint": "wrapper delegates to /usr/bin/supercode via lin-antimalware policy bridge (tools.bridge 'supercode'/'integrity.read'). Config at /home/sin/.config/supercode/{cli-config.json,settings.json}.",
+      "status": "completed",
+      "priority": 3,
+      "tasks": [
+        {"id":"vs-1","title":"Make the local (Void) supercode wrapper run our version so 'supercode init' works","status":"completed"},
+        {"id":"vs-2","title":"Fix lin-antimalware policy bridge authorization for supercode integrity.read","status":"completed"},
+        {"id":"vs-3","title":"Verify supercode init starts an interactive session end to end","status":"completed"}
+      ]
+    },
+    {
+      "name": "twilight-elysium",
+      "repo": "/home/sin/Projects/twilight-elysium",
+      "repo_hint": "Standalone copy exists at /home/sin/Projects/twilight-elysium.",
+      "status": "completed",
+      "priority": 2,
+      "tasks": [
+        {"id":"te-1","title":"Remove engines/twilight-elysium from gaming-unified","status":"completed"},
+        {"id":"te-2","title":"Publish /home/sin/Projects/twilight-elysium as its own PRIVATE GitHub repository","status":"completed"}
+      ]
+    },
+    {
+      "name": "spacecraft-blueprint-simulator",
+      "repo": "/home/sin/Projects/spacecraft-blueprint-simulator",
+      "status": "completed",
+      "priority": 1,
+      "tasks": [
+        {"id":"sbs-1","title":"Ingest real reference data instead of hardcoded lists","status":"completed"},
+        {"id":"sbs-2","title":"Add convergence detection so GA stops early","status":"completed"},
+        {"id":"sbs-3","title":"Generate Markdown design reports for best blueprints","status":"completed"},
+        {"id":"sbs-4","title":"Push best blueprints and reports to GitHub automatically","status":"completed"}
+      ]
+    }
+  ]
+}

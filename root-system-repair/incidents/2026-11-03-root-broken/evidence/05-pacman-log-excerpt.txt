@@ -1,0 +1,86 @@
+--- pacman: snapshot 74 creation (2026-10-31 ollama) ---
+6464:[2026-10-31T15:26:16-0700] [ALPM-SCRIPTLET] svt-hevc 1.5.1-4
+6465:[2026-10-31T15:26:16-0700] [ALPM] running '99-pacnew-check.hook'...
+6466:[2026-10-31T15:26:17-0700] [ALPM] running 'gtk-update-icon-cache.hook'...
+6467:[2026-10-31T15:26:17-0700] [ALPM] running 'update-desktop-database.hook'...
+6468:[2026-10-31T15:26:17-0700] [ALPM] running 'zz-snap-pac-post.hook'...
+6469:[2026-10-31T15:26:17-0700] [ALPM-SCRIPTLET] ==> root: 72
+6470:[2026-10-31T15:26:17-0700] [ALPM] running 'zzz_post.hook'...
+6471:[2026-10-31T15:52:13-0700] [PACMAN] Running 'pacman -S --noconfirm ollama'
+6472:[2026-10-31T15:58:12-0700] [PACMAN] Running 'pacman -S --noconfirm ollama'
+6473:[2026-10-31T15:59:51-0700] [ALPM] running '01-snapshot-reject.hook'...
+6474:[2026-10-31T15:59:51-0700] [ALPM] running '05-snap-pac-pre.hook'...
+6475:[2026-10-31T15:59:51-0700] [ALPM-SCRIPTLET] ==> root: 73
+6476:[2026-10-31T15:59:51-0700] [ALPM] transaction started
+6477:[2026-10-31T15:59:51-0700] [ALPM] installed ollama (0.40.11-1)
+6478:[2026-10-31T15:59:51-0700] [ALPM] transaction completed
+6479:[2026-10-31T15:59:51-0700] [ALPM] running '20-systemd-sysusers.hook'...
+6480:[2026-10-31T15:59:52-0700] [ALPM-SCRIPTLET] Creating group 'ollama' with GID 951.
+6481:[2026-10-31T15:59:52-0700] [ALPM-SCRIPTLET] Creating user 'ollama' (ollama user) with UID 951 and GID 951.
+6482:[2026-10-31T15:59:52-0700] [ALPM] running '21-systemd-tmpfiles.hook'...
+6483:[2026-10-31T15:59:52-0700] [ALPM] running '30-systemd-daemon-reload-system.hook'...
+6484:[2026-10-31T15:59:52-0700] [ALPM] running '35-systemd-update.hook'...
+6485:[2026-10-31T15:59:52-0700] [ALPM] running '99-foreign.hook'...
+6486:[2026-10-31T15:59:52-0700] [ALPM-SCRIPTLET] accounts-qml-module 0.7-6
+6487:[2026-10-31T15:59:52-0700] [ALPM-SCRIPTLET] aider-install 0.2.0-1
+6488:[2026-10-31T15:59:52-0700] [ALPM-SCRIPTLET] hermes-agent-bin 0.22.5-2
+6489:[2026-10-31T15:59:52-0700] [ALPM-SCRIPTLET] hermes-decomp-bin 0.2.4-1
+6490:[2026-10-31T15:59:52-0700] [ALPM-SCRIPTLET] hermes-one-bin 0.7.7-1
+6491:[2026-10-31T15:59:52-0700] [ALPM-SCRIPTLET] hermes-relayer-bin 1.13.3-1
+6492:[2026-10-31T15:59:52-0700] [ALPM-SCRIPTLET] hermes-webui-desktop-appimage 0.7.0-1
+6493:[2026-10-31T15:59:52-0700] [ALPM-SCRIPTLET] hermes-webui-git 0.52.492.r1191.gc11ea0341-1
+6494:[2026-10-31T15:59:52-0700] [ALPM-SCRIPTLET] kodexbar-suite 0.12.18-1
+6495:[2026-10-31T15:59:52-0700] [ALPM-SCRIPTLET] opencode-bin 1.19.4-1
+6496:[2026-10-31T15:59:52-0700] [ALPM-SCRIPTLET] python-hbctool 0.1.5-1
+6497:[2026-10-31T15:59:52-0700] [ALPM-SCRIPTLET] sparksdr-bin 2.0.992-1
+6498:[2026-10-31T15:59:52-0700] [ALPM] running '99-orphans.hook'...
+6499:[2026-10-31T15:59:52-0700] [ALPM-SCRIPTLET] accounts-qml-module 0.7-6
+6500:[2026-10-31T15:59:52-0700] [ALPM-SCRIPTLET] boost 1.92.0-1
+6501:[2026-10-31T15:59:52-0700] [ALPM-SCRIPTLET] bun 1.4.4-1
+6502:[2026-10-31T15:59:52-0700] [ALPM-SCRIPTLET] cmake 4.4.4-1
+6503:[2026-10-31T15:59:52-0700] [ALPM-SCRIPTLET] dbus-glib 0.116-1
+6504:[2026-10-31T15:59:52-0700] [ALPM-SCRIPTLET] electron39 39.8.10-3
+6505:[2026-10-31T15:59:52-0700] [ALPM-SCRIPTLET] electron44 44.9.3-1
+6506:[2026-10-31T15:59:52-0700] [ALPM-SCRIPTLET] ffmpeg4.4 4.4.8-5
+6507:[2026-10-31T15:59:52-0700] [ALPM-SCRIPTLET] flashrom 1.8.0-1
+6508:[2026-10-31T15:59:52-0700] [ALPM-SCRIPTLET] gnuradio 3.10.12.0-18
+6509:[2026-10-31T15:59:52-0700] [ALPM-SCRIPTLET] gtksourceview3 1:3.24.11+r30+gd880929f-1
+6510:[2026-10-31T15:59:52-0700] [ALPM-SCRIPTLET] libcbor 0.14.0-1
+6511:[2026-10-31T15:59:52-0700] [ALPM-SCRIPTLET] libjcat 0.2.6-1
+6512:[2026-10-31T15:59:52-0700] [ALPM-SCRIPTLET] opencv 5.0.0-13
+6513:[2026-10-31T15:59:52-0700] [ALPM-SCRIPTLET] python-build 1.6.1-1
+6514:[2026-10-31T15:59:52-0700] [ALPM-SCRIPTLET] python-construct 2.10.70-6
+6515:[2026-10-31T15:59:52-0700] [ALPM-SCRIPTLET] python-installer 1.1.0-1
+6516:[2026-10-31T15:59:52-0700] [ALPM-SCRIPTLET] python-poetry-core 2.5.0-1
+6517:[2026-10-31T15:59:52-0700] [ALPM-SCRIPTLET] python-requests 2.34.2-1
+6518:[2026-10-31T15:59:52-0700] [ALPM-SCRIPTLET] rust 1:1.99.1-1
+6519:[2026-10-31T15:59:52-0700] [ALPM-SCRIPTLET] svt-hevc 1.5.1-4
+6520:[2026-10-31T15:59:52-0700] [ALPM] running '99-pacnew-check.hook'...
+6521:[2026-10-31T15:59:52-0700] [ALPM] running 'zz-snap-pac-post.hook'...
+6522:[2026-10-31T15:59:53-0700] [ALPM-SCRIPTLET] ==> root: 74
+6523:[2026-10-31T15:59:53-0700] [ALPM] running 'zzz_post.hook'...
+
+--- pacman: 2026-11-03 ---
+6524:[2026-11-03T12:37:53-0800] [PACMAN] Running 'pacman -S --needed --noconfirm archiso'
+
+--- pacman: last 20 lines ---
+[2026-10-31T15:59:52-0700] [ALPM-SCRIPTLET] electron44 44.9.3-1
+[2026-10-31T15:59:52-0700] [ALPM-SCRIPTLET] ffmpeg4.4 4.4.8-5
+[2026-10-31T15:59:52-0700] [ALPM-SCRIPTLET] flashrom 1.8.0-1
+[2026-10-31T15:59:52-0700] [ALPM-SCRIPTLET] gnuradio 3.10.12.0-18
+[2026-10-31T15:59:52-0700] [ALPM-SCRIPTLET] gtksourceview3 1:3.24.11+r30+gd880929f-1
+[2026-10-31T15:59:52-0700] [ALPM-SCRIPTLET] libcbor 0.14.0-1
+[2026-10-31T15:59:52-0700] [ALPM-SCRIPTLET] libjcat 0.2.6-1
+[2026-10-31T15:59:52-0700] [ALPM-SCRIPTLET] opencv 5.0.0-13
+[2026-10-31T15:59:52-0700] [ALPM-SCRIPTLET] python-build 1.6.1-1
+[2026-10-31T15:59:52-0700] [ALPM-SCRIPTLET] python-construct 2.10.70-6
+[2026-10-31T15:59:52-0700] [ALPM-SCRIPTLET] python-installer 1.1.0-1
+[2026-10-31T15:59:52-0700] [ALPM-SCRIPTLET] python-poetry-core 2.5.0-1
+[2026-10-31T15:59:52-0700] [ALPM-SCRIPTLET] python-requests 2.34.2-1
+[2026-10-31T15:59:52-0700] [ALPM-SCRIPTLET] rust 1:1.99.1-1
+[2026-10-31T15:59:52-0700] [ALPM-SCRIPTLET] svt-hevc 1.5.1-4
+[2026-10-31T15:59:52-0700] [ALPM] running '99-pacnew-check.hook'...
+[2026-10-31T15:59:52-0700] [ALPM] running 'zz-snap-pac-post.hook'...
+[2026-10-31T15:59:53-0700] [ALPM-SCRIPTLET] ==> root: 74
+[2026-10-31T15:59:53-0700] [ALPM] running 'zzz_post.hook'...
+[2026-11-03T12:37:53-0800] [PACMAN] Running 'pacman -S --needed --noconfirm archiso'

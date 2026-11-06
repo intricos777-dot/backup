@@ -1,0 +1,144 @@
+{
+  "$schema": "https://opencode.ai/theme.json",
+  "defs": {
+    "bg": "#0A0A0C",
+    "panel": "#1A1418",
+    "element": "#2A242A",
+    "border": "#3A3440",
+    "borderActive": "#FFD700",
+    "text": "#E8E4DD",
+    "muted": "#9AA0A6",
+    "accent": "#FFD700",
+    "accent2": "#C8102E",
+    "blood": "#C8102E",
+    "success": "#39FF14",
+    "warning": "#FF7A00",
+    "info": "#FFD700",
+    "error": "#C8102E",
+    "comment": "#5A5560",
+    "keyword": "#FFD700",
+    "string": "#C8102E",
+    "number": "#FFD700",
+    "func": "#E8E4DD",
+    "type": "#C8102E",
+    "var": "#9AA0A6"
+  },
+  "theme": {
+    "primary": {
+      "dark": "accent",
+      "light": "accent"
+    },
+    "secondary": {
+      "dark": "accent2",
+      "light": "accent2"
+    },
+    "accent": {
+      "dark": "accent",
+      "light": "accent"
+    },
+    "error": {
+      "dark": "error",
+      "light": "error"
+    },
+    "warning": {
+      "dark": "warning",
+      "light": "warning"
+    },
+    "success": {
+      "dark": "success",
+      "light": "success"
+    },
+    "info": {
+      "dark": "info",
+      "light": "info"
+    },
+    "text": {
+      "dark": "text",
+      "light": "text"
+    },
+    "textMuted": {
+      "dark": "muted",
+      "light": "muted"
+    },
+    "background": {
+      "dark": "bg",
+      "light": "bg"
+    },
+    "backgroundPanel": {
+      "dark": "panel",
+      "light": "panel"
+    },
+    "backgroundElement": {
+      "dark": "element",
+      "light": "element"
+    },
+    "border": {
+      "dark": "border",
+      "light": "border"
+    },
+    "borderActive": {
+      "dark": "borderActive",
+      "light": "borderActive"
+    },
+    "borderSubtle": {
+      "dark": "element",
+      "light": "element"
+    },
+    "selection": {
+      "dark": "accent2",
+      "light": "accent2"
+    },
+    "syntaxComment": {
+      "dark": "comment",
+      "light": "comment"
+    },
+    "syntaxKeyword": {
+      "dark": "keyword",
+      "light": "keyword"
+    },
+    "syntaxString": {
+      "dark": "string",
+      "light": "string"
+    },
+    "syntaxNumber": {
+      "dark": "number",
+      "light": "number"
+    },
+    "syntaxFunction": {
+      "dark": "func",
+      "light": "func"
+    },
+    "syntaxType": {
+      "dark": "type",
+      "light": "type"
+    },
+    "syntaxVariable": {
+      "dark": "var",
+      "light": "var"
+    },
+    "inputBackground": {
+      "dark": "bg",
+      "light": "bg"
+    },
+    "InputBorder": {
+      "dark": "accent",
+      "light": "accent"
+    },
+    "InputBorderActive": {
+      "dark": "accent2",
+      "light": "accent2"
+    },
+    "inputPrompt": {
+      "dark": "accent",
+      "light": "accent"
+    },
+    "inputCursor": {
+      "dark": "accent",
+      "light": "accent"
+    },
+    "inputText": {
+      "dark": "text",
+      "light": "text"
+    }
+  }
+}

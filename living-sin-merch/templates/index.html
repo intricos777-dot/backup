@@ -1,0 +1,76 @@
+<!-- Watermark: Living_Sin (intricos777-dot) + AI agents (Hermes, Lia, opencode) - collaborative work -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Living Sin Merch</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: system-ui, sans-serif; background: #0b0b0b; color: #f2f2f2; }
+    header { padding: 2rem; text-align: center; border-bottom: 1px solid #222; }
+    header h1 { font-size: 1.8rem; letter-spacing: 0.1em; }
+    header p { color: #888; margin-top: 0.5rem; }
+    .container { max-width: 1100px; margin: 0 auto; padding: 2rem; }
+    .products { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 1.5rem; }
+    .card { background: #111; border: 1px solid #222; border-radius: 12px; overflow: hidden; transition: transform 0.15s ease; }
+    .card:hover { transform: translateY(-4px); }
+    .card img { width: 100%; height: 260px; object-fit: cover; background: #1a1a1a; }
+    .card-body { padding: 1rem; }
+    .card h3 { font-size: 1.1rem; }
+    .card .price { color: #22c55e; font-weight: 600; margin-top: 0.25rem; }
+    .actions { margin-top: 1rem; display: grid; gap: 0.5rem; }
+    .actions button { width: 100%; padding: 0.6rem; border: 0; border-radius: 8px; font-weight: 600; cursor: pointer; }
+    .btn-stripe { background: #22c55e; color: #000; }
+    .btn-stripe:hover { background: #16a34a; }
+    .btn-paypal { background: #ffc439; color: #000; }
+    .btn-paypal:hover { background: #e2b235; }
+    .btn-crypto { background: #8b5cf6; color: #fff; }
+    .btn-crypto:hover { background: #7c3aed; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>LIVING SIN</h1>
+    <p>Official merch — @Living_Sin</p>
+  </header>
+  <main class="container">
+    <div class="products">
+      {% for product in products %}
+      <article class="card">
+        <img src="{{ product.image }}" alt="{{ product.name }}" />
+        <div class="card-body">
+          <h3>{{ product.name }}</h3>
+          <p class="price">${{ '%.2f' % (product.price / 100) }}</p>
+          <div class="actions">
+            <button class="btn-stripe" onclick="buy('{{ product.id }}')">Pay with Card</button>
+            <button class="btn-paypal" onclick="paypal('{{ product.id }}')">Pay with PayPal</button>
+            <button class="btn-crypto" onclick="crypto('{{ product.id }}')">Pay with Crypto</button>
+          </div>
+        </div>
+      </article>
+      {% endfor %}
+    </div>
+  </main>
+  <script>
+    async function buy(id) {
+      const res = await fetch(`/api/checkout/${id}`, { method: 'POST' });
+      const data = await res.json();
+      if (data.url) window.location.href = data.url;
+      else alert('Checkout failed');
+    }
+    async function paypal(id) {
+      const res = await fetch(`/api/paypal/${id}`);
+      const data = await res.json();
+      if (data.url) window.location.href = data.url;
+      else alert('PayPal checkout failed');
+    }
+    async function crypto(id) {
+      const res = await fetch(`/api/crypto-checkout/${id}`, { method: 'POST' });
+      const data = await res.json();
+      if (data.url) window.location.href = data.url;
+      else alert('Crypto checkout failed: ' + (data.detail || data.error || 'unknown'));
+    }
+  </script>
+</body>
+</html>

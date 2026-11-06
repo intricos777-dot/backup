@@ -1,0 +1,15 @@
+# Watermark: Living_Sin (intricos777-dot) + AI agents (Hermes, Lia, opencode) - collaborative work
+[project]
+name = "ai-teacher-robot-pairing"
+version = "0.1.0"
+requires-python = ">=3.10"
+description = "AI-robot to teacher pairing simulation framework"
+license = {text = "MIT"}
+
+[project.dependencies]
+numpy = ">=1.24"
+pandas = ">=2.0"
+
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.backends.legacy:build"

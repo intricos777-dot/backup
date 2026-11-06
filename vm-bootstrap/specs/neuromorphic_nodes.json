@@ -1,0 +1,9 @@
+{
+  "nodes": [
+    {"name":"Lia","role":"chat","vm":"vm-lam","actions":["scan.read","integrity.read"]},
+    {"name":"living_sin","role":"creative","vm":"vm-khz","actions":["scan.read","integrity.read"]},
+    {"name":"narrator-ansem","role":"story","vm":"vm-te","actions":["integrity.read"]},
+    {"name":"engineer","role":"build","vm":"vm-sen","actions":["scan.read","network.read","port.block"]},
+    {"name":"designer","role":"ops","vm":"vm-jil","actions":["scan.read","integrity.read"]}
+  ]
+}

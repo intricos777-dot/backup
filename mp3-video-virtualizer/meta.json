@@ -1,0 +1,13 @@
+{
+  "name": "MP3 Video Virtualizer",
+  "version": "1.0",
+  "description": "Turn MP3 audio files into professional videos with AI-generated images. Perfect for:\n\u2022 Instagram Stories/Reels (9:16 vertical format)\n\u2022 TikTok videos (9:16 vertical format)\n\u2022 YouTube Shorts (9:16 vertical format)\n\u2022 LinkedIn posts (16:9 landscape format)\n\u2022 Presentations (16:9 landscape format)\n\nJust drop an MP3 file and get an MP4 video with synced AI visuals every 5-10 seconds.",
+  "requirements": [
+    "Python 3.9+",
+    "ffmpeg",
+    "Optional: AI image service"
+  ],
+  "platform": "Windows, Mac, Linux",
+  "category": "Tools & Utilities",
+  "license": "Personal Use Only"
+}

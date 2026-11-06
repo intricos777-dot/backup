@@ -1,0 +1,35 @@
+## Kilo local detection rules — review before installing
+## Install: sudo cp configs/audit.rules /etc/audit/rules.d/kilo-traps.rules
+##          sudo augenrules --load && sudo systemctl restart auditd
+## Query:   sudo ausearch -k kilo_canary -ts recent
+##          sudo ausearch -k kilo_priv -ts recent
+
+## Remove noisy/default rules only if you know what you're doing; these append keys.
+
+# Canary/credential decoy access (adjust path if you move the workspace)
+-w /home/sin/kilo-security-traps/canaries -p rwxa -k kilo_canary
+
+# Sensitive user material
+-w /home/sin/.ssh -p wa -k kilo_priv
+-w /home/sin/.gnupg -p wa -k kilo_priv
+-w /home/sin/.bashrc -p wa -k kilo_persist
+-w /home/sin/.profile -p wa -k kilo_persist
+-w /home/sin/.config/systemd/user -p wa -k kilo_persist
+
+# System auth/privilege boundaries (high value)
+-w /etc/passwd -p wa -k kilo_identity
+-w /etc/shadow -p wa -k kilo_identity
+-w /etc/sudoers -p wa -k kilo_priv
+-w /etc/sudoers.d -p wa -k kilo_priv
+-w /etc/ssh/sshd_config -p wa -k kilo_ssh
+-w /etc/ssh/sshd_config.d -p wa -k kilo_ssh
+
+# Execs commonly abused post-exploit (can be noisy; tune or remove)
+-a always,exit -F arch=b64 -S execve -F exe=/usr/bin/curl -k kilo_nettool
+-a always,exit -F arch=b64 -S execve -F exe=/usr/bin/wget -k kilo_nettool
+-a always,exit -F arch=b64 -S execve -F exe=/usr/bin/nc -k kilo_nettool
+-a always,exit -F arch=b64 -S execve -F exe=/usr/bin/ncat -k kilo_nettool
+-a always,exit -F arch=b64 -S execve -F exe=/usr/bin/socat -k kilo_nettool
+
+## Make immutable only when stable (requires reboot to change):
+## -e 2

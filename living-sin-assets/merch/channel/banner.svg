@@ -1,0 +1,16 @@
+<!-- Watermark: Living_Sin (intricos777-dot) + AI agents (Hermes, Lia, opencode) - collaborative work -->
+<svg xmlns="http://www.w3.org/2000/svg" width="2560" height="1440" viewBox="0 0 2560 1440">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#050507"/><stop offset="1" stop-color="#0A0A0C"/></linearGradient></defs>
+<rect width="2560" height="1440" fill="url(#bg)"/>
+<rect x="0" y="1380" width="2560" height="60" fill="#C8102E" opacity="0.85"/>
+<rect x="0" y="1360" width="60" height="20" fill="#E8E4DD" opacity="0.3"/><rect x="120" y="1380" width="60" height="20" fill="#E8E4DD" opacity="0.3"/><rect x="240" y="1360" width="60" height="20" fill="#E8E4DD" opacity="0.3"/><rect x="360" y="1380" width="60" height="20" fill="#E8E4DD" opacity="0.3"/><rect x="480" y="1360" width="60" height="20" fill="#E8E4DD" opacity="0.3"/><rect x="600" y="1380" width="60" height="20" fill="#E8E4DD" opacity="0.3"/><rect x="720" y="1360" width="60" height="20" fill="#E8E4DD" opacity="0.3"/><rect x="840" y="1380" width="60" height="20" fill="#E8E4DD" opacity="0.3"/><rect x="960" y="1360" width="60" height="20" fill="#E8E4DD" opacity="0.3"/><rect x="1080" y="1380" width="60" height="20" fill="#E8E4DD" opacity="0.3"/><rect x="1200" y="1360" width="60" height="20" fill="#E8E4DD" opacity="0.3"/><rect x="1320" y="1380" width="60" height="20" fill="#E8E4DD" opacity="0.3"/><rect x="1440" y="1360" width="60" height="20" fill="#E8E4DD" opacity="0.3"/><rect x="1560" y="1380" width="60" height="20" fill="#E8E4DD" opacity="0.3"/><rect x="1680" y="1360" width="60" height="20" fill="#E8E4DD" opacity="0.3"/><rect x="1800" y="1380" width="60" height="20" fill="#E8E4DD" opacity="0.3"/><rect x="1920" y="1360" width="60" height="20" fill="#E8E4DD" opacity="0.3"/><rect x="2040" y="1380" width="60" height="20" fill="#E8E4DD" opacity="0.3"/><rect x="2160" y="1360" width="60" height="20" fill="#E8E4DD" opacity="0.3"/><rect x="2280" y="1380" width="60" height="20" fill="#E8E4DD" opacity="0.3"/><rect x="2400" y="1360" width="60" height="20" fill="#E8E4DD" opacity="0.3"/><rect x="2520" y="1380" width="60" height="20" fill="#E8E4DD" opacity="0.3"/>
+<g transform="translate(1280,620)">
+<circle r="260" fill="none" stroke="#B026FF" stroke-width="10"/>
+<circle r="180" fill="none" stroke="#39FF14" stroke-width="4" opacity="0.7"/>
+<path d="M0,-260 L210,150 L-210,150 Z" fill="none" stroke="#C8102E" stroke-width="8"/>
+<circle cy="40" r="70" fill="none" stroke="#B026FF" stroke-width="5"/>
+<line x1="0" y1="-260" x2="0" y2="150" stroke="#B026FF" stroke-width="2" opacity="0.5"/>
+</g>
+<text x="1280" y="1180" fill="#E8E4DD" font-family="Oswald, sans-serif" font-size="200" font-weight="700" letter-spacing="20" text-anchor="middle">LIVING SIN</text>
+<text x="1280" y="1280" fill="#C8102E" font-family="Rajdhani, sans-serif" font-size="54" font-weight="700" letter-spacing="30" text-anchor="middle">NEUTRALITY · SAINT/PSYCHO · DEMON/ANGEL · TWILIGHT TRUTH</text>
+</svg>

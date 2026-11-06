@@ -1,0 +1,828 @@
+{
+  "date": "2026-10-01",
+  "generated": "2026-10-01T13:45:46-07:00",
+  "totals": {
+    "sessions": 0,
+    "messages": 0,
+    "tool_calls": 0,
+    "input_tokens": 0,
+    "output_tokens": 0
+  },
+  "redactions": {},
+  "sessions": [],
+  "dirty_repos": [
+    {
+      "repo": "black-ops-2-elysium",
+      "branch": "master",
+      "modified": 1,
+      "untracked": 0,
+      "unpushed_commits": "0",
+      "files": [
+        "ools/twilight-elysium/tools/dream.py"
+      ]
+    },
+    {
+      "repo": "coordination-server",
+      "branch": "master",
+      "modified": 7,
+      "untracked": 0,
+      "unpushed_commits": "0",
+      "files": [
+        "rc/index.js",
+        "enrol-agents.sh",
+        "src/agent-credentials.js",
+        "test-auth.sh",
+        "test-credentials.mjs",
+        "test-two-agents.sh",
+        "test-ws-session.mjs"
+      ]
+    },
+    {
+      "repo": "design-miner",
+      "branch": "master",
+      "modified": 0,
+      "untracked": 4,
+      "unpushed_commits": "0",
+      "files": [
+        "otchains/__pycache__/worker.cpython-314.pyc",
+        "notify/__pycache__/notifier.cpython-314.pyc",
+        "scrapers/__pycache__/deep_scraper.cpython-314.pyc",
+        "scrapers/__pycache__/surface_scraper.cpython-314.pyc"
+      ]
+    },
+    {
+      "repo": "firedragon",
+      "branch": "master",
+      "modified": 1,
+      "untracked": 0,
+      "unpushed_commits": "0",
+      "files": [
+        "xt-compat/installer/convert.py"
+      ]
+    },
+    {
+      "repo": "firedragon-flatpak-fresh",
+      "branch": "fix/glibc-2.42-compat",
+      "modified": 1,
+      "untracked": 0,
+      "unpushed_commits": "0",
+      "files": [
+        "NOTICE"
+      ]
+    },
+    {
+      "repo": "garuda-tools-fresh",
+      "branch": "fix/shellcheck-hygiene",
+      "modified": 2,
+      "untracked": 0,
+      "unpushed_commits": "0",
+      "files": [
+        "ib/util-iso-boot.sh",
+        "lib/util-iso.sh"
+      ]
+    },
+    {
+      "repo": "half-life-2-elysium",
+      "branch": "master",
+      "modified": 1,
+      "untracked": 0,
+      "unpushed_commits": "0",
+      "files": [
+        "ools/twilight-elysium/tools/dream.py"
+      ]
+    },
+    {
+      "repo": "half-life-elysium",
+      "branch": "master",
+      "modified": 1,
+      "untracked": 0,
+      "unpushed_commits": "0",
+      "files": [
+        "ools/twilight-elysium/tools/dream.py"
+      ]
+    },
+    {
+      "repo": "hermes-cli",
+      "branch": "main",
+      "modified": 0,
+      "untracked": 9,
+      "unpushed_commits": "0",
+      "files": [
+        "rc/hermes_cli/__pycache__/__init__.cpython-314.pyc",
+        "src/hermes_cli/__pycache__/config.cpython-314.pyc",
+        "src/hermes_cli/__pycache__/gitbus.cpython-314.pyc",
+        "src/hermes_cli/__pycache__/health.cpython-314.pyc",
+        "src/hermes_cli/__pycache__/keeper.cpython-314.pyc",
+        "src/hermes_cli/__pycache__/ledger.cpython-314.pyc",
+        "src/hermes_cli/__pycache__/main.cpython-314.pyc",
+        "src/hermes_cli/__pycache__/msg.cpython-314.pyc",
+        "src/hermes_cli/__pycache__/sources.cpython-314.pyc"
+      ]
+    },
+    {
+      "repo": "later-work",
+      "branch": "main",
+      "modified": 0,
+      "untracked": 0,
+      "unpushed_commits": "?",
+      "files": []
+    },
+    {
+      "repo": "lifsea-security-suite",
+      "branch": "main",
+      "modified": 1,
+      "untracked": 0,
+      "unpushed_commits": "0",
+      "files": [
+        "en-hardening/bootstrap.sh"
+      ]
+    },
+    {
+      "repo": "linkedin-outreach",
+      "branch": "master",
+      "modified": 0,
+      "untracked": 9,
+      "unpushed_commits": "0",
+      "files": [
+        "_pycache__/company_research.cpython-314.pyc",
+        "__pycache__/discovery.cpython-314.pyc",
+        "__pycache__/models.cpython-314.pyc",
+        "__pycache__/pipeline.cpython-314.pyc",
+        "__pycache__/reports.cpython-314.pyc",
+        "__pycache__/review_queue.cpython-314.pyc",
+        "__pycache__/scoring.cpython-314.pyc",
+        "templates/__pycache__/__init__.cpython-314.pyc",
+        "templates/__pycache__/outreach_templates.cpython-314.pyc"
+      ]
+    },
+    {
+      "repo": "linux-zen-build",
+      "branch": "main",
+      "modified": 1,
+      "untracked": 0,
+      "unpushed_commits": "0",
+      "files": [
+        "ecurity-stack/deploy-bde-biometrics.sh"
+      ]
+    },
+    {
+      "repo": "living-sin-assets",
+      "branch": "main",
+      "modified": 0,
+      "untracked": 1,
+      "unpushed_commits": "0",
+      "files": [
+        "ssets/pointer/__pycache__/dagger-overlay-x11.cpython-314.pyc"
+      ]
+    },
+    {
+      "repo": "loz-majoras-mask",
+      "branch": "master",
+      "modified": 1,
+      "untracked": 0,
+      "unpushed_commits": "0",
+      "files": [
+        "gitignore"
+      ]
+    },
+    {
+      "repo": "metals-alloy-engineering",
+      "branch": "master",
+      "modified": 0,
+      "untracked": 3,
+      "unpushed_commits": "0",
+      "files": [
+        "_pycache__/bio_augmentation_patterns.cpython-314.pyc",
+        "__pycache__/bio_patterns.cpython-314.pyc",
+        "__pycache__/lia_memory_bridge.cpython-314.pyc"
+      ]
+    },
+    {
+      "repo": "mp3-video-virtualizer",
+      "branch": "master",
+      "modified": 0,
+      "untracked": 11,
+      "unpushed_commits": "0",
+      "files": [
+        "ore/__pycache__/__init__.cpython-314.pyc",
+        "core/__pycache__/audio_features.cpython-314.pyc",
+        "core/__pycache__/dream_engine.cpython-314.pyc",
+        "core/__pycache__/song_schema.cpython-314.pyc",
+        "scrapers/__pycache__/__init__.cpython-314.pyc",
+        "scrapers/__pycache__/base.cpython-314.pyc",
+        "scrapers/__pycache__/fourchan.cpython-314.pyc",
+        "scrapers/__pycache__/pinterest.cpython-314.pyc",
+        "scrapers/__pycache__/reddit.cpython-314.pyc",
+        "visualizers/__pycache__/__init__.cpython-314.pyc",
+        "visualizers/__pycache__/lia_3d_visualizer.cpython-314.pyc"
+      ]
+    },
+    {
+      "repo": "neuromorphic-handoff",
+      "branch": "master",
+      "modified": 1,
+      "untracked": 4,
+      "unpushed_commits": "0",
+      "files": [
+        "_pycache__/copilot_bridge.cpython-314.pyc",
+        "__pycache__/handoff.cpython-314.pyc",
+        "__pycache__/opencode_bridge.cpython-314.pyc",
+        "__pycache__/torch.cpython-314.pyc",
+        "torch.py"
+      ]
+    },
+    {
+      "repo": "offline-agents",
+      "branch": "main",
+      "modified": 10,
+      "untracked": 0,
+      "unpushed_commits": "0",
+      "files": [
+        "ermes/agents-guides/AGENTS.md",
+        "hermes/skills/autonomous-ai-agents/claude-code/SKILL.md",
+        "hermes/skills/autonomous-ai-agents/hermes-agent/references/security-privacy.md",
+        "hermes/skills/creative/ascii-video/references/optimization.md",
+        "hermes/skills/devops/arch-system-hardening/SKILL.md",
+        "hermes/skills/devops/standalone-iso-build/SKILL.md",
+        "hermes/skills/devops/system-audit-hardening/SKILL.md",
+        "hermes/skills/devops/waydroid-arch-debug/SKILL.md",
+        "hermes/skills/devops/waydroid-arch-debug/references/session-2026-09-04-waydroid-fixes.md",
+        "hermes/skills/devops/waydroid-arch-debug/references/steam-proton-game-drive.md"
+      ]
+    },
+    {
+      "repo": "polsia",
+      "branch": "master",
+      "modified": 5,
+      "untracked": 5,
+      "unpushed_commits": "0",
+      "files": [
+        "EADME.md",
+        "__pycache__/aggregator.cpython-314.pyc",
+        "__pycache__/content_gen.cpython-314.pyc",
+        "__pycache__/dealfinder.cpython-314.pyc",
+        "__pycache__/ledger.cpython-314.pyc",
+        "__pycache__/payouts.cpython-314.pyc",
+        "config/config.yaml",
+        "config/default.yaml",
+        "data/seen_studies.json",
+        "polsia.py"
+      ]
+    },
+    {
+      "repo": "polsia-global-trade",
+      "branch": "main",
+      "modified": 0,
+      "untracked": 14,
+      "unpushed_commits": "0",
+      "files": [
+        "ackend/__pycache__/main.cpython-314.pyc",
+        "polsia/__pycache__/cli.cpython-314.pyc",
+        "polsia/__pycache__/config.cpython-314.pyc",
+        "polsia/agents/__pycache__/base.cpython-314.pyc",
+        "polsia/agents/__pycache__/compliance.cpython-314.pyc",
+        "polsia/agents/__pycache__/finance.cpython-314.pyc",
+        "polsia/agents/__pycache__/logistics.cpython-314.pyc",
+        "polsia/agents/__pycache__/orchestrator.cpython-314.pyc",
+        "polsia/agents/__pycache__/pricing.cpython-314.pyc",
+        "polsia/agents/__pycache__/sales.cpython-314.pyc",
+        "polsia/agents/__pycache__/sourcing.cpython-314.pyc",
+        "polsia/core/__pycache__/llm.cpython-314.pyc",
+        "polsia/core/__pycache__/memory.cpython-314.pyc",
+        "polsia/core/__pycache__/tools.cpython-314.pyc"
+      ]
+    },
+    {
+      "repo": "profit-widget",
+      "branch": "master",
+      "modified": 0,
+      "untracked": 1,
+      "unpushed_commits": "0",
+      "files": [
+        "_pycache__/service.cpython-314.pyc"
+      ]
+    },
+    {
+      "repo": "quantum-loop",
+      "branch": "master",
+      "modified": 0,
+      "untracked": 5,
+      "unpushed_commits": "0",
+      "files": [
+        "ore/resource/gpu/__pycache__/cuda.cpython-314.pyc",
+        "core/scheduler/failover/__pycache__/ha.cpython-314.pyc",
+        "core/scheduler/steal/__pycache__/stealing.cpython-314.pyc",
+        "core/transport/mesh/__pycache__/router.cpython-314.pyc",
+        "core/transport/nat/__pycache__/traversal.cpython-314.pyc"
+      ]
+    },
+    {
+      "repo": "spacecraft-blueprint-simulator",
+      "branch": "master",
+      "modified": 0,
+      "untracked": 2,
+      "unpushed_commits": "0",
+      "files": [
+        "rc/__pycache__/bde_patrol.cpython-314.pyc",
+        "src/__pycache__/simulator.cpython-314.pyc"
+      ]
+    },
+    {
+      "repo": "tf2-elysium",
+      "branch": "master",
+      "modified": 1,
+      "untracked": 0,
+      "unpushed_commits": "0",
+      "files": [
+        "ools/twilight-elysium/tools/dream.py"
+      ]
+    },
+    {
+      "repo": "twilight-elysium",
+      "branch": "master",
+      "modified": 1,
+      "untracked": 0,
+      "unpushed_commits": "0",
+      "files": [
+        "ools/dream.py"
+      ]
+    },
+    {
+      "repo": "user-data-archive-2026-09",
+      "branch": "main",
+      "modified": 0,
+      "untracked": 0,
+      "unpushed_commits": "1",
+      "files": []
+    },
+    {
+      "repo": "zen-hardening",
+      "branch": "master",
+      "modified": 3,
+      "untracked": 0,
+      "unpushed_commits": "0",
+      "files": [
+        "ootstrap.sh",
+        "warden/install-warden.sh",
+        "warden/remove-remote-viewing.sh"
+      ]
+    },
+    {
+      "repo": "aerovora-industries",
+      "branch": "main",
+      "modified": 2,
+      "untracked": 0,
+      "unpushed_commits": "0",
+      "files": [
+        "gitignore",
+        "aerovora-api.service"
+      ]
+    },
+    {
+      "repo": "black-ops-2-elysium",
+      "branch": "master",
+      "modified": 1,
+      "untracked": 0,
+      "unpushed_commits": "0",
+      "files": [
+        "ools/twilight-elysium/tools/dream.py"
+      ]
+    },
+    {
+      "repo": "business-health-monitor",
+      "branch": "master",
+      "modified": 8,
+      "untracked": 0,
+      "unpushed_commits": "0",
+      "files": [
+        ".gitignore",
+        "self_heal_wrappers/bhm-self-watchdog.service",
+        "self_heal_wrappers/crypto-watchdog.service",
+        "self_heal_wrappers/faucet-daemon-watchdog.service",
+        "self_heal_wrappers/faucet-watchdog.service",
+        "self_heal_wrappers/himalaya-watchdog.service",
+        ".gitignore",
+        "__pycache__/"
+      ]
+    },
+    {
+      "repo": "coordination-server",
+      "branch": "master",
+      "modified": 1,
+      "untracked": 0,
+      "unpushed_commits": "0",
+      "files": [
+        "src/__pycache__/"
+      ]
+    },
+    {
+      "repo": "crypto-bot",
+      "branch": "master",
+      "modified": 6,
+      "untracked": 1,
+      "unpushed_commits": "0",
+      "files": [
+        "gitignore",
+        "crypto-bot-api.service",
+        "crypto-bot.service",
+        "faucet-daemon.service",
+        "__pycache__/",
+        "src/__pycache__/",
+        "tests/__pycache__/test_smoke.cpython-314.pyc"
+      ]
+    },
+    {
+      "repo": "design-miner",
+      "branch": "master",
+      "modified": 0,
+      "untracked": 4,
+      "unpushed_commits": "0",
+      "files": [
+        "otchains/__pycache__/worker.cpython-314.pyc",
+        "notify/__pycache__/notifier.cpython-314.pyc",
+        "scrapers/__pycache__/deep_scraper.cpython-314.pyc",
+        "scrapers/__pycache__/surface_scraper.cpython-314.pyc"
+      ]
+    },
+    {
+      "repo": "dot-hack-remake",
+      "branch": "master",
+      "modified": 1,
+      "untracked": 0,
+      "unpushed_commits": "0",
+      "files": [
+        "scripts/__pycache__/"
+      ]
+    },
+    {
+      "repo": "firedragon",
+      "branch": "master",
+      "modified": 1,
+      "untracked": 0,
+      "unpushed_commits": "0",
+      "files": [
+        "xt-compat/installer/convert.py"
+      ]
+    },
+    {
+      "repo": "firedragon-flatpak-fresh",
+      "branch": "fix/glibc-2.42-compat",
+      "modified": 1,
+      "untracked": 0,
+      "unpushed_commits": "0",
+      "files": [
+        "NOTICE"
+      ]
+    },
+    {
+      "repo": "garuda-tools-fresh",
+      "branch": "fix/shellcheck-hygiene",
+      "modified": 2,
+      "untracked": 0,
+      "unpushed_commits": "0",
+      "files": [
+        "ib/util-iso-boot.sh",
+        "lib/util-iso.sh"
+      ]
+    },
+    {
+      "repo": "half-life-2-elysium",
+      "branch": "master",
+      "modified": 1,
+      "untracked": 0,
+      "unpushed_commits": "0",
+      "files": [
+        "ools/twilight-elysium/tools/dream.py"
+      ]
+    },
+    {
+      "repo": "half-life-elysium",
+      "branch": "master",
+      "modified": 1,
+      "untracked": 0,
+      "unpushed_commits": "0",
+      "files": [
+        "ools/twilight-elysium/tools/dream.py"
+      ]
+    },
+    {
+      "repo": "hermes-cli",
+      "branch": "main",
+      "modified": 0,
+      "untracked": 9,
+      "unpushed_commits": "0",
+      "files": [
+        "rc/hermes_cli/__pycache__/__init__.cpython-314.pyc",
+        "src/hermes_cli/__pycache__/config.cpython-314.pyc",
+        "src/hermes_cli/__pycache__/gitbus.cpython-314.pyc",
+        "src/hermes_cli/__pycache__/health.cpython-314.pyc",
+        "src/hermes_cli/__pycache__/keeper.cpython-314.pyc",
+        "src/hermes_cli/__pycache__/ledger.cpython-314.pyc",
+        "src/hermes_cli/__pycache__/main.cpython-314.pyc",
+        "src/hermes_cli/__pycache__/msg.cpython-314.pyc",
+        "src/hermes_cli/__pycache__/sources.cpython-314.pyc"
+      ]
+    },
+    {
+      "repo": "kali-zen-suite",
+      "branch": "master",
+      "modified": 1,
+      "untracked": 0,
+      "unpushed_commits": "0",
+      "files": [
+        "testbed/vuln-app/__pycache__/"
+      ]
+    },
+    {
+      "repo": "lead-gen-system",
+      "branch": "master",
+      "modified": 1,
+      "untracked": 0,
+      "unpushed_commits": "0",
+      "files": [
+        "__pycache__/"
+      ]
+    },
+    {
+      "repo": "lia-cli",
+      "branch": "master",
+      "modified": 0,
+      "untracked": 2,
+      "unpushed_commits": "0",
+      "files": [
+        "lib/rlm/__pycache__/__init__.cpython-314.pyc",
+        "lib/rlm/__pycache__/harness.cpython-314.pyc"
+      ]
+    },
+    {
+      "repo": "linkedin-cli",
+      "branch": "master",
+      "modified": 1,
+      "untracked": 0,
+      "unpushed_commits": "0",
+      "files": [
+        "__pycache__/"
+      ]
+    },
+    {
+      "repo": "linkedin-outreach",
+      "branch": "master",
+      "modified": 0,
+      "untracked": 10,
+      "unpushed_commits": "0",
+      "files": [
+        "_pycache__/company_research.cpython-314.pyc",
+        "__pycache__/discovery.cpython-314.pyc",
+        "__pycache__/models.cpython-314.pyc",
+        "__pycache__/pipeline.cpython-314.pyc",
+        "__pycache__/reports.cpython-314.pyc",
+        "__pycache__/review_queue.cpython-314.pyc",
+        "__pycache__/scoring.cpython-314.pyc",
+        "templates/__pycache__/__init__.cpython-314.pyc",
+        "templates/__pycache__/outreach_templates.cpython-314.pyc",
+        "__pycache__/main.cpython-314.pyc"
+      ]
+    },
+    {
+      "repo": "linux-zen-build",
+      "branch": "main",
+      "modified": 1,
+      "untracked": 0,
+      "unpushed_commits": "0",
+      "files": [
+        "ecurity-stack/deploy-bde-biometrics.sh"
+      ]
+    },
+    {
+      "repo": "living-sin-assets",
+      "branch": "main",
+      "modified": 0,
+      "untracked": 1,
+      "unpushed_commits": "0",
+      "files": [
+        "ssets/pointer/__pycache__/dagger-overlay-x11.cpython-314.pyc"
+      ]
+    },
+    {
+      "repo": "loz-majoras-mask",
+      "branch": "master",
+      "modified": 1,
+      "untracked": 0,
+      "unpushed_commits": "0",
+      "files": [
+        "gitignore"
+      ]
+    },
+    {
+      "repo": "metals-alloy-engineering",
+      "branch": "master",
+      "modified": 0,
+      "untracked": 3,
+      "unpushed_commits": "0",
+      "files": [
+        "_pycache__/bio_augmentation_patterns.cpython-314.pyc",
+        "__pycache__/bio_patterns.cpython-314.pyc",
+        "__pycache__/lia_memory_bridge.cpython-314.pyc"
+      ]
+    },
+    {
+      "repo": "mp3-video-virtualizer",
+      "branch": "master",
+      "modified": 1,
+      "untracked": 14,
+      "unpushed_commits": "0",
+      "files": [
+        "ore/__pycache__/__init__.cpython-314.pyc",
+        "core/__pycache__/audio_features.cpython-314.pyc",
+        "core/__pycache__/dream_engine.cpython-314.pyc",
+        "core/__pycache__/song_schema.cpython-314.pyc",
+        "scrapers/__pycache__/__init__.cpython-314.pyc",
+        "scrapers/__pycache__/base.cpython-314.pyc",
+        "scrapers/__pycache__/fourchan.cpython-314.pyc",
+        "scrapers/__pycache__/pinterest.cpython-314.pyc",
+        "scrapers/__pycache__/reddit.cpython-314.pyc",
+        "visualizers/__pycache__/__init__.cpython-314.pyc",
+        "visualizers/__pycache__/lia_3d_visualizer.cpython-314.pyc",
+        "__pycache__/",
+        "core/__pycache__/compositor.cpython-314.pyc",
+        "core/__pycache__/viseme_frames.cpython-314.pyc",
+        "scrapers/__pycache__/gif_utils.cpython-314.pyc"
+      ]
+    },
+    {
+      "repo": "neuromorphic-handoff",
+      "branch": "master",
+      "modified": 1,
+      "untracked": 4,
+      "unpushed_commits": "0",
+      "files": [
+        "_pycache__/copilot_bridge.cpython-314.pyc",
+        "__pycache__/handoff.cpython-314.pyc",
+        "__pycache__/opencode_bridge.cpython-314.pyc",
+        "__pycache__/torch.cpython-314.pyc",
+        "torch.py"
+      ]
+    },
+    {
+      "repo": "polsia",
+      "branch": "master",
+      "modified": 5,
+      "untracked": 4,
+      "unpushed_commits": "0",
+      "files": [
+        "EADME.md",
+        "__pycache__/aggregator.cpython-314.pyc",
+        "__pycache__/content_gen.cpython-314.pyc",
+        "__pycache__/dealfinder.cpython-314.pyc",
+        "__pycache__/ledger.cpython-314.pyc",
+        "config/config.yaml",
+        "config/default.yaml",
+        "data/seen_studies.json",
+        "polsia.py"
+      ]
+    },
+    {
+      "repo": "polsia-global-trade",
+      "branch": "main",
+      "modified": 0,
+      "untracked": 14,
+      "unpushed_commits": "0",
+      "files": [
+        "ackend/__pycache__/main.cpython-314.pyc",
+        "polsia/__pycache__/cli.cpython-314.pyc",
+        "polsia/__pycache__/config.cpython-314.pyc",
+        "polsia/agents/__pycache__/base.cpython-314.pyc",
+        "polsia/agents/__pycache__/compliance.cpython-314.pyc",
+        "polsia/agents/__pycache__/finance.cpython-314.pyc",
+        "polsia/agents/__pycache__/logistics.cpython-314.pyc",
+        "polsia/agents/__pycache__/orchestrator.cpython-314.pyc",
+        "polsia/agents/__pycache__/pricing.cpython-314.pyc",
+        "polsia/agents/__pycache__/sales.cpython-314.pyc",
+        "polsia/agents/__pycache__/sourcing.cpython-314.pyc",
+        "polsia/core/__pycache__/llm.cpython-314.pyc",
+        "polsia/core/__pycache__/memory.cpython-314.pyc",
+        "polsia/core/__pycache__/tools.cpython-314.pyc"
+      ]
+    },
+    {
+      "repo": "profit-widget",
+      "branch": "master",
+      "modified": 1,
+      "untracked": 2,
+      "unpushed_commits": "0",
+      "files": [
+        "_pycache__/service.cpython-314.pyc",
+        "__pycache__/profit-dashboard.cpython-314.pyc",
+        "tests/__pycache__/"
+      ]
+    },
+    {
+      "repo": "quantum-loop",
+      "branch": "master",
+      "modified": 0,
+      "untracked": 5,
+      "unpushed_commits": "0",
+      "files": [
+        "ore/resource/gpu/__pycache__/cuda.cpython-314.pyc",
+        "core/scheduler/failover/__pycache__/ha.cpython-314.pyc",
+        "core/scheduler/steal/__pycache__/stealing.cpython-314.pyc",
+        "core/transport/mesh/__pycache__/router.cpython-314.pyc",
+        "core/transport/nat/__pycache__/traversal.cpython-314.pyc"
+      ]
+    },
+    {
+      "repo": "sen-isp-pygeofetch",
+      "branch": "master",
+      "modified": 9,
+      "untracked": 0,
+      "unpushed_commits": "0",
+      "files": [
+        "ICENSE",
+        "sen_isp/__pycache__/",
+        "sen_isp/config/__pycache__/",
+        "sen_isp/core/__pycache__/",
+        "sen_isp/coverage/__pycache__/",
+        "sen_isp/pipeline/__pycache__/",
+        "sen_isp/providers/__pycache__/",
+        "sen_isp/viz/__pycache__/",
+        "tests/__pycache__/"
+      ]
+    },
+    {
+      "repo": "skyrim-ai-overhaul",
+      "branch": "master",
+      "modified": 1,
+      "untracked": 0,
+      "unpushed_commits": "0",
+      "files": [
+        "Tools/__pycache__/"
+      ]
+    },
+    {
+      "repo": "spacecraft-blueprint-simulator",
+      "branch": "master",
+      "modified": 0,
+      "untracked": 2,
+      "unpushed_commits": "0",
+      "files": [
+        "rc/__pycache__/bde_patrol.cpython-314.pyc",
+        "src/__pycache__/simulator.cpython-314.pyc"
+      ]
+    },
+    {
+      "repo": "steam-linux-optimizations",
+      "branch": "main",
+      "modified": 3,
+      "untracked": 0,
+      "unpushed_commits": "0",
+      "files": [
+        "gitignore",
+        "systemd/gameguard-network.service",
+        "systemd/gpu-watchdog.service"
+      ]
+    },
+    {
+      "repo": "tf2-elysium",
+      "branch": "master",
+      "modified": 1,
+      "untracked": 0,
+      "unpushed_commits": "0",
+      "files": [
+        "ools/twilight-elysium/tools/dream.py"
+      ]
+    },
+    {
+      "repo": "twilight-elysium",
+      "branch": "master",
+      "modified": 1,
+      "untracked": 0,
+      "unpushed_commits": "0",
+      "files": [
+        "ools/dream.py"
+      ]
+    },
+    {
+      "repo": "work-automation",
+      "branch": "main",
+      "modified": 4,
+      "untracked": 0,
+      "unpushed_commits": "0",
+      "files": [
+        "gitignore",
+        "agent-launcher.service",
+        "outreach-monitor.service",
+        "work-notice-broker.service"
+      ]
+    },
+    {
+      "repo": "zen-healer",
+      "branch": "master",
+      "modified": 1,
+      "untracked": 0,
+      "unpushed_commits": "0",
+      "files": [
+        "__pycache__/"
+      ]
+    }
+  ]
+}

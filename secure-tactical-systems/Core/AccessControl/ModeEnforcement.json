@@ -1,0 +1,37 @@
+{
+  "modes": [
+    {
+      "id": "civilian",
+      "name": "Civilian Patrol",
+      "weapons_access": "none",
+      "encryption_min_layers": 10,
+      "allowed_actions": ["observe", "report", "navigate", "communicate"]
+    },
+    {
+      "id": "patrol",
+      "name": "Emergency Patrol",
+      "weapons_access": "none",
+      "encryption_min_layers": 12,
+      "allowed_actions": ["observe", "report", "navigate", "communicate", "detain_nonlethal"]
+    },
+    {
+      "id": "tactical",
+      "name": "Tactical Operations",
+      "weapons_access": "authorized_only",
+      "encryption_min_layers": 14,
+      "allowed_actions": ["observe", "report", "navigate", "communicate", "detain", "defensive_force"]
+    },
+    {
+      "id": "lockdown",
+      "name": "System Lockdown",
+      "weapons_access": "hardlocked",
+      "encryption_min_layers": 14,
+      "allowed_actions": ["audit_only", "report_breach"]
+    }
+  ],
+  "transition_rules": {
+    "allowed_promotions": ["civilian -> patrol", "patrol -> tactical"],
+    "requires_authorization": ["tactical -> lockdown", "lockdown -> tactical"],
+    "forbidden": ["civilian -> tactical", "civilian -> lockdown"]
+  }
+}

@@ -1,0 +1,11 @@
+Subject: Your posting: {title} at {company}
+
+Hi there,
+
+I came across your posting for {title} at {company} and wanted to reach out directly.
+
+I'm an AI automation engineer and freelance developer. I build AI agents, automate workflows, and ship production code.
+
+I work fast, communicate clearly, and can start immediately. If this role is still open, I'd love to discuss how I can help.
+
+intricos777@gmail.com

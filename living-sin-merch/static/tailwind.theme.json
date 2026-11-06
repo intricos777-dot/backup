@@ -1,0 +1,90 @@
+{
+  "theme": {
+    "extend": {
+      "colors": {
+        "primary": "#0a0a0c",
+        "secondary": "#1a1418",
+        "tertiary": "#c8102e",
+        "neutral": "#e8e4dd",
+        "accent": "#39ff14",
+        "accent2": "#b026ff",
+        "ink": "#0a0a0c",
+        "bone": "#e8e4dd",
+        "blood": "#c8102e",
+        "hellfire": "#ff3d00",
+        "void": "#050507",
+        "smoke": "#2a242a",
+        "chrome": "#9aa0a6",
+        "ultraviolet": "#b026ff",
+        "acid": "#39ff14",
+        "ember": "#ff7a00",
+        "coldblue": "#3d5afe"
+      },
+      "fontFamily": {
+        "h1": [
+          "Oswald"
+        ],
+        "h2": [
+          "Oswald"
+        ],
+        "display": [
+          "Metal Mania"
+        ],
+        "body-md": [
+          "Rajdhani"
+        ],
+        "label": [
+          "Rajdhani"
+        ]
+      },
+      "fontSize": {
+        "h1": [
+          "4rem",
+          {
+            "letterSpacing": "0.04em",
+            "fontWeight": "700"
+          }
+        ],
+        "h2": [
+          "2.25rem",
+          {
+            "letterSpacing": "0.06em",
+            "fontWeight": "600"
+          }
+        ],
+        "display": [
+          "5rem",
+          {
+            "letterSpacing": "0.02em",
+            "fontWeight": "400"
+          }
+        ],
+        "body-md": [
+          "1rem",
+          {
+            "letterSpacing": "0.02em",
+            "fontWeight": "500"
+          }
+        ],
+        "label": [
+          "0.75rem",
+          {
+            "letterSpacing": "0.22em",
+            "fontWeight": "700"
+          }
+        ]
+      },
+      "borderRadius": {
+        "sm": "2px",
+        "md": "4px",
+        "lg": "8px"
+      },
+      "spacing": {
+        "sm": "8px",
+        "md": "16px",
+        "lg": "32px",
+        "xl": "64px"
+      }
+    }
+  }
+}

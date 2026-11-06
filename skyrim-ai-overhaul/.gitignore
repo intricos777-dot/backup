@@ -1,0 +1,34 @@
+# Build outputs
+Build/Release/*
+!Build/Release/.gitkeep
+Build/BAIN/*
+!Build/BAIN/.gitkeep
+
+# IDE/Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Skyrim specific
+*.esp
+*.esm
+*.esl
+*.bsa
+*.ba2
+*.pex
+*.log
+*.bak
+
+# Node
+node_modules/
+
+# Temp
+Temp/
+tmp/
+*.tmp
